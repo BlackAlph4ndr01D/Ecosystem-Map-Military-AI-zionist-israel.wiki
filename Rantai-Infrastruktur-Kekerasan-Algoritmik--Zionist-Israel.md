@@ -1,10 +1,10 @@
-  ##   Rantai Infrastruktur Kekerasan Algoritmik Big Tech → AI → IDF → Civilians  
+  ##  Bahwa kekerasan yang terjadi di Palestina, tidak hanya menampilkan satu senjata tunggal, melainkan **arsitektur sistemik** yang memungkinkan kekerasan terotomatisasi terjadi secara berkelanjutan.
+  Rantai Infrastruktur Kekerasan Algoritmik Big Tech → AI → IDF → Civilians  
 
 
 ## Pendahuluan
 Visual ini menggambarkan sebuah ekosistem tertutup namun berulang (closed feedback loop) di mana **perusahaan teknologi global (Big Tech)** berperan sebagai penyedia infrastruktur utama bagi **sistem AI militer**, yang kemudian dioperasikan oleh **IDF**, dengan **warga sipil Palestina** sebagai titik akhir sekaligus sumber data baru dalam siklus tersebut.
 
-Diagram ini tidak menampilkan satu senjata tunggal, melainkan **arsitektur sistemik** yang memungkinkan kekerasan terotomatisasi terjadi secara berkelanjutan.
 
 ---
 
