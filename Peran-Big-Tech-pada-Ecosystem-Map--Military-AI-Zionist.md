@@ -1,5 +1,5 @@
-# Ecosystem Map: Military AI Zionist Israel  
-## Perspektif Big Tech & Infrastruktur Digital
+## peran **Big Tech** dalam ekosistem   Military AI Zionist Israel  
+### Perspektif Big Tech & Infrastruktur Digital
 
 > Dokumen ini memetakan peran **Big Tech** dalam ekosistem AI militer Israel:  
 > bukan sebagai penarik pelatuk, tetapi sebagai **arsitek infrastruktur keputusan**.  
