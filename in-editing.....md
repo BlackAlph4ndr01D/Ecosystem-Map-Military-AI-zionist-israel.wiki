@@ -14,5 +14,9 @@
 
 🔹 Integrasi langsung dengan Anaconda Protocol (di mana loop institusional mengunci eskalasi)
  
+Matrix: Big Tech × Layer Anaconda × Dampak Sipil
 
+Diagram urutan “Data → AI → Eskalasi → Data”
+
+Halaman tandingan: “Designing a Shutdown-First Architecture
 *  
