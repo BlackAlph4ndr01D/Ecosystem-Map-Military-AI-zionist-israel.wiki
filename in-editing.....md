@@ -1,5 +1,5 @@
 * bab khusus: Palantir, cloud contracts, dan governance vacuum
-
+* buatkan tabel ringkas (System × Layer × Dampak Sipil)
 * bikin matrix Big Tech × Fungsi Militer × Dampak Sipil
 *  BigThree   
 *  CloudEnablers 
