@@ -11,10 +11,7 @@
 
 ---
 ## Loop Institusional yang Mengunci Eskalasi
-
-
-
-
+ 
 ---
  
 ## Anaconda Protocol (Recap Singkat)
@@ -31,7 +28,7 @@ Ciri utama:
 
 ---
  
-Loop ini **tidak bisa berhenti sendiri**
+
 #### 🔄 Loop Institusional yang Mengunci Eskalasi
 
 | Tahap                         | Aktor / Entitas Utama                          | Dampak / Konsekuensi                                    |
@@ -43,6 +40,9 @@ Loop ini **tidak bisa berhenti sendiri**
 | Measured “Effectiveness” Metrics | Statistik korban, jumlah target, kecepatan operasi | Dijadikan indikator keberhasilan                        |
 | Policy Justification & Budget Expansion | Kementerian Pertahanan, parlemen, donor internasional | Anggaran bertambah, legitimasi politik diperkuat        |
 | System Expansion & Automation | Integrasi lebih luas, proyek baru (BINA, AIDF)  | Siklus berulang, otomatisasi makin dalam                |
+
+## Loop ini **tidak bisa berhenti sendiri**
+
 ---
 
 ## Layer 1 — Big Tech (Fondasi Anaconda)
