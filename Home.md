@@ -1,5 +1,8 @@
 Welcome to the Military-AI-zionist-israel wiki!
 
+
+
+
 | **Category**                   | **Entity / System**                                                                 | **Role / Function**                                                                 |
 |--------------------------------|--------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
 | Figures & Algorithmic Narratives | Abu Ubaidah                                                                         | Elimination by algorithm, turned into a digital target                              |
