@@ -1,4 +1,16 @@
-Welcome to the Military-AI-zionist-israel wiki!
+# [ANACONDA PROTOCOL](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ANACONDA-PROTOCOL)
+
+## Welcome to the Map Military-AI-zionist-israel wiki!
+
+### Peta ekosistem Military AI Zionist per Januari 2026. Data ini dari laporan investigasi, kontrak publik, dan struktur korporasi yang sering disembunyikan.
+ 
+* [Level 1 (The Trigger)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Level-1-%28The-Trigger%29): Google, Amazon, Microsoft (Cloud & Power).
+
+* [Level 2 (The Brain)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Level-2-%28The-Brain%29): Elbit, IAI, Palantir (Algorithm & Data Fusion).
+
+* [Level 3 (The Edge)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Level-3-%28The-Edge%29): Oosto, Corsight, NSO (Field Surveillance).
+
+* [Level 4 (The Hardware)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Level-4-%28The-Hardware%29): Lockheed, Caterpillar, Rafael (Physical Execution).
 
 
 
