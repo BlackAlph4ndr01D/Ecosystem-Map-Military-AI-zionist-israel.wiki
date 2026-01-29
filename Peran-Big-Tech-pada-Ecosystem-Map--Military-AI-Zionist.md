@@ -1,4 +1,6 @@
-## peran **Big Tech** dalam ekosistem   Military AI Zionist Israel  
+## "Jika sebuah perusahaan tahu sistemnya digunakan untuk kekerasan massal... tetapi memilih tidak bertindak, maka netralitas adalah ilusi."
+
+### peran **Big Tech** dalam ekosistem   Military AI Zionist Israel  
 ### Perspektif Big Tech & Infrastruktur Digital
 
 > Dokumen ini memetakan peran **Big Tech** dalam ekosistem AI militer Israel:  
