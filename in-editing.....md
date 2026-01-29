@@ -1,7 +1,9 @@
-Kalau kamu mau, langkah berikutnya bisa:
+*  BigThree   
+*  CloudEnablers 
+*   Siluman  
+*  SubKontraktor 
 
 
 
-bab khusus: Palantir, cloud contracts, dan governance vacuum
-
-versi ringkas untuk pembaca awam (anti-dramatis, anti-propaganda)
+* bab khusus: Palantir, cloud contracts, dan governance vacuum
+*  
