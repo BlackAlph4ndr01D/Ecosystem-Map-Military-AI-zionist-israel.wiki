@@ -1,8 +1,10 @@
-# Big Tech → AI → IDF → Civilians  
+## Deskripsi Umum  Big Tech → AI → IDF → Civilians  
+Bagaimana arsitektur kekuasaan berbasis **AI militer dan pengawasan digital**, di mana **Big Tech** berperan sebagai penyedia infrastruktur, **AI** sebagai mesin pemroses dan pengambil keputusan, **IDF** sebagai operator kekerasan, dan **warga sipil Palestina** sebagai objek akhir dari rantai tersebut.
+
+ 
 ## Visual Narrative & Systemic Analysis
 
-## Deskripsi Umum
-Bagaimana arsitektur kekuasaan berbasis **AI militer dan pengawasan digital**, di mana **Big Tech** berperan sebagai penyedia infrastruktur, **AI** sebagai mesin pemroses dan pengambil keputusan, **IDF** sebagai operator kekerasan, dan **warga sipil Palestina** sebagai objek akhir dari rantai tersebut.
+
 
 Bahwa ada  **ekosistem terintegrasi** yang bekerja secara simultan dan berlapis pada agresi militer di Gaza dan Repu Barat serta upaya penghapusan etnis di Palestina.
 
