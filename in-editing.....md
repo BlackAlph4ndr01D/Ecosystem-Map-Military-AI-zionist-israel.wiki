@@ -10,8 +10,7 @@
    *   versi ringkas “siapa ngapain” buat pembaca awam
   *  Diagram relasi unit → data → AI → dampak sipil
  *  Halaman khusus: Failure Modes per Unit (misclassification, data drift, feedback loop)
- * Integrasi langsung dengan Anaconda Protocol (di mana loop institusional mengunci eskalasi)
- *  Matrix: Big Tech × Layer Anaconda × Dampak Sipil
+   *  Matrix: Big Tech × Layer Anaconda × Dampak Sipil
  *   Diagram urutan “Data → AI → Eskalasi → Data” 
 *  Halaman tandingan: “Designing a Shutdown-First Architecture
  
