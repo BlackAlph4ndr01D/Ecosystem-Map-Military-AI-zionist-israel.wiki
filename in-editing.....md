@@ -11,7 +11,7 @@
   *  SubKontraktor 
   *  Halaman “Failure Modes per Unit” (8200/9900/C4I/Mossad)
   * Diagram alur data end-to-end (SIGINT→AI→C4I→Operasi→Data)
-   *   versi ringkas “siapa ngapain” buat pembaca awam
+    
   *  Diagram relasi unit → data → AI → dampak sipil
  *  Halaman khusus: Failure Modes per Unit (misclassification, data drift, feedback loop)
   
