@@ -1,7 +1,7 @@
   
 ## Institutional Lock-In & Escalation Loop in Military AI
 
-> Halaman ini menjelaskan bagaimana **Anaconda Protocol**
+> Halaman ini menjelaskan bagaimana **[Anaconda Protocol](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ANACONDA-PROTOCOL)**
 > tidak hidup sebagai teori abstrak,
 > melainkan **terkunci secara institusional**
 > melalui integrasi Big Tech, AI militer, dan unit eksekutor.
@@ -14,7 +14,7 @@
  
 ---
  
-## Anaconda Protocol (Recap Singkat)
+## [Anaconda Protocol](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ANACONDA-PROTOCOL) (Recap Singkat)
 
 **Anaconda Protocol** adalah:
 > Loop eskalasi tertutup di mana keputusan kekerasan
