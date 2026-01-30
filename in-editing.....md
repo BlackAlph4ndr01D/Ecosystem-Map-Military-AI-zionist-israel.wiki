@@ -1,6 +1,10 @@
   * bab khusus: Palantir, cloud contracts, dan governance vacuum
   * buatkan tabel ringkas (System × Layer × Dampak Sipil)
    * bikin matrix Big Tech × Fungsi Militer × Dampak Sipil
+ 
+- 🔥 **Matrix versi “Export Risk” (Palestina → Global South → Dunia Barat)**
+- 🧬 **Overlay Matrix × Frankenstein Loop (menuju ASI)**
+- 🧠 **Layer hukum internasional vs AI kill-chain**
    *  BigThree   
   *  CloudEnablers 
   *   Siluman  
