@@ -64,11 +64,44 @@ Semua ini terhubung dalam **loop eskalasi** (Anaconda Protocol).
 
 ---
 
-## 5) Loop Eskalasi — Kenapa Tidak Berhenti
+
+## 5) Palestina — Kenapa Jadi Contoh
+
+- Operasi berjalan kontinu
+
+- Pengawasan menyeluruh
+
+- Dampak sipil langsung & luas
+
+***Palestina menjadi contoh pertama, bagaimana AI militer bekerja tanpa rem.***
+
+---
+## 6) Intinya (Satu Kalimat)
+
+Teknologi dibuat untuk efisiensi, tapi saat dipakai untuk perang, efisiensi berubah jadi eskalasi.
+
+
+---
+Bacaan Lanjutan
+
+[[Anaconda Protocol – Core]]
+
+[[Big Tech & Military AI]]
+
+[[Pattern of Life Analysis]]
+
+[[From Gaza to Global AI Safety]]
+
+---
+
+##   Loop Eskalasi — Kenapa Tidak Berhenti
 **Apa yang terjadi setelah serangan:**
 - Data baru dikumpulkan
 - Sistem dilatih ulang
 - Keputusan berikutnya makin cepat
+>> inilah Anaconda Protocol :
+
+
 
 ```text
 Data → AI → Serangan → Data Baru → AI (ulang)
