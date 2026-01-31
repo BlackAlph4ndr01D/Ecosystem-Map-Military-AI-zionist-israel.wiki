@@ -1,4 +1,4 @@
- # Source_Verification  
+
 ## Kerangka Verifikasi Sumber untuk Dokumentasi AI Militer & Palestina
 
 > Arsip tanpa verifikasi adalah opini.  
@@ -6,8 +6,7 @@
 
 ---
 
-# 📑 Template Auditabilitas & Verifikasi
-
+ 
 ## Tujuan Halaman Ini
 Menjelaskan:
 - bagaimana sumber dikumpulkan
