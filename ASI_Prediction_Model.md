@@ -1,5 +1,5 @@
 
-## Kerangka Prediktif Risiko Menuju Artificial Superintelligence (ASI)  ↪️ [ASI_Prediction_Model](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ASI-(Artificial-Super-Intelligence))  ▶️🐍 [ANACONDA PROTOCOL](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ANACONDA-PROTOCOL)
+## Kerangka Prediktif Risiko Menuju Artificial Superintelligence [ASI](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ASI-(Artificial-Super-Intelligence))   ↪️  ASI_Prediction_Model    ▶️🐍 [ANACONDA PROTOCOL](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ANACONDA-PROTOCOL)
 
   Model ini **bukan ramalan deterministik**. Ia adalah **peta risiko** untuk mengenali kapan sistem AI,  melampaui kendali manusia—terutama dalam konteks militer & pengawasan.
   
