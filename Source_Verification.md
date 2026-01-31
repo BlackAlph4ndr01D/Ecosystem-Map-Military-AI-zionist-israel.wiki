@@ -1,4 +1,12 @@
+## Catatan untuk Pembaca Masa Depan >> Jika kamu membaca ini bertahun-tahun setelah ditulis:
+ - anggap ini sebagai arsip hidup
+- periksa ulang sumber
+- tambahkan bukti baru
+- koreksi jika perlu
 
+  Kebenaran tidak butuh sempurna.  Ia butuh **jujur dan bisa diuji**.
+
+---
 ## Kerangka Verifikasi Sumber untuk Dokumentasi AI Militer & Palestina
 
 > Arsip tanpa verifikasi adalah opini.  
@@ -96,13 +104,4 @@ Shutdown **dengan verifikasi** adalah rasional.
 
 ---
 
-## Catatan untuk Pembaca Masa Depan
-Jika kamu membaca ini bertahun-tahun setelah ditulis:
 
-- anggap ini sebagai arsip hidup
-- periksa ulang sumber
-- tambahkan bukti baru
-- koreksi jika perlu
-
-> Kebenaran tidak butuh sempurna.  
-> Ia butuh **jujur dan bisa diuji**.
