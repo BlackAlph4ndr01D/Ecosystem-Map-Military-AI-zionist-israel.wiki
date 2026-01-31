@@ -1,10 +1,9 @@
  
 ## Military AI Israel — Pemetaan Deskriptif (Non-Operasional) >>  Daftar Sistem AI Militer dalam Ecosystem Map  
 
-> Halaman ini mencatat **nama-nama sistem** (dikenal publik, dilaporkan media, atau disebut dokumen resmi)
-> yang membentuk **ekosistem AI militer**.  
-> Fokus pada **fungsi struktural & dampak**, bukan spesifikasi teknis.
+  Halaman ini mencatat **nama-nama sistem** (dikenal publik, dilaporkan media, atau disebut dokumen resmi) yang membentuk **ekosistem AI militer**.   Fokus pada **fungsi struktural & dampak**, bukan spesifikasi teknis.
 
+   
 ---
 
 ## A. Sistem Targeting & Decision Support (Core Kill-Chain)
@@ -151,17 +150,16 @@
 - **Output → Data Baru → Loop Eskalasi**
 - **Akuntabilitas Terfragmentasi**
 
-Ini membentuk **Anaconda Protocol** pada level ekosistem.
+Ini membentuk **[[Anaconda Protocol]]** pada level ekosistem.
 
 ---
-
  
-
 ## Kesimpulan
-Sistem-sistem ini tidak berdiri sendiri.
-Mereka saling mengunci dalam **kill-web berbasis AI**,
-dengan Palestina sebagai **ruang uji berkelanjutan**.
+Sistem-sistem ini tidak berdiri sendiri. Mereka saling mengunci dalam **kill-web berbasis AI**, dengan Palestina sebagai **ruang uji berkelanjutan**.
+
+
 
 # Jika tidak dihentikan,arsitektur ini akan direplikasi global.
 
 
+# [Daftar-Militer-AI-zionis-israel](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel)
