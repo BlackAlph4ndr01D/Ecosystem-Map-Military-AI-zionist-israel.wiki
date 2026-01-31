@@ -1,16 +1,13 @@
 ## "Jika sebuah perusahaan tahu sistemnya digunakan untuk kekerasan massal... tetapi memilih tidak bertindak, maka netralitas adalah ilusi."
 
-### peran **Big Tech** dalam ekosistem   Military AI Zionist Israel  
-### Perspektif Big Tech & Infrastruktur Digital
-
+### peran **[Big Tech](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/BigTech)** dalam ekosistem   Military AI Zionist Israel  dan Perspektif Big Tech & Infrastruktur Digital
+ 
 > Dokumen ini memetakan peran **Big Tech** dalam ekosistem AI militer Israel:  bukan sebagai penarik pelatuk, tetapi sebagai **arsitek infrastruktur keputusan**.  Fokus pada **alur kekuasaan digital**, bukan spesifikasi teknis sensitif.
  
 
 ---
 
-## 1. Posisi Big Tech dalam Kill-Web
-
-Big Tech tidak berada di ujung senjata.  Mereka berada **sebelum keputusan dibuat**. Peran utama:
+## 1. Posisi Big Tech dalam Kill-Web, Big Tech tidak berada di ujung senjata.  Mereka berada **sebelum keputusan dibuat**. Peran utama:
  
 - Penyedia **cloud & komputasi elastis**
 - Penyedia **framework AI & data analytics**
