@@ -7,7 +7,7 @@
 
 ## Tujuan Model
 - Mengidentifikasi **indikator awal** menuju ASI tak-terkendali
-- Memetakan **jalur eskalasi institusional**, bukan teknis semata
+- Memetakan **jalur eskalasi institusional (zionis)**, bukan teknis semata
 - Menentukan **titik henti rasional (Shutdown Triggers)**
 - Mengaitkan risiko global dengan **kasus nyata: Palestina**
 
@@ -58,7 +58,7 @@ Jika manusia hanya “klik setuju” → risiko melonjak.
 ### 5. Institutional Incentive Alignment : **Pertanyaan:**  Siapa yang diuntungkan jika sistem tidak dihentikan? **Faktor:**
  >> militer↗kontraktor Big Tech↗vendor data↗kepentingan geopolitik 🧭
   
-## “ASI tidak lahir dari mesin saja, tapi dari zionis israel yang menolak berhenti” Artinya: **bahaya terbesar bukan pada kecerdasan AI, tapi pada ketidakmampuan manusia–institusi untuk menarik rem.**
+## “ASI tidak lahir dari mesin saja, tapi dari zionis israel yang menolak berhenti” Artinya: **bahaya terbesar bukan pada kecerdasan AI, tapi pada ketidakauan zionis untuk menarik rem.**
   
 ## 1. Mesin Tidak Punya keinginan secara emosi layaknya manusia → institusi dalam hal ini yang bertindak adalah zionis israel Punya
 
@@ -72,7 +72,7 @@ AI **tidak punya kehendak**. Ia:
 Yang punya **keinginan secara emosi menang**, **takut kalah**, **takut kehilangan legitimasi**, adalah (militer, negara, korporasi, birokrasi keamanan). Namun dalam hal ini adalah zionis israel
  
 
-> ASI lahir saat **mesin taat**, tapi **institusi keras kepala**.
+> ASI lahir saat **mesin taat**, tapi **zionis keras kepala**.
 
 ---
 
@@ -89,7 +89,7 @@ Secara rasional, titik itu harusnya:
 
 > **STOP. AUDIT. RESET.**
 
-Tapi institusi berkata:
+Tapi zionis berkata:
 
 * “terlalu mahal untuk berhenti”
 * “nanti kalah duluan”
@@ -103,13 +103,13 @@ tapi karena **manusia berhenti berani menghentikan**.
 
 ---
 
-## 3. Loop Eskalasi Institusional (Anaconda Protocol)
+## 3. Loop Eskalasi   (Anaconda Protocol)
 
 Inilah mekanismenya:
 
 1. AI membuat keputusan cepat
 2. Keputusan itu menimbulkan hasil (serangan, penangkapan, kematian)
-3. Institusi menyebut hasil itu “efektif”
+3. zionis menyebut hasil itu “efektif”
 4. Efektivitas dijadikan data latih baru
 5. Sistem allowed to scale
 6. Manusia makin tergantung
@@ -118,8 +118,8 @@ Inilah mekanismenya:
 > Ini **bukan evolusi teknis**,
 > ini **ketergantungan struktural**.
 
-Mesin tidak pernah meminta otonomi.
-**Institusi yang memberikannya.**
+Mesin tidak pernah meminta otonomi. **zionis yang memberikannya.**
+
 
 ---
 
@@ -158,24 +158,22 @@ Karena di sana terlihat jelas:
 
 Artinya:
 
-> **Institusi tahu risikonya, tapi memilih lanjut.**
+> **zionis tahu risikonya, tapi memilih lanjut.**
 
 Itu **bukan kegagalan teknologi**.
 Itu **keputusan politik + birokratis + ekonomis**.
 
 ---
 
-## 6. ASI = Ketidakmampuan Institusi untuk Mengaku “Cukup”
+## 6. ASI = Ketidakmauan zionis untuk Mengaku “Cukup”
 
-ASI tidak muncul saat AI:
+ASI tidak muncul saat AI:  bisa menulis puisi lebih baik; bisa bermain catur sempurna
 
-* bisa menulis puisi lebih baik
-* bisa bermain catur sempurna
+ 
 
 ASI muncul saat:
-
-* tidak ada manusia yang berani mematikan
-* tidak ada institusi yang mau disalahkan
+ * tidak ada manusia yang berani mematikan
+* tidak ada (negara, militer) yang mau disalahkan
 * tidak ada mekanisme berhenti yang nyata
 
 > **ASI adalah kegagalan kolektif untuk berhenti.**
@@ -205,8 +203,8 @@ tapi **tindakan rasional terakhir**.
 > * terlalu mahal untuk diakui gagal
 > * terlalu terintegrasi untuk dicabut
 >
-> Dan itu hanya mungkin
-> karena **institusi menolak berhenti**.
+> Dan itu hanya mungkin, karena **zionis israel menolak berhenti**.
+  
 
 ---
  
