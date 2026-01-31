@@ -1,7 +1,9 @@
  
 ## Welcome to the Map Military-AI-zionist-israel wiki!
+
+##### catatan untuk pembaca masa depan 🧐👉 [[Source_Verification]]
 ---
-### Peta ekosistem Military AI Zionist per Januari 2026. Data ini dari laporan investigasi, kontrak publik, dan struktur korporasi yang sering disembunyikan. >> [ANACONDA PROTOCOL](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ANACONDA-PROTOCOL)
+### Peta ekosistem Military AI Zionist per Januari 2026. Data ini dari laporan investigasi, kontrak publik, dan struktur korporasi yang sering disembunyikan. 
  
 * [Level 1 (The Trigger)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Level-1-%28The-Trigger%29): Google, Amazon, Microsoft (Cloud & Power).
 
@@ -12,7 +14,8 @@
 * [Level 4 (The Hardware)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Level-4-%28The-Hardware%29): Lockheed, Caterpillar, Rafael (Physical Execution).
 
 
-
+Berikut tabel komparatif mapping penggunaan militer AI zionist di wilayah Palestina
+---
 
 | **Category**                   | **Entity / System**                                                                 | **Role / Function**                                                                 |
 |--------------------------------|--------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
@@ -33,4 +36,6 @@
 | Advanced Missiles & Defense     | Arrow 3/4, Barak MX, Sa’ar 6 AI, SkySonic, SkyStriker, PAC 3, THAAD, Trophy APS     | Air defense missiles and anti-missile systems                                       |
 | Documentation & Ethics          | Disclaimer, Ethical Framing, About This Wiki, Public Documentation Navigation       | Ethical explanations, framing, and documentation purpose                            |
 
+Open your eyes 👇: 
 
+## [ANACONDA-PROTOCOL](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ANACONDA-PROTOCOL)
