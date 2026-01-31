@@ -1,8 +1,7 @@
-# [ANACONDA PROTOCOL](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ANACONDA-PROTOCOL)
-
+ 
 ## Welcome to the Map Military-AI-zionist-israel wiki!
-
-### Peta ekosistem Military AI Zionist per Januari 2026. Data ini dari laporan investigasi, kontrak publik, dan struktur korporasi yang sering disembunyikan.
+---
+### Peta ekosistem Military AI Zionist per Januari 2026. Data ini dari laporan investigasi, kontrak publik, dan struktur korporasi yang sering disembunyikan. >> [ANACONDA PROTOCOL](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ANACONDA-PROTOCOL)
  
 * [Level 1 (The Trigger)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Level-1-%28The-Trigger%29): Google, Amazon, Microsoft (Cloud & Power).
 
