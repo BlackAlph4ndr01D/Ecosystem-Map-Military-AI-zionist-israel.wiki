@@ -1,4 +1,4 @@
-## "Jika sebuah perusahaan tahu sistemnya digunakan untuk kekerasan massal... tetapi memilih tidak bertindak, maka netralitas adalah ilusi."
+### "Jika sebuah perusahaan tahu sistemnya digunakan untuk kekerasan massal... tetapi memilih tidak bertindak, maka netralitas adalah ilusi."
 
 ### peran **[Big Tech](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/BigTech)** dalam ekosistem   Military AI Zionist Israel  dan Perspektif Big Tech & Infrastruktur Digital
  
