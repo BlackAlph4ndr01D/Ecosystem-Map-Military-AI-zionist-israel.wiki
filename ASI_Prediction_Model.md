@@ -1,5 +1,5 @@
 
-## Kerangka Prediktif Risiko Menuju Artificial Superintelligence (ASI)  ↪️ ASI_Prediction_Model  
+## Kerangka Prediktif Risiko Menuju Artificial Superintelligence (ASI)  ↪️ [ASI_Prediction_Model](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ASI-(Artificial-Super-Intelligence))  ▶️🐍 [ANACONDA PROTOCOL](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ANACONDA-PROTOCOL)
 
   Model ini **bukan ramalan deterministik**. Ia adalah **peta risiko** untuk mengenali kapan sistem AI,  melampaui kendali manusia—terutama dalam konteks militer & pengawasan.
   
@@ -21,14 +21,8 @@
 
 ## Variabel Utama dalam Prediksi
 
-### 1. Autonomy Gradient, **Pertanyaan kunci:**  Seberapa jauh sistem mengambil keputusan tanpa manusia?
-
+### 1. Autonomy Gradient, **Pertanyaan kunci:**  Seberapa jauh sistem mengambil keputusan tanpa manusia? **Indikator:** 🎯 auto-targeting ➡self-prioritization➡minim override manusia 
  
-**Indikator:**
-- auto-targeting
-- self-prioritization
-- minim override manusia
-
 **Status Risiko:**
 - Rendah → Assistive AI
 - Menengah → Tactical AI
@@ -38,9 +32,7 @@
 ---
 
 ### 2. Data Totality **Pertanyaan:**  Apakah sistem memiliki akses ke *seluruh spektrum data kehidupan manusia*? **Contoh:** >> komunikasi, lokasi, biometrik, relasi sosial, perilaku harian
- 
- 
-
+  
 > Gaza & Tepi Barat berfungsi sebagai **laboratorium ekstrem** data total.
 
 ---
@@ -66,25 +58,19 @@ Jika manusia hanya “klik setuju” → risiko melonjak.
 ### 5. Institutional Incentive Alignment : **Pertanyaan:**  Siapa yang diuntungkan jika sistem tidak dihentikan? **Faktor:**
  >> militer↗kontraktor Big Tech↗vendor data↗kepentingan geopolitik 🧭
   
-## “ASI tidak lahir dari mesin saja, tapi dari institusi yang menolak berhenti” Artinya: **bahaya terbesar bukan pada kecerdasan AI, tapi pada ketidakmampuan manusia–institusi untuk menarik rem.**
- 
- 
+## “ASI tidak lahir dari mesin saja, tapi dari zionis israel yang menolak berhenti” Artinya: **bahaya terbesar bukan pada kecerdasan AI, tapi pada ketidakmampuan manusia–institusi untuk menarik rem.**
+  
+## 1. Mesin Tidak Punya keinginan secara emosi layaknya manusia → institusi dalam hal ini yang bertindak adalah zionis israel Punya
 
-## 1. Mesin Tidak Punya Nafsu → Institusi Punya
+AI **tidak punya kehendak**. Ia:
 
-AI **tidak punya kehendak**.
-Ia:
 
 * mengoptimalkan tujuan yang diberikan
 * mengikuti insentif yang ditanamkan
 * memperkuat pola yang dianggap “berhasil”
 
-Yang punya **nafsu menang**, **takut kalah**, **takut kehilangan legitimasi**, adalah:
-
-* militer
-* negara
-* korporasi
-* birokrasi keamanan
+Yang punya **keinginan secara emosi menang**, **takut kalah**, **takut kehilangan legitimasi**, adalah (militer, negara, korporasi, birokrasi keamanan). Namun dalam hal ini adalah zionis israel
+ 
 
 > ASI lahir saat **mesin taat**, tapi **institusi keras kepala**.
 
