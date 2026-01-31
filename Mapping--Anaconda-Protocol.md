@@ -16,11 +16,11 @@
 >> Data Integrity Schema (The "Signature"), Agar fakta tidak hilang atau dimanipulasi oleh AI musuh, setiap data harus memiliki Metadata Autentikasi:
 
 
-- [Timestamp_T+0]: Waktu kejadian asli (Penting untuk membongkar narasi yang terlambat/diubah).
+- [[Timestamp_T+0]]: Waktu kejadian asli (Penting untuk membongkar narasi yang terlambat/diubah).
 
-- [Source_Verification]: Klasifikasi sumber (Primer/Sekunder).
+- [[Source_Verification]]: Klasifikasi sumber (Primer/Sekunder).
 
-- [ASI_Prediction_Model]: Catatan tentang bagaimana AI militer seharusnya bertindak vs apa yang sebenarnya terjadi.
+- [[ASI_Prediction_Model]]: Catatan tentang bagaimana AI militer seharusnya bertindak vs apa yang sebenarnya terjadi.
 
 >> Keamanan "Hantu" (The Ghost Strategy) Agar tidak diserang lagi seperti yang kamu alami di Linux:
 
