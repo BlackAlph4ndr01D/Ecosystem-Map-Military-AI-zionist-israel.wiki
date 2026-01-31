@@ -224,3 +224,5 @@ Dalam kerangka **Anaconda Protocol**:
 - menolak/membantah klaim “AI netral”
 -   menunjukkan awal kriminalisasi massal
 - menjadi dasar evaluasi hukum dan etika di masa depan  
+
+## [[HOME]]
