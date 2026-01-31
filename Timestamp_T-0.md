@@ -70,12 +70,12 @@ Ini menciptakan:
 - normalisasi korban sipil
 - kriminalisasi kehidupan sehari-hari
 
-T0 yang rusak → rantai kekerasan berjalan tanpa rem.
+**T0 yang rusak → rantai kekerasan berjalan tanpa rem.**
 
 ---
 
-## Hubungan dengan Anaconda Protocol
-Dalam kerangka **Anaconda Protocol**:
+## Hubungan dengan [[Anaconda Protocol]] , Dalam kerangka **Anaconda Protocol**:
+
 - T0 adalah titik lilitan pertama
 - jika tidak dihentikan di sini, loop akan mengencang dengan sendirinya. Tidak ada koreksi di tengah jalan jika fondasi awal sudah salah.
   
