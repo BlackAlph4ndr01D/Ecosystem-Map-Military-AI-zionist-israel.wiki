@@ -1,5 +1,5 @@
  
-## Military AI Israel — Pemetaan Deskriptif (Non-Operasional) >>  Daftar Sistem AI Militer dalam Ecosystem Map  
+### Military AI Israel — Pemetaan Deskriptif (Non-Operasional) >>  Nama-nama Sistem AI Militer dalam Ecosystem Map  
 
   Halaman ini mencatat **nama-nama sistem** (dikenal publik, dilaporkan media, atau disebut dokumen resmi) yang membentuk **ekosistem AI militer**.   Fokus pada **fungsi struktural & dampak**, bukan spesifikasi teknis.
 
