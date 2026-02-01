@@ -58,7 +58,7 @@ Jika manusia hanya “klik setuju” → risiko melonjak.
 ### 5. Institutional Incentive Alignment : **Pertanyaan:**  Siapa yang diuntungkan jika sistem tidak dihentikan? **Faktor:**
  >> militer↗kontraktor Big Tech↗vendor data↗kepentingan geopolitik 🧭
   
-## “ASI tidak lahir dari mesin saja, tapi dari zionis israel yang menolak berhenti” Artinya: **bahaya terbesar bukan pada kecerdasan AI, tapi pada ketidakauan zionis untuk menarik rem.**
+## “ASI tidak lahir dari mesin saja, tapi dari zionis israel yang menolak berhenti” Artinya: **bahaya terbesar bukan pada kecerdasan AI, tapi pada *ketidakmauan zionis* untuk menarik rem.**
   
 ## 1. Mesin Tidak Punya keinginan secara emosi layaknya manusia → institusi dalam hal ini yang bertindak adalah zionis israel Punya
 
