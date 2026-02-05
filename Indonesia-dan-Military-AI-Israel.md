@@ -23,14 +23,26 @@ Big Tech menyediakan **lapisan non-kinetik** yang krusial:
 ## 2. Stack Integrasi (Abstrak)
 
 Big Tech Infrastructure
-↓
-AI Tooling & Data Platforms
-↓
-Military AI Systems (Targeting, Surveillance, C4I)
-↓
-Operational Decisions
-↓
-Civilian Impact
+
+   ⬇️
+
+ AI Tooling & Data Platforms
+
+
+   ⬇️
+
+ Military AI Systems (Targeting, Surveillance, C4I)
+
+   ⬇️
+
+
+ Operational Decisions
+
+   ⬇️
+
+
+ Civilian Impact
+
 
 
 
