@@ -12,9 +12,9 @@
 
 * [Level 4 (The Hardware)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Level-4-%28The-Hardware%29): Lockheed, Caterpillar, Rafael (Physical Execution).
 ---
-### The Layer
+##  The Layer
 
-1. Layer A — AI Systems (WHAT) >> Sistem AI konkret yang melakukan fungsi tertentu (alat)
+>> 1. [[Layer A — AI Systems (WHAT)]] >> Sistem AI konkret yang melakukan fungsi tertentu (alat)
 * Lavender (human targeting)
 
 * Gospel / Habsora (building targeting)
@@ -25,7 +25,7 @@
 
 * Drone autonomy (Harop, MAGNI Swarm)
 
-2. Layer B — IDF Tech Stack & Executor Units (WHO + HOW) >> Unit yang mengoperasikan, mengintegrasikan, dan mengeksekusi (pelaku)
+>> 2. [[Layer B — IDF Tech Stack & Executor Units (WHO + HOW)]] >> Unit yang mengoperasikan, mengintegrasikan, dan mengeksekusi (pelaku)
 * Unit 8200 → SIGINT, data fusion, AI training
 
 * Unit 9900 → GEOINT, satellite & visual intelligence
@@ -36,7 +36,7 @@
 
 * Mossad → external intelligence & testing ground abroad
 
-3.  Layer C — Ecosystem Big Tech & Institutional Loop (WHY IT SCALES), Infrastruktur yang memungkinkan sistem itu hidup terus, ini adalah "the machine"
+>> 3.  [[Layer C — Ecosystem Big Tech & Institutional Loop (WHY IT SCALES)]], Infrastruktur yang memungkinkan sistem itu hidup terus, ini adalah "the machine"
 * Cloud & compute
 
 * AI tooling & MLOps
