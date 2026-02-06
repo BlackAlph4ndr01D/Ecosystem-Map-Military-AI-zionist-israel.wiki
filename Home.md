@@ -1,8 +1,7 @@
+  ## Welcome to the Map Military-AI-zionist-israel wiki!
+ ##### catatan untuk pembaca masa depan 🧐👉 [[Source_Verification]]
+--- 
  
-## Welcome to the Map Military-AI-zionist-israel wiki!
-
-##### catatan untuk pembaca masa depan 🧐👉 [[Source_Verification]]
----
 ### Peta ekosistem Military AI Zionist per Januari 2026. Data ini dari laporan investigasi, kontrak publik, dan struktur korporasi yang sering disembunyikan. 
  
 * [Level 1 (The Trigger)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Level-1-%28The-Trigger%29): Google, Amazon, Microsoft (Cloud & Power).
@@ -12,6 +11,43 @@
 * [Level 3 (The Edge)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Level-3-%28The-Edge%29): Oosto, Corsight, NSO (Field Surveillance).
 
 * [Level 4 (The Hardware)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Level-4-%28The-Hardware%29): Lockheed, Caterpillar, Rafael (Physical Execution).
+---
+### The Layer
+
+1. Layer A — AI Systems (WHAT) >> Sistem AI konkret yang melakukan fungsi tertentu (alat)
+* Lavender (human targeting)
+
+* Gospel / Habsora (building targeting)
+
+* Where’s Daddy? (home-tracking)
+
+* Fire Weaver 2 (automated fire coordination)
+
+* Drone autonomy (Harop, MAGNI Swarm)
+
+2. Layer B — IDF Tech Stack & Executor Units (WHO + HOW) >> Unit yang mengoperasikan, mengintegrasikan, dan mengeksekusi (pelaku)
+* Unit 8200 → SIGINT, data fusion, AI training
+
+* Unit 9900 → GEOINT, satellite & visual intelligence
+
+* C4I Directorate → battle management & real-time command
+
+* Air Force / Artillery Corps → kinetic execution
+
+* Mossad → external intelligence & testing ground abroad
+
+3.  Layer C — Ecosystem Big Tech & Institutional Loop (WHY IT SCALES), Infrastruktur yang memungkinkan sistem itu hidup terus, ini adalah "the machine"
+* Cloud & compute
+
+* AI tooling & MLOps
+
+* Venture capital & stealth startups
+
+* Academic–military pipeline
+
+* Legal & diplomatic shielding
+
+ 
 
 
 Berikut tabel komparatif mapping penggunaan militer AI zionist di wilayah Palestina
