@@ -47,10 +47,10 @@
 
 * Legal & diplomatic shielding
 
- 
+ ### [[Ecosystem (Big Tech → Israel → Global)]]
 
 
-Berikut tabel komparatif mapping penggunaan militer AI zionist di wilayah Palestina
+Berikut tabel komparatif mapping penggunaan militer AI zionist di wilayah Palestina 
 ---
 
 | **Category**                   | **Entity / System**                                                                 | **Role / Function**                                                                 |
