@@ -1,4 +1,7 @@
-Ini adalah pembedahan jalur pipa finansial yang mengalirkan modal dari kantong-kantong investor global menuju mesin perang bertenaga AI di lapangan. Dalam ekosistem ini, teknologi tidak pernah netral; ia adalah komoditas yang nilainya ditentukan oleh seberapa "mematikan" ia di medan uji.
+## Dalam ekosistem ini, teknologi tidak pernah netral; ia adalah komoditas yang nilainya ditentukan oleh seberapa "mematikan" ia di medan uji.
+
+
+Ini adalah pembedahan jalur pipa finansial yang mengalirkan modal dari kantong-kantong investor global menuju mesin perang bertenaga AI di lapangan. 
 
 Berikut adalah pelacakan aliran dana dari Hulu (Investor) ke Hilir (Senjata AI):
 
