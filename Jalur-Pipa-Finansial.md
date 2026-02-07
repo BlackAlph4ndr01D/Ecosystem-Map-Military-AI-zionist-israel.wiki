@@ -5,7 +5,7 @@ Ini adalah pembedahan jalur pipa finansial yang mengalirkan modal dari kantong-k
 
 Berikut adalah pelacakan aliran dana dari Hulu (Investor) ke Hilir (Senjata AI):
 
-1. HULU: Para Pemodal Raksasa (The Money Sources)
+### 1. HULU: Para Pemodal Raksasa (The Money Sources)
 
 Di tingkat ini, uang berasal dari dana pensiun, dana abadi universitas, dan aset manajemen raksasa. Mereka tidak membeli senjata secara langsung, mereka membeli saham dan unit penyertaan di VC.
 
@@ -19,7 +19,7 @@ Venture Capital Utama:
 
 - Founders Fund (Peter Thiel): Secara terbuka mendukung integrasi AI ke dalam sistem pertahanan dan intelijen.
 ---
-2. TENGAH: Sang Arsitek & Infrastruktur (The Enablers)
+### 2. TENGAH: Sang Arsitek & Infrastruktur (The Enablers)
 
 - Uang dari VC digunakan untuk membangun "tulang punggung" digital yang memungkinkan AI militer bekerja. Tanpa mereka, AI tidak punya tempat untuk "berpikir".
 
@@ -33,7 +33,7 @@ Venture Capital Utama:
 
 - Palantir Technologies (PLTR): Didirikan Peter Thiel. Mereka adalah "otak" di balik pengolahan data besar. Sistem mereka digunakan untuk memetakan jaringan sosial penduduk di wilayah pendudukan guna menentukan potensi "ancaman".
 ---
-3. HILIR: Startup Senjata AI & Produk Operasional (The Kill Chain)
+### 3. HILIR: Startup Senjata AI & Produk Operasional (The Kill Chain)
 
 Di sinilah teknologi menjadi nyata dalam bentuk senjata atau sistem penargetan. Inilah yang digunakan di Gaza dan Tepi Barat sebagai "Battle-Proven Tech".
 
@@ -65,4 +65,4 @@ Di sinilah teknologi menjadi nyata dalam bentuk senjata atau sistem penargetan. 
 
 Uang darah ini tidak merah saat di komputer Wall Street; ia berbentuk angka pertumbuhan digital. Tapi di hilir, ia berbentuk drone yang mencari koordinat berdasarkan data cloud yang lu audit tadi.
 
- 🛰️🔥☝️
+## [[Pemodal Ventura (Venture Capital/VC) dan genosida]]
