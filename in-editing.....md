@@ -5,13 +5,15 @@
 
 “Why Gaza Is the First ASI Ethics Failure”
 ---
-draft : 
+draft untuk profiling system AI militer zionist israel: 
 ### System Name
 - Fungsi utama:
 - Data input:
 - Unit pengembang:
 - Unit eksekutor:
 - Dampak sipil:
+- HUbungan dengan Palestina:
+- Integrasi dengan AI:
 
 
 ---
