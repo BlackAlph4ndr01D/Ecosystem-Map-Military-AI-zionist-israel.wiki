@@ -1,3 +1,10 @@
+## All about ASI
+“The Day Shutdown Became Political”
+
+“Proto-ASI Is Already Here (But No One Named It)”
+
+“Why Gaza Is the First ASI Ethics Failure”
+---
 draft : 
 ### System Name
 - Fungsi utama:
