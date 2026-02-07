@@ -51,6 +51,6 @@ Field Testing: Perusahaan tidak punya kantor di wilayah Palestina, tapi produkny
 
   Ini adalah Lilitan Terakhir dari [[Anaconda Protocol]]. Entitas Zionist israel tidak ingin genosida berhenti, karena berhentinya genosida berarti berhentinya aliran data gratis untuk riset mereka.
 
-[[Jalur Pipa Finansial]]
+# [[Jalur Pipa Finansial]]
 
  
