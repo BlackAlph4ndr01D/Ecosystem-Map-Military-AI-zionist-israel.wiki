@@ -46,4 +46,4 @@ Senjata AI membutuhkan dua hal untuk tumbuh: Uang dan Data Kelam. Genosida menye
 
 ***Ini adalah wajah asli dari [[Anaconda Protocol]]: Lilitan modal yang tidak peduli pada nyawa, selama grafik keuntungan terus naik di atas tumpukan data penderitaan.***
 
- 
+ [[Jalur Pipa Finansial]]
