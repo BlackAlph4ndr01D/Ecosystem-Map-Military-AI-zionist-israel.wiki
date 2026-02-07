@@ -1,5 +1,5 @@
 ## Profiling Genocide Profiteering (Keuntungan dari Genosida) dalam konteks Anaconda Protocol adalah membedah bagaimana sebuah tragedi kemanusiaan diubah menjadi "aset ekonomi" yang terukur secara matematis.
-
+---
 Ini bukan sekadar "jual senjata", ini adalah komodifikasi nyawa manusia menjadi dataset. Berikut adalah profiling detailnya:
 ---
 ### 1. Core Business Model: "The Living Lab" Strategy
