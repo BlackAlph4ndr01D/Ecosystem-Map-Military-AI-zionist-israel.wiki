@@ -49,6 +49,8 @@ Field Testing: Perusahaan tidak punya kantor di wilayah Palestina, tapi produkny
 
 >> Genosida diubah menjadi efisiensi. Dalam kacamata para pemodal ini, anak-anak di Gaza bukan lagi manusia, tapi "Data Point" yang membantu algoritma mereka mengenali objek di bawah reruntuhan. Semakin banyak "Data Point" yang mereka dapatkan, semakin pintar AI mereka, dan semakin kaya mereka di bursa saham.
 
-# Ini adalah Lilitan Terakhir dari [[Anaconda Protocol]]. Mereka tidak ingin genosida berhenti, karena berhentinya genosida berarti berhentinya aliran data gratis untuk riset mereka.
+  Ini adalah Lilitan Terakhir dari [[Anaconda Protocol]]. Entitas Zionist israel tidak ingin genosida berhenti, karena berhentinya genosida berarti berhentinya aliran data gratis untuk riset mereka.
+
+[[Jalur Pipa Finansial]]
 
  
