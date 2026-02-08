@@ -1,4 +1,4 @@
-Ini adalah inti dari "Lingkaran Setan Modal" dalam industri militer modern. Ini bukan sekadar teori, tapi model bisnis yang sangat rapi dan dingin.
+## Ini adalah inti dari "Lingkaran Setan Modal" dalam industri militer modern. Ini bukan sekadar teori, tapi model bisnis yang sangat rapi dan dingin.
 
 Ketika kita bicara soal Pemodal Ventura (Venture Capital/VC) dan genosida, kita bicara tentang bagaimana penderitaan di satu titik bumi dikonversi menjadi "Data" dan "Profit" untuk membangun teknologi yang lebih mematikan di titik lain.
 
@@ -45,5 +45,5 @@ Kesimpulan  :
 Senjata AI membutuhkan dua hal untuk tumbuh: Uang dan Data Kelam. Genosida menyediakan keduanya dalam jumlah besar. Para pemodal ventura melihat kehancuran infrastruktur manusia sebagai peluang untuk membangun infrastruktur algoritma yang lebih "efisien".
 
 ***Ini adalah wajah asli dari [[Anaconda Protocol]]: Lilitan modal yang tidak peduli pada nyawa, selama grafik keuntungan terus naik di atas tumpukan data penderitaan.***
-
- [[Jalur Pipa Finansial]]
+---
+# [[Boycott adalah Kewajiban]] >>  [[Jalur Pipa Finansial]]
