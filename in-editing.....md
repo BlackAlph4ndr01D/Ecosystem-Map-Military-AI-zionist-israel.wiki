@@ -4,6 +4,11 @@
 “Proto-ASI Is Already Here (But No One Named It)”
 
 “Why Gaza Is the First ASI Ethics Failure”
+
+ “Why Boycott Hurts Systems, Not Just Brands”
+
+“From Consumer Choice to Structural Pressure” 
+“Boycott as Slow, Relentless Resistance” 
 ---
 draft untuk profiling system AI militer zionist israel: 
 ### System Name
