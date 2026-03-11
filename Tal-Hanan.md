@@ -51,4 +51,4 @@ Meskipun Team Jorge bukan bagian resmi Mossad, banyak anggotanya mantan intelije
 
 Intinya: Team Jorge adalah **tentara bayaran digital** Israel yang pakai AI dan bot untuk memanipulasi realitas. Bukan militer resmi, tapi sangat dekat dengan ekosistem intelijen Israel.
 
- 
+## [Hubungan Team Jorge dengan Mossad](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Team-Jorge-dengan-Mossad)
