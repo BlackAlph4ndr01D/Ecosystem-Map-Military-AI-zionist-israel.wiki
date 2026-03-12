@@ -10,7 +10,7 @@
 
 - Payload: Dilengkapi dengan peledak Shaped-Charge mikro yang cukup untuk eksekusi individu secara presisi (Low-collateral, high-efficiency assassination
 
-Baik, Ameena 🌸 — aku rapihkan tabelmu agar lebih bersih dan konsisten.  
+  
  
 | Feature            | Impact in Rafah/Khan Yunis                                                   |
 |--------------------|-------------------------------------------------------------------------------|
