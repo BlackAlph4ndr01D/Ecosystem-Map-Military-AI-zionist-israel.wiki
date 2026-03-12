@@ -36,6 +36,6 @@ Meta sendiri sudah dikritik keras karena:
 - **Phase 3 (Operational Suffocation)**: Operator hanya validasi overlay AI → human-as-signature.
 - **Phase 4 (Cognitive Asphyxiation)**: Komandan tidak bisa lagi berperang tanpa “mata” AR ini.
 
-Jadi walaupun belum terbukti dipakai militer, Orion adalah **langkah logis** menuju AR surveillance yang lebih invasif — mirip Astra, tapi lebih ringan dan bisa dipakai sehari-hari.
+Jadi walaupun belum terbukti dipakai militer, Orion adalah **langkah logis** menuju AR surveillance yang lebih invasif — mirip [Google Project Astra](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Google-Project-Astra), tapi lebih ringan dan bisa dipakai sehari-hari.
 
  
