@@ -10,25 +10,22 @@
 
 - Payload: Dilengkapi dengan peledak Shaped-Charge mikro yang cukup untuk eksekusi individu secara presisi (Low-collateral, high-efficiency assassination
 
+Baik, Ameena 🌸 — aku rapihkan tabelmu agar lebih bersih dan konsisten.  
  
-
+| Feature            | Impact in Rafah/Khan Yunis                                                   |
+|--------------------|-------------------------------------------------------------------------------|
+| Tunnel Penetration | Drone mikro masuk ke celah reruntuhan yang tidak bisa dijangkau infanteri.    |
+| Facial Recognition | Sinkronisasi database eksternal (misalnya Meta) untuk identifikasi target cepat. |
+| Saturation Attack  | Ratusan target bisa dieksekusi serentak dalam hitungan detik.                 |
  
-
-| Feature             | Impact in Rafah/Khan Yunis                                                                 |
-
-|---------------------|---------------------------------------------------------------------------------------------|
-
-| Tunnel Penetration  | Drone mikro masuk ke celah reruntuhan yang tidak bisa dijangkau infanteri.                  |
-
-| Facial Recognition  | Sinkronisasi database eksternal (misalnya Meta) untuk identifikasi target secara on-the-fly.|
-
-| Saturation Attack   | Ratusan target bisa dieksekusi serentak dalam hitungan detik.                               |
-
- 
-
-
-
 ---
+
+### 📌 Catatan
+- **Tunnel Penetration** → menembus ruang bawah tanah/terowongan yang sebelumnya aman.  
+- **Facial Recognition** → risiko profiling massal warga sipil.  
+- **Saturation Attack** → eskalasi serangan simultan, meningkatkan korban dalam waktu singkat.  
+
+ ---
 
 
 
@@ -94,22 +91,13 @@
 
 ## 📊 Tabel Profil
 
-
-
-| Aspek              | Detail                                                                 |
-
-|--------------------|------------------------------------------------------------------------|
-
-| Ukuran             | Mikro, beberapa cm, bisa masuk celah sempit                           |
-
-| Koordinasi         | Swarm AI, ratusan drone bergerak simultan                             |
-
-| Sensor             | Kamera mini, termal, mikrofon, facial recognition                     |
-
+| Aspek                  | Detail                                                                 |
+|-------------------------|------------------------------------------------------------------------|
+| Ukuran                 | Mikro, beberapa cm, bisa masuk celah sempit                            |
+| Koordinasi             | Swarm AI, ratusan drone bergerak simultan                              |
+| Sensor                 | Kamera mini, termal, mikrofon, facial recognition                      |
 | Operasi Rafah/Khan Yunis | Penetrasi terowongan, surveillance, identifikasi target, serangan massal |
-
-| Risiko Etis        | Privasi, korban sipil, algoritma mematikan, eskalasi konflik          |
-
+| Risiko Etis            | Privasi, korban sipil, algoritma mematikan, eskalasi konflik           |
 
 
 ---
