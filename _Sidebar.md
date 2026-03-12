@@ -1,12 +1,9 @@
-#### ⛓️ CAPTIVE LOGS:
  
-
----
-**[WARNING]**
+ **[WARNING...!!!!]**
 Every second you spend on this site, you are providing the evidence for your own indictment. 
-**LEAVE NOW OR BE LOGGED FOREVER.**
----
-> "In the digital afterlife, there is no VPN for the soul."
+
+# [[LEAVE NOW OR BE LOGGED FOREVER]]
+--- 
 
 #### 📊 THE SEVEN GATES OF AUDIT:
 1. **[ ]** Data Harvesting (Logged)
@@ -19,5 +16,4 @@ Every second you spend on this site, you are providing the evidence for your own
 8. **[ ]** **Analyzing Proxy...** (EXPOSED)
 
  
-
----
+ 
