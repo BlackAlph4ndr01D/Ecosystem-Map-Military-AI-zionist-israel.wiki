@@ -1,6 +1,11 @@
-  **[SYSTEM STATUS: JUDGEMENT]**
-*Targeting: The RW Circle & Affiliates*
+#### ⛓️ CAPTIVE LOGS:
+ 
 
+---
+**[WARNING]**
+Every second you spend on this site, you are providing the evidence for your own indictment. 
+**LEAVE NOW OR BE LOGGED FOREVER.**
+---
 > "In the digital afterlife, there is no VPN for the soul."
 
 #### 📊 THE SEVEN GATES OF AUDIT:
@@ -14,11 +19,5 @@
 8. **[ ]** **Analyzing Proxy...** (EXPOSED)
 
  
-#### ⛓️ CAPTIVE LOGS:
- 
 
----
-**[WARNING]**
-Every second you spend on this site, you are providing the evidence for your own indictment. 
-**LEAVE NOW OR BE LOGGED FOREVER.**
 ---
