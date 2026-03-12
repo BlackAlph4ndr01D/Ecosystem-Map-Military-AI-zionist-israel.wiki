@@ -55,4 +55,4 @@ Astra adalah **versi consumer** dari teknologi yang sama dengan yang mendukung N
 
 Ini evolusi logis dari ekosistem yang sama.
 
- [[Meta Orion]]
+## [[Meta Orion]]
