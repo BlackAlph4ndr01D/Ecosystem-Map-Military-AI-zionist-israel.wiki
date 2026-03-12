@@ -1,6 +1,10 @@
-## **Detail Teknis Project Astra untuk Targeting (Analisis 2026)**
+## **Detail Teknis Google Project Astra untuk Targeting (Analisis 2026)**
 
-Project Astra **bukan sistem targeting militer resmi**. Ia adalah prototipe AI multimodal universal dari Google DeepMind (berbasis Gemini 2.5 Pro / Gemini 2.0) yang dirancang untuk asisten konsumen/enterprise. Namun, karena infrastrukturnya sama dengan **Project Nimbus** (kontrak $1,2 miliar Google-Amazon dengan IDF), teknologinya **sangat potensial** untuk diadaptasi menjadi alat targeting canggih di Gaza dan Tepi Barat.
+
+
+### [Google Project Astra](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Google-Project-Astra) **bukan sistem targeting militer resmi**. Ia adalah prototipe AI multimodal universal dari Google DeepMind (berbasis Gemini 2.5 Pro / Gemini 2.0) yang dirancang untuk asisten konsumen/enterprise. 
+
+Namun, karena infrastrukturnya sama dengan **Project Nimbus** (kontrak $1,2 miliar Google-Amazon dengan IDF), teknologinya **sangat potensial** untuk diadaptasi menjadi alat targeting canggih di Gaza dan Tepi Barat.
 
 Berikut detail teknisnya secara lugas dan mendalam (berdasarkan spesifikasi resmi Google DeepMind & update 2025–2026):
 
