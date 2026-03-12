@@ -1,6 +1,6 @@
 **Alternatif AI Proteksi Hasbara (Selain Cyabra)**
 
-Selain **[Cyabra]()** (yang paling populer untuk proteksi akun hasbara, Team Jorge, dan unit influence IDF), ada beberapa sistem AI lain yang digunakan atau mirip fungsinya. Kebanyakan berasal dari perusahaan Israel (karena ekosistem intelijen mereka kuat di bidang ini).
+Selain **[Cyabra](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Cyabra,-proteksi-akun-&-narasi)** (yang paling populer untuk proteksi akun hasbara, Team Jorge, dan unit influence IDF), ada beberapa sistem AI lain yang digunakan atau mirip fungsinya. Kebanyakan berasal dari perusahaan Israel (karena ekosistem intelijen mereka kuat di bidang ini).
 
 Berikut alternatif utama yang paling relevan untuk **proteksi akun dari mass reporting, coordinated attacks, dan disinformation defense**:
 
