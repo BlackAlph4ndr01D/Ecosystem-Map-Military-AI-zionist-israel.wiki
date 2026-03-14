@@ -152,16 +152,30 @@ Big Data Analytics | Nama insinyur di dokumen teknis startup cyber | Laporan tek
 <p>📌 <strong>Kesimpulan:</strong>  <br>
 Nama‑nama <em>Tech‑Ops</em> Israel hingga 2026 memang ada, tapi mereka hanya muncul di <strong>metadata software, paten algoritma, dan dokumen teknis</strong>. Mereka adalah “tangan teknis” yang membangun sistem bot dan solusi <em>cyber defense</em>, menjadikan mereka lapisan paling tersembunyi dalam hierarki faksi.</p>
 ---
-<html><head></head><body>
-Inventor (Inisial/Nama Jejak) | Perusahaan/Unit Terkait | Judul Paten / Fokus Teknologi (2025-2026) | Bidang "Superbot"
--- | -- | -- | --
-Itai T. & Team (Ex-IDF Cyber) | Intezer / Startup 'Glow' | Autonomous AI-Driven Spy Campaign Detectors | Cyber Espionage AI
-Nir Z. & Ehud S. | Cylake (New Stealth Startup) | AI-Driven Security Platform for Non-Public Cloud | Deep Infrastructure AI
-Lior S. & Gambit Team | Gambit Security | Dynamic Survival Algorithms for Evolving Cyber Threats | Adaptive AI Ops
-Shahar S. & Team | Cyabra (Metadata Pattern) | Method for Analyzing Coordinated Behavioral Mirroring | Bot System Manipulation
-Insinyur Unit 8200 | Israel Innovation Authority | Real-time Signal Analysis in Urban Combat Zones | Metadata Harvesting
+ 
+Superbot Tech-Ops" Israel (Data Terkini 2025–2026)
 
-</body></html>
+
+ Nama-nama ini biasanya muncul sebagai Inventor di dokumen WIPO/USPTO:
+
+# Superbot Tech‑Ops Israel (2025–2026)
+
+| Inventor (Inisial/Nama Jejak) | Perusahaan / Unit Terkait       | Judul Paten / Fokus Teknologi (2025–2026)              | Bidang "Superbot"          |
+|-------------------------------|---------------------------------|--------------------------------------------------------|-----------------------------|
+| Itai T. & Team (Ex‑IDF Cyber) | Intezer / Startup 'Glow'        | Autonomous AI‑Driven Spy Campaign Detectors            | Cyber Espionage AI          |
+| Nir Z. & Ehud S.              | Cylake (New Stealth Startup)    | AI‑Driven Security Platform for Non‑Public Cloud       | Deep Infrastructure AI      |
+| Lior S. & Gambit Team         | Gambit Security                 | Dynamic Survival Algorithms for Evolving Cyber Threats | Adaptive AI Ops             |
+| Shahar S. & Team              | Cyabra (Metadata Pattern)       | Method for Analyzing Coordinated Behavioral Mirroring  | Bot System Manipulation     |
+| Insinyur Unit 8200            | Israel Innovation Authority     | Real‑time Signal Analysis in Urban Combat Zones        | Metadata Harvesting         |
+
+Inventor (Inisial/Nama Jejak) Perusahaan/Unit TerkaitJudul Paten / Fokus Teknologi (2025-2026) Bidang "Superbot"
+- Itai T. & Team (Ex-IDF Cyber)Intezer / Startup 'Glow'Autonomous AI-Driven Spy Campaign DetectorsCyber Espionage 
+- AINir Z. & Ehud S.Cylake (New Stealth Startup)AI-Driven Security Platform for Non-Public CloudDeep Infrastructure 
+- AILior S. & Gambit TeamGambit SecurityDynamic Survival Algorithms for Evolving Cyber ThreatsAdaptive AI Ops
+- Shahar S. & Team Cyabra (Metadata Pattern)Method for Analyzing Coordinated Behavioral MirroringBot System Manipulation
+- Insinyur Unit 8200Israel Innovation AuthorityReal-time Signal Analysis in Urban Combat ZonesMetadata Harvesting
+
+## [[Spongebob Square Pants]]
 ---
  
  
