@@ -54,6 +54,71 @@ Individu yang duduk di kementerian (seperti kementerian urusan strategis) yang b
 |              | Staf senior di Kantor Perdana Menteri (unit komunikasi global) | Artikel investigasi, dokumen resmi    |
 |              | Koordinator Dana untuk NGO luar negeri                     | Laporan audit, publikasi NGO          |
 
+---
+<html><head></head><body><p><strong>Selain Ron Dermer dan Eyal Zamir, ada sejumlah pejabat lain yang tipikal masuk kategori <em>The Liaison</em> karena duduk di kementerian strategis atau unit pemerintah yang menghubungkan kebijakan dengan operasi eksternal. Mereka bukan pendiri startup, melainkan birokrat atau politisi yang menyalurkan dana dan arah kebijakan.</strong></p>
+<hr>
+<h2>📊   Nama Tipikal <em>The Liaison</em> (Awal 2025/2026)</h2>
+
+Nama / Jabatan | Peran Utama | Pola Keterlihatan Publik
+-- | -- | --
+Ron Dermer | Menteri Urusan Strategis (2022–2025) | Negosiator utama, fokus Iran & kontra‑BDS; sering muncul di media internasional   ממשלת ישראל  Wikipedia
+Eyal Zamir | Direktur Jenderal Kementerian Pertahanan (2023–2025), lalu Kepala Staf IDF | Ahli operasi militer, menangani ancaman terowongan Gaza; muncul di laporan kebijakan   ממשלת ישראל
+Avigdor Lieberman | Politisi, pernah menjadi Menteri Urusan Strategis (2006) | Nama muncul dalam sejarah pembentukan kementerian   Wikipedia
+Avi Dichter | Mantan Menteri Keamanan Dalam Negeri, terkait awal pembentukan kementerian | Disebut dalam sejarah kementerian strategis   Wikipedia
+Staf Senior PMO | Koordinator komunikasi global di Kantor Perdana Menteri | Nama muncul di dokumen resmi, laporan investigasi NGO
+
+
+<hr>
+<h3>📌 Pola Keterlihatan</h3>
+<ul>
+<li><strong>The Liaison</strong> → biasanya pejabat kementerian atau staf senior, bukan figur startup.</li>
+<li>Nama mereka muncul di <strong>dokumen anggaran</strong>, <strong>laporan NGO</strong>, atau <strong>investigasi media</strong>, bukan di profil LinkedIn teknologi.</li>
+<li>Fokus utama: <strong>kontra‑BDS, ancaman Iran, diplomasi Abraham Accords</strong>, dan penyaluran dana ke NGO/influencer luar negeri.</li>
+</ul>
+<hr>
+<h2>⚖️ Analisis</h2>
+<ul>
+<li><strong>Architects</strong> → Nir Lempert, Hadar Avtalion, Gil Shwed, dll. → wajah publik startup.</li>
+<li><strong>Liaisons</strong> → Ron Dermer, Eyal Zamir, Avigdor Lieberman, Avi Dichter → pejabat kementerian strategis.</li>
+<li><strong>Tech‑Ops</strong> → insinyur teknis, nama muncul di metadata software/paten.</li>
+</ul>
+<hr>
+<p>📌 <strong>Kesimpulan:</strong>  <br>
+Nama‑nama seperti <strong>Ron Dermer, Eyal Zamir, Avigdor Lieberman, Avi Dichter</strong> adalah contoh tipikal <em>The Liaison</em>. Mereka berfungsi sebagai penghubung kebijakan dan dana, berbeda dari <em>The Architect</em> (pendiri startup alumni 8200/Talpiot) dan <em>The Tech‑Ops</em> (insinyur teknis).</p>
+  [[(Architect → Liaison → Tech‑Ops)]]  
+
+---
+
+## 📊 Contoh Nama Tipikal *The Liaison* (Awal 2025/2026)
+
+| Nama / Jabatan            | Peran Utama                                    | Pola Keterlihatan Publik                          |
+|----------------------------|-----------------------------------------------|---------------------------------------------------|
+| **Ron Dermer**             | Menteri Urusan Strategis (2022–2025)          | Negosiator utama, fokus Iran & kontra‑BDS; sering muncul di media internasional   [[ממשלת ישראל](https://www.gov.il/en/departments/Units/ministry_of_strategic_affairs)](https://www.gov.il/en/departments/Units/ministry_of_strategic_affairs)  [[Wikipedia](https://en.wikipedia.org/wiki/Ministry_of_Strategic_Affairs)](https://en.wikipedia.org/wiki/Ministry_of_Strategic_Affairs) |
+| **Eyal Zamir**             | Direktur Jenderal Kementerian Pertahanan (2023–2025), lalu Kepala Staf IDF | Ahli operasi militer, menangani ancaman terowongan Gaza; muncul di laporan kebijakan   [[ממשלת ישראל](https://www.gov.il/en/departments/Units/ministry_of_strategic_affairs)](https://www.gov.il/en/departments/Units/ministry_of_strategic_affairs) |
+| **Avigdor Lieberman**      | Politisi, pernah menjadi Menteri Urusan Strategis (2006) | Nama muncul dalam sejarah pembentukan kementerian   [[Wikipedia](https://en.wikipedia.org/wiki/Ministry_of_Strategic_Affairs)](https://en.wikipedia.org/wiki/Ministry_of_Strategic_Affairs) |
+| **Avi Dichter**            | Mantan Menteri Keamanan Dalam Negeri, terkait awal pembentukan kementerian | Disebut dalam sejarah kementerian strategis   [[Wikipedia](https://en.wikipedia.org/wiki/Ministry_of_Strategic_Affairs)](https://en.wikipedia.org/wiki/Ministry_of_Strategic_Affairs) |
+| **Staf Senior PMO**        | Koordinator komunikasi global di Kantor Perdana Menteri | Nama muncul di dokumen resmi, laporan investigasi NGO |
+
+---
+
+### 📌 Pola Keterlihatan
+- **The Liaison** → biasanya pejabat kementerian atau staf senior, bukan figur startup.  
+- Nama mereka muncul di **dokumen anggaran**, **laporan NGO**, atau **investigasi media**, bukan di profil LinkedIn teknologi.  
+- Fokus utama: **kontra‑BDS, ancaman Iran, diplomasi Abraham Accords**, dan penyaluran dana ke NGO/influencer luar negeri.  
+
+---
+
+## ⚖️ Analisis
+- **Architects** → Nir Lempert, Hadar Avtalion, Gil Shwed, dll. → wajah publik startup.  
+- **Liaisons** → Ron Dermer, Eyal Zamir, Avigdor Lieberman, Avi Dichter → pejabat kementerian strategis.  
+- **Tech‑Ops** → insinyur teknis, nama muncul di metadata software/paten.  
+
+---
+
+📌 **Kesimpulan:**  
+Nama‑nama seperti **Ron Dermer, Eyal Zamir, Avigdor Lieberman, Avi Dichter** adalah contoh tipikal *The Liaison*. Mereka berfungsi sebagai penghubung kebijakan dan dana, berbeda dari *The Architect* (pendiri startup alumni 8200/Talpiot) dan *The Tech‑Ops* (insinyur teknis).  
+
+Mau aku buatkan **diagram hierarki faksi lengkap** (Architect → Liaison → Tech‑Ops) dengan contoh nama nyata di tiap level, biar lebih visual untuk repo/wiki kamu?
 
 ---
 ### The Tech-Ops (Operator Teknis):
