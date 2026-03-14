@@ -51,16 +51,6 @@ Nama-nama insinyur perangkat lunak yang secara spesifik membangun algoritma bot.
 
 ---
  
-| Kategori       | Jenis Nama yang Muncul                          | Sumber Publik yang Biasanya Terekspos                          |
-
-|----------------|-------------------------------------------------|---------------------------------------------------------------|
-
-| The Architect  | Mantan perwira Unit 8200/Aman, pendiri startup  | Profil LinkedIn, laporan bisnis, artikel media teknologi       |
-
-| The Liaison    | Pejabat kementerian strategis, penghubung dana  | Dokumen anggaran pemerintah, laporan NGO, investigasi media    |
-
-| The Tech-Ops   | Insinyur perangkat lunak, developer algoritma   | Metadata software, paten teknologi, dokumen teknis yang bocor  |
  
-
 
 ## [[Komposisi penggunaan Militer AI Zionist israel]]
