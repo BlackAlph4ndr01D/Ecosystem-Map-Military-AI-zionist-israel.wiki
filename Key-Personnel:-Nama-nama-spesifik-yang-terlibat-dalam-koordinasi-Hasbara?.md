@@ -45,6 +45,17 @@ Selain Nir Lempert, Hadar Avtalion, dan Ofir Ehrlich, ada banyak nama lain alumn
 
 Individu yang duduk di kementerian (seperti kementerian urusan strategis) yang bertugas menyalurkan dana ke "influencer" luar negeri atau organisasi NGO pendukung.
 
+## 📊 Contoh Pola Nama *The Liaison*
+
+| Kategori     | Jenis Nama yang Muncul                                     | Sumber Publik yang Biasanya Terekspos |
+|--------------|------------------------------------------------------------|---------------------------------------|
+| The Liaison  | Direktur Jenderal di Kementerian Urusan Strategis          | Dokumen anggaran, laporan kebijakan   |
+|              | Kepala Departemen Hubungan Internasional di Kementerian Luar Negeri | Laporan NGO, investigasi media        |
+|              | Staf senior di Kantor Perdana Menteri (unit komunikasi global) | Artikel investigasi, dokumen resmi    |
+|              | Koordinator Dana untuk NGO luar negeri                     | Laporan audit, publikasi NGO          |
+
+
+---
 ### The Tech-Ops (Operator Teknis):
 
 Nama-nama insinyur perangkat lunak yang secara spesifik membangun algoritma bot. Mereka ini jarang terekspos, tapi nama mereka sering muncul di metadata software atau dokumen teknis yang bocor.
