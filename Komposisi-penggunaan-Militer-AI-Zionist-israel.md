@@ -44,3 +44,12 @@ next...
 - [[Methodology: Cara mereka manipulasi algoritma di X (Twitter)?]]
 
 - [[Key Personnel: Nama-nama spesifik yang terlibat dalam koordinasi Hasbara?]]
+
+### Komparatif Faksi Intelijen-Startup Israel (2025–2026)
+
+| Faksi                | Contoh Nama / Jabatan                                                                 | Peran Utama                                                                 | Pola Keterlihatan Publik                          |
+|-----------------------|---------------------------------------------------------------------------------------|------------------------------------------------------------------------------|--------------------------------------------------|
+| **The Architect**     | Nir Lempert, Hadar Avtalion, Ofir Ehrlich, Gil Shwed, Shlomo Kramer, Marius Nacht     | Alumni Unit 8200/Talpiot, pendiri & CEO startup besar (Cognyte, Check Point) | Profil LinkedIn, laporan bisnis, artikel media   |
+| **The Liaison**       | Ron Dermer (Menteri Urusan Strategis), Eyal Zamir (Dirjen Pertahanan → Kepala Staf IDF), Avigdor Lieberman, Avi Dichter, Staf Senior PMO | Pejabat kementerian strategis, penghubung kebijakan & dana ke NGO/influencer | Dokumen anggaran, laporan NGO, investigasi media |
+| **The Tech‑Ops**      | Nama insinyur perangkat lunak, inventor algoritma, developer bot                      | Operator teknis, membangun algoritma bot & solusi cyber defense              | Metadata software, paten WIPO/Google, dokumen riset |
+| **Superbot Tech‑Ops** | Itai T. (Intezer/Glow), Nir Z. & Ehud S. (Cylake), Lior S. (Gambit Security), Shahar S. (Cyabra), Tim Unit 8200 (Israel Innovation Authority) | Inventor paten 2025–2026, fokus AI espionage, bot ops, adaptive AI           | Dokumen paten WIPO/USPTO, metadata teknis        |
