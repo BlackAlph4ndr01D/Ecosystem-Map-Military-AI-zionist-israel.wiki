@@ -151,8 +151,17 @@ Big Data Analytics | Nama insinyur di dokumen teknis startup cyber | Laporan tek
 <hr>
 <p>📌 <strong>Kesimpulan:</strong>  <br>
 Nama‑nama <em>Tech‑Ops</em> Israel hingga 2026 memang ada, tapi mereka hanya muncul di <strong>metadata software, paten algoritma, dan dokumen teknis</strong>. Mereka adalah “tangan teknis” yang membangun sistem bot dan solusi <em>cyber defense</em>, menjadikan mereka lapisan paling tersembunyi dalam hierarki faksi.</p>
+---
+<html><head></head><body>
+Inventor (Inisial/Nama Jejak) | Perusahaan/Unit Terkait | Judul Paten / Fokus Teknologi (2025-2026) | Bidang "Superbot"
+-- | -- | -- | --
+Itai T. & Team (Ex-IDF Cyber) | Intezer / Startup 'Glow' | Autonomous AI-Driven Spy Campaign Detectors | Cyber Espionage AI
+Nir Z. & Ehud S. | Cylake (New Stealth Startup) | AI-Driven Security Platform for Non-Public Cloud | Deep Infrastructure AI
+Lior S. & Gambit Team | Gambit Security | Dynamic Survival Algorithms for Evolving Cyber Threats | Adaptive AI Ops
+Shahar S. & Team | Cyabra (Metadata Pattern) | Method for Analyzing Coordinated Behavioral Mirroring | Bot System Manipulation
+Insinyur Unit 8200 | Israel Innovation Authority | Real-time Signal Analysis in Urban Combat Zones | Metadata Harvesting
 
-
+</body></html>
 ---
  
  
