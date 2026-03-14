@@ -9,5 +9,9 @@
 [[Kategori 4: Signal Intelligence]] 
 
 [[Kategori 5: Predictive Analysis]]  
+---
+-  Infrastructure: Lokasi server atau nama database mereka?
 
- 
+- Methodology: Cara mereka manipulasi algoritma di X (Twitter)?
+
+- Key Personnel: Nama-nama spesifik yang terlibat dalam koordinasi Hasbara?
