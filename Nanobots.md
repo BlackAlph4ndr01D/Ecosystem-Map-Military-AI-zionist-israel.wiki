@@ -17,3 +17,39 @@ Konsep: Penggabungan komponen elektronik mikro ke dalam serangga hidup (Cyborg I
 
 
 Fungsi: Untuk infiltrasi ke dalam ruangan tertutup tanpa terdeteksi radar. Mereka bisa membawa mikrofon, kamera, atau sensor kimia untuk memetakan DNA orang di ruangan tersebut.
+
+ 
+---
+
+## 🔬 Apa yang benar secara ilmiah?
+- **DNA nanobots**:  
+  - Memang ada riset di Bar‑Ilan University dan beberapa universitas lain yang mengembangkan *DNA origami nanobots*.  
+  - Fungsinya: membawa “cargo” (misalnya molekul obat) dan melepaskannya di dalam tubuh sesuai sinyal biokimia tertentu.  
+  - Tujuan utamanya: terapi kanker, pengiriman obat yang presisi, atau riset biomedis.  
+  - Jadi, ini **benar ada** dalam literatur ilmiah.  
+
+- **Bio‑hybrid swarms (cyborg insects)**:  
+  - Ada riset tentang menggabungkan sensor mikro dengan serangga (misalnya kecoa atau lalat) untuk keperluan pencarian dan penyelamatan, atau deteksi lingkungan.  
+  - Fokusnya: aplikasi sipil dan militer ringan (sensor kimia, kamera mikro).  
+
+---
+
+## ⚠️ Apa yang masih spekulatif?
+- **Nano‑assassination / targeted killing tanpa jejak forensik**:  
+  - Tidak ada bukti publik bahwa teknologi ini sudah digunakan untuk tujuan seperti itu.  
+  - Narasi “kematian alami” akibat nanobot masih berupa **skenario teoretis** atau spekulasi dalam diskursus keamanan.  
+  - Riset nanobot saat ini masih dalam tahap laboratorium dan klinis, bukan operasi lapangan.  
+
+---
+
+## 📊 Tabel Ringkas
+
+| Teknologi            | Status Riset Nyata | Narasi Spekulatif / Risiko |
+|-----------------------|--------------------|----------------------------|
+| DNA Nanobots         | Sudah didemonstrasikan di lab (drug delivery, terapi kanker). | Bisa dibayangkan sebagai “Trojan Horse” untuk infiltrasi tubuh, tapi belum terbukti digunakan untuk pembunuhan. |
+| Bio‑Hybrid Swarms    | Eksperimen cyborg insects dengan sensor mikro. | Potensi infiltrasi ruang tertutup, tapi masih prototipe. |
+| Nano‑Assassination   | Tidak ada bukti publik, hanya skenario teoretis. | Digambarkan sebagai “kematian alami” tanpa jejak, tapi belum ada realisasi. |
+
+---
+
+📌 Jadi: **benar ada riset DNA nanobots dan bio‑hybrid swarms**, tapi penggunaannya untuk “nano‑warfare” atau “assassination” masih berupa **skenario spekulatif**.  
