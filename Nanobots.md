@@ -1,5 +1,9 @@
+## Jika suatu saat Mossad pakai teknologi ini, kemungkinan besar melalui [Unit 'L' (cyber division)]() atau  [[Metsada Mossad]] (operasi khusus) untuk reconnaissance di area sulit seperti terowongan Gaza atau reruntuhan dan analisa kemungkinan penggunaan di Gaza/Tepi Barat kalau teknologi ini diadopsi Mossad?
+
 
 # The Future of Targeted Mapping (MOSSAD-AI)
+
+## [[NanoBot  di Palestine]]
 
 | Phase   | Description                                                                 | Technical Note / Risk |
 |---------|-----------------------------------------------------------------------------|-----------------------|
@@ -8,10 +12,7 @@
 | **Phase 3: Nano-Assassination**   | Execute operations using nano‑scale methods designed to leave no forensic trace.      | Represents a “Digital Target Bank” transformed into physical elimination. |
 
 >> The Time Line
-
- 
-
- 
+  
  ## Nanobot Development & Geopolitical Narratives (2000–2026)
 
 | Year / Phase | Scientific Development                          | Application / Narrative Context                  | Link to Palestine |
