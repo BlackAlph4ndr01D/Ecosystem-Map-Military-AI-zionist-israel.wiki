@@ -1,5 +1,9 @@
 Ya, kalau Mossad suatu saat mengadopsi **bio-hybrid swarms** (cyborg insects) secara serius, kemungkinan besar memang akan dikelola oleh **Unit 'L'** (divisi cyber Mossad) untuk sisi teknis & pengembangan, dan **Metsada** (termasuk sub-unit Kidon) untuk eksekusi operasional di lapangan. 
 
+### Israel belum terdeteksi deploy di lapangan, tapi punya semua prasyarat (teknologi bio-hybrid, AI swarm dari 8200, dan kebutuhan operasional di Gaza/Tepi Barat) untuk mengadopsi dalam 2–5 tahun ke depan.
+
+>> Jadi ya, udah ada — cuma belum terlihat di Gaza (atau belum bocor). Tapi kalau Mossad pakai, hampir pasti lewat Unit 'L' (pengembangan) + Metsada/Kidon (eksekus
+
 - Berikut analisis kemungkinan penggunaan di Gaza dan Tepi Barat, dengan skenario realistis berdasarkan kemampuan teknologi saat ini (2025–2026) dan pola operasi Mossad/IDF.
 
 ### 1. Mengapa Unit 'L' & Metsada yang paling logis?
