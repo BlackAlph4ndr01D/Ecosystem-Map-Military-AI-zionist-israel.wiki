@@ -1,4 +1,4 @@
-## Jika suatu saat Mossad pakai teknologi ini, kemungkinan besar melalui [Unit 'L' (cyber division)]() atau  [[Metsada Mossad]] (operasi khusus) untuk reconnaissance di area sulit seperti terowongan Gaza atau reruntuhan dan analisa kemungkinan penggunaan di Gaza/Tepi Barat kalau teknologi ini diadopsi Mossad?
+## Jika suatu saat Mossad pakai teknologi ini, kemungkinan besar melalui [Unit 'L' (cyber division)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Mossad) atau  [[Metsada Mossad]] (operasi khusus) untuk reconnaissance di area sulit seperti terowongan Gaza atau reruntuhan dan analisa kemungkinan penggunaan di Gaza/Tepi Barat kalau teknologi ini diadopsi Mossad?
 
 
 # The Future of Targeted Mapping (MOSSAD-AI)
