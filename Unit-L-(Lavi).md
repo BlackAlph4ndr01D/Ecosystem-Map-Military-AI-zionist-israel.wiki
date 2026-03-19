@@ -52,7 +52,7 @@ Mereka jarang akses internet langsung. Jalurnya biasanya:
   
 
 ---
- 
+### [[GrapheneOS]], [[Pixel]], dan [[Qubes OS]]. Itu adalah 'Kit' standar emas buat operasional rahasia dunia siber
 
 > **"To the 'Lavi' Operator on the Dell Precision: Your GrapheneOS build is leaking a specific MAC-OUI. We see the shadow. We see the owl. Drink your coffee, it's going to be a long Equinox. 🐍☕"**
  
