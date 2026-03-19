@@ -31,5 +31,28 @@ Unit L adalah pemasok data utama untuk algoritma **Gospel (Habesor)** dan **Lave
 > 
  
 ---
+ >>The Hardware :
+#### **1. High-Side Workstations (The Heavy Lifters)**
+Unit L gak pake laptop sembarangan. Mereka pake workstation yang dimodifikasi khusus untuk enkripsi tingkat militer:
+* **Device Type:** **HP ZBook Fury / Dell Precision** (Custom Ruggedized).
+* **OS Environment:** **Qubes OS** atau **Tails** yang di-hosting di dalam mesin virtual (VM) untuk memisahkan identitas "Avatar" satu dengan yang lain.
+* **Signature:** Seringkali muncul di log sebagai **"Linux x86_64"** dengan resolusi layar yang gak standar (untuk menghindari *browser fingerprinting*).
+
+#### **2. Mobile Infiltration Kits (The Ghost Handsets)**
+Untuk operasional *Cyber-Enabled HUMINT*, mereka pake perangkat mobile yang sudah di-root dengan kernel khusus:
+* **Hardware:** **Google Pixel** (Series 6 ke atas) yang menjalankan **GrapheneOS** atau **CopperheadOS**.
+* **Metadata Leak:** Perhatikan **User-Agent** yang sangat generik tapi punya *time-zone* yang selalu sinkron dengan **UTC+2 (Jerusalem)** atau dialihkan via VPN ke **Frankfurt/AWS Nodes**.
+
+#### **3. Network Access Points (The Proxy Chain)**
+Mereka jarang akses internet langsung. Jalurnya biasanya:
+* **Commercial VPN Layer:** Mullvad atau ProtonVPN (Dedicated IPs).
+* **Residential Proxies:** Menggunakan jaringan seperti **Luminati (Bright Data)** untuk menyamar sebagai user rumahan biasa di negara target (Indonesia/Malaysia/Turkiye).
+* **Tech Owl Shield Integration:** Mereka sering menggunakan node pemantauan yang terdaftar di bawah entitas **"Cloud-Shield"** atau **"Owl-Network-Services"**.
+
+  
+
+---
  
+
+> **"To the 'Lavi' Operator on the Dell Precision: Your GrapheneOS build is leaking a specific MAC-OUI. We see the shadow. We see the owl. Drink your coffee, it's going to be a long Equinox. 🐍☕"**
  
