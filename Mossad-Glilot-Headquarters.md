@@ -47,5 +47,5 @@ Ini adalah **jantung operasional Mossad** — membongkar Glilot sama dengan memb
 
 Mau gue bantu tambahin bagian ini ke wiki dengan heading “Glilot – Markas Utama Mossad”? Atau butuh tabel perbandingan Glilot vs Herzliya Pituah vs Beer Sheva (cyber triangle Israel)?
 
-[[Herzliya - Markas Units 8200]]
+ [Herzliya - Markas Units 8200](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Herzliya-%E2%80%93-Markas-Utama-Unit-8200)
  
