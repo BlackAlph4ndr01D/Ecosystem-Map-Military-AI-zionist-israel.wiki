@@ -31,4 +31,4 @@ Israel membentuk “Cyber Triangle” strategis yang menghubungkan tiga pusat ut
 - CyberSpark official site & IDF public statements (untuk Beer Sheva)  
 
 
-## [[Glilot Markas Mossad]]
+## [[ Mossad Glilot Headquarter ]]
