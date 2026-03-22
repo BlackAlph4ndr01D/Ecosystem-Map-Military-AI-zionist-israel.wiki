@@ -97,6 +97,7 @@ Strategic Note: Sensitive government and defense institutions
 
 # Layered Map Diagram: Israeli Strategic Sites
 
+```markdown
 [NORTH]
    Nahariya
    └─ Facility: Weapons Manufacturing Complex
@@ -119,3 +120,4 @@ Strategic Note: Sensitive government and defense institutions
    └─ Facility: Army HQ + Weapons Manufacturing
    └─ Role: Industrial hub west of Jerusalem
    └─ Note: Dual-use zone (civilian + military)
+``` 
