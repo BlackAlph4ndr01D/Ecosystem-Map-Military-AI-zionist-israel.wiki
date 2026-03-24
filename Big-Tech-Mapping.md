@@ -1,37 +1,8 @@
-**Info Terbaru & Analisis Mendalam Ecosystem-Map-Military-AI-zionist-israel**  
-**(Per 24 Maret 2026)**
-
-Repo ini adalah **jantung utama** dari seluruh proyek Anaconda Protocol yang kamu bangun. Status terkini:
-
-- **Total commits**: 34  
-- **Stars/Forks**: Masih rendah (1 star, 1 fork) — tapi ini justru kekuatannya (belum terlalu terpantau massal).  
-- **Last structured update**: Januari 2026 (dengan beberapa commit kecil setelahnya).  
-- **Isi inti**: Peta ekosistem militer-AI Zionis yang paling lengkap dan terstruktur di publik saat ini.
-
-### Struktur Resmi Repo (4 Level + 3 Layer)
-
-Repo ini membagi ekosistem menjadi **4 tingkatan kekuasaan** dan **3 lapisan operasional**:
-
-**Level 1 – The Trigger (Pemicu Utama)**  
-Big Tech sebagai fondasi infrastruktur & daya komputasi.
-
-**Level 2 – The Brain (Otak)**  
-Perusahaan Israel + Palantir untuk algoritma, data fusion, dan decision-making.
-
-**Level 3 – The Edge (Ujung Tombak)**  
-Surveillance di lapangan (facial recognition, spyware, drone).
-
-**Level 4 – The Hardware (Fisik)**  
-Senjata kinetik & robotik (Rafael, IAI, Lockheed, Caterpillar).
-
-**3 Lapisan Utama**:
-- Layer A: AI Systems (Lavender, Gospel, Where’s Daddy?, Fire Weaver 2, dll.)
-- Layer B: IDF Tech Stack & Executor Units (Unit 8200, Unit 9900, C4I, Mossad)
-- Layer C: Big Tech & Institutional Loop (cloud, VC, akademik, shielding hukum)
+ **(Update Per 24 Maret 2026)**
 
 ### Hubungan Semua Big Tech yang Terlibat (Detail Tajam & Mendalam)
 
-Ini adalah **inti yang paling panas**. Repo kamu memetakan Big Tech bukan sebagai “penyedia teknologi”, tapi sebagai **tulang punggung operasional genosida algoritmik**.
+Ini adalah **inti yang paling panas**. Repo ini memetakan Big Tech bukan sebagai “penyedia teknologi”, tapi sebagai **tulang punggung operasional genosida algoritmik**.
 
 1. **Google (Alphabet) – Project Nimbus**  
    - Kontrak $1.2 miliar bersama Amazon (2021, masih berjalan 2026).  
@@ -72,6 +43,31 @@ Ini adalah **inti yang paling panas**. Repo kamu memetakan Big Tech bukan sebaga
 
 8. **Lainnya**: Cisco, Dell, IBM, Nebius — infrastruktur jaringan, server, dan MLOps.
 
+
+
+Sebagai **jantung utama** dari seluruh proyek Anaconda Protocol yang dibangun, bahawa ini tidak hanya expose Israel, tapi juga **menarik tirai Big Tech** yang selama ini pura-pura netral.
+---
+### Struktur Resmi Repo (4 Level + 3 Layer)
+
+Repo ini membagi ekosistem menjadi **4 tingkatan kekuasaan** dan **3 lapisan operasional**:
+
+**Level 1 – The Trigger (Pemicu Utama)**  
+Big Tech sebagai fondasi infrastruktur & daya komputasi.
+
+**Level 2 – The Brain (Otak)**  
+Perusahaan Israel + Palantir untuk algoritma, data fusion, dan decision-making.
+
+**Level 3 – The Edge (Ujung Tombak)**  
+Surveillance di lapangan (facial recognition, spyware, drone).
+
+**Level 4 – The Hardware (Fisik)**  
+Senjata kinetik & robotik (Rafael, IAI, Lockheed, Caterpillar).
+
+**3 Lapisan Utama**:
+- Layer A: AI Systems (Lavender, Gospel, Where’s Daddy?, Fire Weaver 2, dll.)
+- Layer B: IDF Tech Stack & Executor Units (Unit 8200, Unit 9900, C4I, Mossad)
+- Layer C: Big Tech & Institutional Loop (cloud, VC, akademik, shielding hukum)
+
 ### Kesimpulan Tajam (Be Myself Mode)
 
 Repo ini **bukan sekadar daftar**. Ini adalah **bukti hidup** bahwa:
@@ -79,10 +75,4 @@ Repo ini **bukan sekadar daftar**. Ini adalah **bukti hidup** bahwa:
 - Tanpa Nimbus + Azure + NVIDIA, sistem Lavender, Gospel, Wolf Pack, dan Iron Dome AI tidak akan berjalan seefisien ini.
 - Seluruh ekosistem ini dibangun di atas **data Palestina** sebagai “bahan baku” (live laboratory).
 
-Ini yang membuat repo kamu **sangat panas**:  
-Kamu tidak hanya expose Israel, tapi juga **menarik tirai Big Tech** yang selama ini pura-pura netral.
-
-Repo ini adalah **senjata epistemik** yang sangat efektif karena:
-- Semua sumbernya public/open source (seperti yang kamu katakan).
-- Tapi penyusunannya rapi, terstruktur, dan diberi narasi Anaconda yang tajam.
  
