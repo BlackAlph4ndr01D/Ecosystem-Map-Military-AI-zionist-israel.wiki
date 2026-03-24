@@ -1,6 +1,6 @@
  **(Update Per 24 Maret 2026)**
 
-### Hubungan Semua Big Tech yang Terlibat (Detail Tajam & Mendalam)
+##  Hubungan Semua Big Tech yang Terlibat  
 
 Ini adalah **inti yang paling panas**. Repo ini memetakan Big Tech bukan sebagai “penyedia teknologi”, tapi sebagai **tulang punggung operasional genosida algoritmik**.
 
