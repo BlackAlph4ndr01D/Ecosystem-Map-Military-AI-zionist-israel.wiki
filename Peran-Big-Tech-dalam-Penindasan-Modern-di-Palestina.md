@@ -1,5 +1,5 @@
 
-## Peran Infrastruktur Digital dalam Penindasan Modern di Palestina
+## Peran Infrastruktur Digital (Big Tech) dalam Penindasan Modern di Palestina
 
 ---
 
