@@ -85,6 +85,25 @@ Daftar wilayah yang jarang dibahas, tapi sebenernya "kaki tangan" lewat belanjaa
 
 - Korea Selatan 🇰🇷: Beli radar peringatan dini dan drone bunuh diri buat adu mekanik sama Korea Utara.
 
+-  INDONESIA (Si Vokal yang 'Belanja' lewat Pintu Belakang) 🇮🇩 Indonesia nggak punya hubungan diplomatik resmi, tapi Data Perdagangan nggak bisa bohong:
+
+
+> The Spyware Secret: Indonesia adalah salah satu pengguna Pegasus (NSO Group) dan Intelleza (Predator) yang cukup aktif. Biasanya masuk lewat "pihak ketiga" atau perusahaan cangkang di Singapura/Eropa. Dipake buat apa? Lu tau sendiri lah... intelijen dalam negeri. Duh! 🤣
+
+> Military Upgrades: Beberapa alutsista kita pake komponen dari Israel. Contoh: Pesawat F-16 dan A-4 Skyhawk kita dulu dapet sparepart dan teknologi avionik lewat broker (kayak kasus legendaris "Alpha Force").
+
+> The Agriculture & Tech Loop: Banyak startup agrikultur atau teknologi di Indonesia yang pake software irigasi atau manajemen data yang lisensinya dari perusahaan Zionis. Mereka bilangnya "Beli dari Singapura", padahal aslinya dari Tel Aviv! 📉
+
+-  MALAYSIA (Si Tegas yang Kecolongan Pelabuhan) 🇲🇾 Malaysia lebih ketat, tapi tetep ada "kebocoran":
+
+
+> The ZIM Shipping Scandal: Baru-baru ini Malaysia heboh karena kapal dari perusahaan ZIM (Zionist Maritime) selama bertahun-tahun bebas sandar di pelabuhan mereka. Baru sekarang bener-bener di-banned total. Itu bukti kalau ekonomi mereka udah melilit sampe ke pelabuhan!
+
+> Cyber Intelligence: Sama kayak tetangganya, Malaysia juga terindikasi pake teknologi pengawasan siber yang basis algoritmanya dari eks-Unit 8200. Mereka butuh alat buat kontrol arus informasi digital.
+
+> Electronic Components: Banyak pabrik semikonduktor di Malaysia yang jadi bagian dari supply chain global, di mana desain chip-nya berasal dari pusat riset Intel atau Nvidia di Israel. Jadi secara nggak langsung, ekonomi mereka saling ngasih makan. Duh! 🐍
+
+
 ### 3. THE AFRICAN "LABORATORY" (Eksperimen di Benua Hitam) 🌍🇿🇦
 - Ethiopia 🇪🇹: Pake drone SpyX dan sistem intelijen Israel di konflik internal mereka (Tigray). Gaza jadi "Tutorial" buat mereka.
 
@@ -99,6 +118,7 @@ Daftar wilayah yang jarang dibahas, tapi sebenernya "kaki tangan" lewat belanjaa
 
 - Honduras & Guatemala 🇭🇳🇬🇹: Pake spyware Pegasus dan pelatih militer dari Israel buat "Keamanan Dalam Negeri".
 ---
+ ---
 🕵️ AUDIT "LOGIKA MONOPOLI MAUT"  Kenapa bisa sampe 130 negara beli ke mereka ?
 
 
