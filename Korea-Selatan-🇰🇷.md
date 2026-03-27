@@ -13,7 +13,7 @@ Produk yang dibeli : Beli radar peringatan dini dan drone bunuh diri buat adu me
 - **Pemasok:** Israel Aerospace Industries (IAI).  
 - **Tujuan:** Digunakan Korea Selatan untuk mendeteksi rudal balistik Korea Utara.  
 - **Kontrak:** Korea Selatan membeli radar Green Pine dari Israel sejak awal 2000‑an, dan kemudian upgrade dengan sistem radar baru untuk memperkuat pertahanan udara.  
-- **Sumber:** SIPRI Arms Transfers Database mencatat ekspor radar Israel ke Korea Selatan   [[Korea JoongAng Daily](https://koreajoongangdaily.joins.com/news/2025-10-21/national/northKorea/Not-just-nukes-North-Korea-weaponizes-AI-drones-in-hightech-arms-race/2424183)](https://koreajoongangdaily.joins.com/news/2025-10-21/national/northKorea/Not-just-nukes-North-Korea-weaponizes-AI-drones-in-hightech-arms-race/2424183).  
+- **Sumber:** SIPRI Arms Transfers Database mencatat ekspor radar Israel ke Korea Selatan    [Korea JoongAng Daily](https://koreajoongangdaily.joins.com/news/2025-10-21/national/northKorea/Not-just-nukes-North-Korea-weaponizes-AI-drones-in-hightech-arms-race/2424183)  
 
 ### 2. Drone Bunuh Diri (Suicide Drones)
 - **Pengembangan Lokal:** Perusahaan Korea Selatan **Pablo Air** mengembangkan drone bunuh diri S10s yang bisa melakukan *salvo strikes* terhadap tank.  
@@ -23,7 +23,7 @@ Produk yang dibeli : Beli radar peringatan dini dan drone bunuh diri buat adu me
   - Jarak operasi ±38 km.  
   - Bisa menyerang target secara simultan atau bergantian.  
 - **Tujuan:** Digunakan untuk menghadapi ancaman kendaraan lapis baja Korea Utara.  
-- **Sumber:** [The Defense Post](https://thedefensepost.com/2025/10/07/south-korea-suicide-drones/) melaporkan pengembangan drone bunuh diri oleh Pablo Air pada Oktober 2025   [The Defense Post](https://thedefensepost.com/2025/10/07/south-korea-suicide-drones/).  
+- **Sumber:** [The Defense Post](https://thedefensepost.com/2025/10/07/south-korea-suicide-drones/) melaporkan pengembangan drone bunuh diri oleh Pablo Air pada Oktober 2025  
 
 ### 3. Konteks Regional
 - Korea Selatan memperkuat sistem pertahanan udara karena ancaman rudal balistik dan drone dari Korea Utara.  
