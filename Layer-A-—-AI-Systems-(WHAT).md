@@ -72,7 +72,7 @@
 ## Ringkasan Arsitektur
 
 - **Layer A (WHAT)** → Algoritma memutuskan  
-- **Layer B (WHO + HOW)** → Unit & platform mengeksekusi  
+- **[Layer B (WHO + HOW)](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Layer-B-%E2%80%94-IDF-Tech-Stack-%26-Executor-Units-%28WHO---HOW%29/_edit)** → Unit & platform mengeksekusi  
 - **Layer C (WHY)** → Big Tech & institusi membuatnya tak pernah berhenti  
 
 > **Palestina berada di ujung Layer A & B,  
