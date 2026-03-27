@@ -65,7 +65,7 @@
 
 - **[Layer A (WHAT)](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Layer-A-%E2%80%94-AI-Systems-(WHAT))** → Algoritma memutuskan  
 - **Layer B (WHO + HOW)** → Unit & platform mengeksekusi  
-- **Layer C (WHY)** → Big Tech & institusi membuatnya tak pernah berhenti  
+- **[Layer C (WHY)](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Layer-C-%E2%80%94-Ecosystem-Big-Tech-&-Institutional-Loop-(WHY-IT-SCALES))** → Big Tech & institusi membuatnya tak pernah berhenti  
 
 > **Palestina berada di ujung Layer A & B,  
 sementara penyebab skala berada di Layer C.**
