@@ -1,3 +1,6 @@
+## Important to Read : [[DISCLAIMER]]
+
+---
 
 **Inti yang WAJIB diangkat:**
 Gaza telah dijadikan **laboratorium hidup** untuk teknologi AI militer Israel. Setelah diuji di sana, teknologi tersebut langsung diekspor sebagai “battle-proven” ke pasar global — dari Kashmir sampai favela Brasil.
