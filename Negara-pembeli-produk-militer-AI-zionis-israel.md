@@ -121,7 +121,8 @@ Daftar wilayah yang jarang dibahas, tapi sebenernya "kaki tangan" lewat belanjaa
 
 - Honduras & Guatemala 🇭🇳🇬🇹: Pake spyware Pegasus dan pelatih militer dari Israel buat "Keamanan Dalam Negeri".
 ---
- ---
+[[Tabel Export Senjata Militer AI zionis israel]] 
+---
 🕵️ AUDIT "LOGIKA MONOPOLI MAUT"  Kenapa bisa sampe 130 negara beli ke mereka ?
 
 
