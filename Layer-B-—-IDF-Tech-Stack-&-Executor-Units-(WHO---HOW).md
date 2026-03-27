@@ -69,3 +69,5 @@
 
 > **Palestina berada di ujung Layer A & B,  
 sementara penyebab skala berada di Layer C.**
+
+# [[The Layer]]
