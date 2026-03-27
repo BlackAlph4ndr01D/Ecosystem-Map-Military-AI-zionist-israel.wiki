@@ -1,3 +1,13 @@
+### 📌 point penting : 
+- **Battle-Proven Branding:** Gaza dijadikan *laboratorium* untuk menguji dan memasarkan produk AI militer.  
+- **Kanibalisme Algoritma:** AI dipakai untuk surveillance, targeting, dan profiling, lalu dijual sebagai “efektif.”  
+- **Ethnic Cleansing → Ekspor:** Teknologi yang dipakai untuk displacement warga Palestina kemudian dipasarkan ke dunia sebagai *combat-tested*.  
+
+ 
+Dengan tabel ini, terlihat jelas bahwa **AI militer Israel bukan hanya alat perang lokal**, tapi juga **komoditas global**: Gaza dijadikan *testing ground*, lalu hasilnya dijual ke pasar internasional.  
+
+
+
 ## 📊 Tabel Komparatif Ecosystem Military AI Israel
 
 | **Perusahaan**              | **Sistem / Produk “Battle-Proven”**         | **Peran AI di Gaza**                                                                 | **Target Ekspor Global**                                                                 |
