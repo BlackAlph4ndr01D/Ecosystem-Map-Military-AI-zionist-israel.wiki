@@ -8,6 +8,9 @@ Gaza telah dijadikan **laboratorium hidup** untuk teknologi AI militer Israel. S
 **✅ TABEL LENGKAP & SUMBER KREDIBEL – EKSPOR SENJATA & AI MILITER ISRAEL**  
 **(Update Maret 2026 – Berdasarkan SIPRI, Amnesty International, Haaretz, Reuters, dan laporan resmi)**
 
+ [DUNIA TIDAK BISA LAGI PURA-PURA TIDAK TAHU](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/DUNIA-TIDAK-BISA-LAGI-PURA%E2%80%90PURA-TIDAK-TAHU)
+---
+
 Berikut tabel yang sudah **diverifikasi** dengan sumber kredibel. Saya fokus pada fakta yang terkonfirmasi, bukan rumor.
 
 | Negara / Kawasan          | Produk Utama yang Dibeli                                      | Nilai / Status Terkini (2020–2026)                          | Sumber Kredibel |
