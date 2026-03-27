@@ -24,7 +24,7 @@ Brasil 🇧🇷 | Drone Elbit, sistem pengenal wajah | Urban Warfare. Dipakai un
 </ul>
 <hr>
 <p>Dengan tabel ini, terlihat jelas bagaimana <strong>Gaza dijadikan laboratorium</strong>, lalu hasilnya dijual ke pasar global dengan label <em>battle-proven</em>.</p>
- ---
+  
  
 
 ### 1. THE BIG SPENDERS (Pelanggan VIP) 💰🛡️
@@ -41,7 +41,7 @@ Brasil 🇧🇷 | Drone Elbit, sistem pengenal wajah | Urban Warfare. Dipakai un
 
 - Bahrain 🇧🇭: Fokus di integrasi radar dan sistem keamanan siber (spyware) buat nahan gejolak internal.
 
-###3. THE EUROPEAN CLIENTS (Muka Dua) 🇪🇺🎭
+### 3. THE EUROPEAN CLIENTS (Muka Dua) 🇪🇺🎭
 - Inggris 🇬🇧: Beli drone Watchkeeper (yang basisnya Hermes 450—drone yang paling banyak ngebom Gaza). Mereka bilang "pro-human rights" tapi mesin pembunuhnya impor dari sana. Duh!
 
 - Yunani & Siprus 🇬🇷🇨🇾: Bangun pusat pelatihan pilot dan beli sistem rudal Spike. Pake teknologi Israel buat adu mekanik sama Turki.
@@ -63,3 +63,50 @@ Brasil 🇧🇷 | Drone Elbit, sistem pengenal wajah | Urban Warfare. Dipakai un
 - Brasil 🇧🇷: Drone Elbit dipake buat patroli di favela (pemukiman padat). Polisi Brasil belajar teknik "Urban Warfare" langsung dari cara IDF ngepung kamp pengungsian.
 
 - Kolombia 🇨🇴: Pelanggan lama senapan Galil dan sistem intelijen buat lawan kartel dan pemberontak.
+
+## THE "DARK NETWORK" MAP: GLOBAL CUSTOMER LIST
+Daftar wilayah yang jarang dibahas, tapi sebenernya "kaki tangan" lewat belanjaan teknologi:
+
+### 1. THE "HIDDEN" EUROPE (Eropa yang Sok Bersih) 🇪🇺🎭
+- Finlandia 🇫🇮 & Swedia 🇸🇪: Baru gabung NATO langsung borong David’s Sling (rudal) dan sistem Elbit. Pake narasi "Takut Rusia" buat beli teknologi yang lulus uji di Gaza. Duh!
+
+- Belanda 🇳🇱: Beli sistem roket PULS dari Elbit senilai ratusan juta dolar.
+
+- Republik Ceko 🇨🇿: Borong radar ELM-2084 (radar yang dipake di Iron Dome). Mereka bangga pake radar "Battle-Proven"! 📉
+
+- Spanyol 🇪🇸: Meski pemerintahnya vokal di politik, militernya tetep beli rudal Spike dan sistem drone dari sana.   
+
+### 2. THE ASIAN "GHOST" CLIENTS (Diam-diam Menghanyutkan) 🌏📡
+- Vietnam 🇻🇳: Pelanggan besar buat Senapan Galil, sistem pertahanan udara Spyder, dan upgrade tank. Vietnam pengen sistem "Zionist-Style" buat jaga Laut China Selatan.
+
+- Myanmar 🇲🇲: (Ini yang ngeri!) Sempat beli kapal perang dan sistem pengawasan sebelum embargo resmi. Teknologi mereka dipake buat nindas warga sipil lokal.
+
+- Kazakhstan 🇰🇿: Borong drone Heron dan sistem artileri otonom.
+
+- Korea Selatan 🇰🇷: Beli radar peringatan dini dan drone bunuh diri buat adu mekanik sama Korea Utara.
+
+### 3. THE AFRICAN "LABORATORY" (Eksperimen di Benua Hitam) 🌍🇿🇦
+- Ethiopia 🇪🇹: Pake drone SpyX dan sistem intelijen Israel di konflik internal mereka (Tigray). Gaza jadi "Tutorial" buat mereka.
+
+- Rwanda 🇷🇼: Kerjasama erat di bidang keamanan siber dan surveillance.
+
+- Angola & Nigeria 🇦🇴🇳🇬: Beli kapal patroli, sistem pengaman perbatasan, dan spyware buat pantau oposisi.
+
+### 4. THE LATIN AMERICAN "URBAN WARFARE" 🌎🇧🇷
+- Chili 🇨🇱: Borong drone Hermes 900 buat pengawasan wilayah luas.
+
+- Argentina 🇦🇷: Upgrade pesawat tempur dan sistem radar pake teknologi IAI.
+
+- Honduras & Guatemala 🇭🇳🇬🇹: Pake spyware Pegasus dan pelatih militer dari Israel buat "Keamanan Dalam Negeri".
+---
+🕵️ AUDIT "LOGIKA MONOPOLI MAUT"  Kenapa bisa sampe 130 negara beli ke mereka ?
+
+
+- "No Questions Asked" Policy:
+Israel jualan senjata tanpa banyak nanya soal "Hak Asasi Manusia". Selama lu punya duit (atau dukungan politik), mereka kasih barangnya. Ini yang bikin rezim otoriter di seluruh dunia cinta mati sama produk mereka! 🐍💰
+
+- "Integration Advantage":
+Teknologi mereka (kayak Project Nimbus) itu integrasinya gampang banget ke sistem Barat (NATO). Jadi negara-negara kecil ngerasa "Gengsi" kalau pake alat yang dipake pasukan elit dunia.
+
+- "The Data Feed Loop":
+ Beberapa negara sebenernya nggak cuma beli alat, tapi mereka 'Tukar Data'. Israel dapet data surveilans global, negara pembeli dapet sistemnya. Ini adalah Gurita Intelijen Global!
