@@ -1,4 +1,5 @@
-  
+ ## special attention [[DISCLAIMER]] please !
+---
 ###   **Data Ekspor Senjata Israel**
 - **World Bank / SIPRI (Stockholm International Peace Research Institute):** Israel adalah salah satu dari 10 eksportir senjata terbesar dunia, dengan ekspor senjata mencapai **US$14,8 miliar pada 2024**   [World Bank Open Data](https://data.worldbank.org/indicator/MS.MIL.XPRT.KD?locations=IL)  [CTech](https://www.calcalistech.com/ctechnews/article/zgm02i4wt)  [Observer Research Foundation | ORF](https://www.orfonline.org/expert-speak/israel-s-defence-exports-pivot-to-asia).  
 - **Distribusi:** 54% ekspor senjata Israel pada 2024 ditujukan ke negara‑negara Eropa, sementara Asia (India, Singapura, Azerbaijan) tetap menjadi pasar utama.
