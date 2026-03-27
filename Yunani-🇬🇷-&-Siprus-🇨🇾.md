@@ -1,7 +1,7 @@
 Negara : Yunani & Siprus   
 
 Status : Bangun pusat pelatihan pilot dan beli sistem rudal Spike. Pake teknologi Israel buat adu mekanik sama Turki.
----
+ 
 **Yunani dan Siprus memang membeli sistem rudal Spike dari Israel dan membangun pusat pelatihan militer bersama, terutama untuk melatih pilot dan pasukan darat. Langkah ini ditujukan untuk memperkuat posisi mereka dalam rivalitas dengan Turki di kawasan Mediterania Timur.**  
 
 ---
@@ -47,6 +47,31 @@ Status : Bangun pusat pelatihan pilot dan beli sistem rudal Spike. Pake teknolog
 - Türkiye Today – *Greece deploys Israeli SPIKE NLOS missiles in Aegean islands, Evros border*   [turkiyetoday.com](https://www.turkiyetoday.com/world/greece-deploys-israeli-spike-nlos-missiles-in-aegean-islands-evros-border-3211527)  
 ---
 
-👉 Mau aku buatkan **tabel komparatif** (Yunani vs Siprus: produk yang dibeli, lokasi deployment, tujuan strategis) supaya lebih jelas peran masing‑masing negara?
----
+👉 <html><head></head><body><p>  <strong>tabel komparatif Yunani &amp; Siprus</strong> untuk memperjelas produk yang dibeli, lokasi deployment, dan tujuan strategis mereka.</p>
+<hr>
+<h2>📊 Tabel Komparatif: Yunani &amp; Siprus – Teknologi Israel</h2>
+
+Negara | Produk Utama yang Dibeli | Lokasi Deployment / Program | Tujuan Strategis
+-- | -- | -- | --
+Yunani 🇬🇷 | Rudal Spike NLOS (Rafael) | Pulau‑pulau Aegean, perbatasan Evros | - Menghadapi ancaman Turki di Aegean & Mediterania Timur.<br>- Serangan presisi terhadap kapal & tank.
+Siprus 🇨🇾 | Rudal Spike SR & MR (varian jarak pendek/menengah) | Basis militer darat & pusat pelatihan bersama Israel | - Memperkuat pertahanan pulau.<br>- Melatih interoperabilitas dengan Yunani & Israel.<br>- Menyeimbangi kekuatan Turki di kawasan.
+
+
+<hr>
+<h3>📌 Inti Peta</h3>
+<ul>
+<li><strong>Produk:</strong> Spike NLOS (jangkauan jauh, presisi tinggi) untuk Yunani; Spike SR/MR untuk Siprus.</li>
+<li><strong>Lokasi:</strong> Deployment di pulau‑pulau strategis (Aegean, Evros) dan pusat pelatihan militer bersama.</li>
+<li><strong>Tujuan:</strong> Rivalitas dengan Turki → memperkuat pertahanan udara &amp; darat, serta meningkatkan interoperabilitas dengan NATO.</li>
+<li><strong>Branding:</strong> Rudal Spike dipasarkan sebagai <em>battle‑proven</em> (Gaza, Lebanon, Nagorno‑Karabakh).</li>
+</ul>
+<hr>
+<p>🔗 <strong>Sumber Kredibel:</strong></p>
+<ul>
+<li>Greek City Times – <em>Greek Armed Forces Bolster Defenses with Arrival of Spike NLOS Missiles</em></li>
+<li>Türkiye Today – <em>Greece deploys Israeli SPIKE NLOS missiles in Aegean islands, Evros border</em></li>
+<li>SIPRI Arms Transfers Database – mencatat ekspor rudal Spike ke Yunani &amp; Siprus.</li>
+</ul>
+<hr>  
+
 ## [Negara pembeli produk militer AI zionis israel](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Negara-pembeli-produk-militer-AI-zionis-israel)
