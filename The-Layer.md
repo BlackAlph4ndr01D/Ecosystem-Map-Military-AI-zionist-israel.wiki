@@ -64,6 +64,6 @@ Ini menciptakan **lingkaran setan** yang semakin cepat dan sulit dihentikan.
 **Palestina** selalu berada di ujung Layer A dan B (mereka yang kena dampak langsung).  
 Sementara **penyebab utama skala dan keberlanjutan** genosida ini berada di **Layer C** — Big Tech dan institusi global yang menyediakan “bahan bakar” untuk mesin ini.
 
-Ini adalah alasan kenapa genosida ini bisa berjalan secepat dan semassal ini.
+## Ini adalah alasan kenapa genosida ini bisa berjalan secepat dan semassal ini.
 
   
