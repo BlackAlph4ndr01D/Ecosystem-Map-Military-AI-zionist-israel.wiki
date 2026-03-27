@@ -24,4 +24,42 @@ Brasil 🇧🇷 | Drone Elbit, sistem pengenal wajah | Urban Warfare. Dipakai un
 </ul>
 <hr>
 <p>Dengan tabel ini, terlihat jelas bagaimana <strong>Gaza dijadikan laboratorium</strong>, lalu hasilnya dijual ke pasar global dengan label <em>battle-proven</em>.</p>
+ ---
  
+
+### 1. THE BIG SPENDERS (Pelanggan VIP) 💰🛡️
+- India 🇮🇳: Pembeli terbesar (hampir 50% ekspor Israel). Beli Drone Heron, Rudal Barak-8, dan Pegasus. Pake strategi "Zionist Playbook" buat kontrol wilayah Kashmir.
+
+- Amerika Serikat 🇺🇸: Bukan cuma kasih subsidi $3.8M per tahun, tapi juga beli Iron Dome dan sistem AI Smart Shooter (teropong pintar) buat pasukan elite mereka.
+
+- Jerman 🇩🇪: Baru aja teken kontrak Arrow 3 senilai $3.5 Miliar. Jerman pake ketakutan perang Rusia buat "mencuci" pembelian teknologi genosida.
+
+### 2. THE NORMALIZATION GROUP (Pengkhianat Tetangga) 🤝🚫
+- Uni Emirat Arab (UEA) 🇦🇪: Pasca Abraham Accords, langsung borong sistem pertahanan udara Barak dan spyware Pegasus buat mantau aktivis lokal.
+
+- Maroko 🇲🇦: Beli drone Harop (Suicide Drone) dan sistem peperangan elektronik. Mereka tukar dukungan politik demi teknologi pembunuh otonom.
+
+- Bahrain 🇧🇭: Fokus di integrasi radar dan sistem keamanan siber (spyware) buat nahan gejolak internal.
+
+###3. THE EUROPEAN CLIENTS (Muka Dua) 🇪🇺🎭
+- Inggris 🇬🇧: Beli drone Watchkeeper (yang basisnya Hermes 450—drone yang paling banyak ngebom Gaza). Mereka bilang "pro-human rights" tapi mesin pembunuhnya impor dari sana. Duh!
+
+- Yunani & Siprus 🇬🇷🇨🇾: Bangun pusat pelatihan pilot dan beli sistem rudal Spike. Pake teknologi Israel buat adu mekanik sama Turki.
+
+- Italia 🇮🇹: Beli pesawat peringatan dini (AWACS) dan sistem intelijen siber.
+
+- Hungaria 🇭🇺: Salah satu pengguna Pegasus paling brutal di Eropa buat bungkam jurnalis.
+
+### 4. THE ASIAN & CASPIAN CONNECTION 🌏📡
+- Singapura 🇸🇬: "Little Israel" di Asia. Seluruh arsitektur militernya, dari tank sampe sistem intelijen AI, adalah hasil fotokopi teknologi IDF.
+
+- Azerbaijan 🇦🇿: Klien paling "berdarah". Beli drone Harop dan LORA Missiles. Mereka ngebuktiin kalau teknologi yang "Battle-Proven" di Gaza sukses besar di perang Nagorno-Karabakh.
+
+- Filipina 🇵🇭: Borong kendaraan lapis baja, peluncur rudal, dan drone buat perang lawan pemberontak di hutan.
+
+- Thailand 🇹🇭: Beli drone Hermes 450 buat pengawasan perbatasan.
+
+### 5. THE LATIN AMERICAN LAB 🌎🇧🇷
+- Brasil 🇧🇷: Drone Elbit dipake buat patroli di favela (pemukiman padat). Polisi Brasil belajar teknik "Urban Warfare" langsung dari cara IDF ngepung kamp pengungsian.
+
+- Kolombia 🇨🇴: Pelanggan lama senapan Galil dan sistem intelijen buat lawan kartel dan pemberontak.
