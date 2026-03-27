@@ -16,4 +16,6 @@ Produk yang dibeli :
 
 >> Source : Amnesty International & Haaretz investigation (Mei 2024), IndonesianLeaks
 
+[[DUNIA TIDAK BISA LAGI PURA-PURA TIDAK TAHU]]
+
 ## [Negara pembeli produk militer AI zionis israel](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Negara-pembeli-produk-militer-AI-zionis-israel)
