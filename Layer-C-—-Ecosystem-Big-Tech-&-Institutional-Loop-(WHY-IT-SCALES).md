@@ -1,4 +1,5 @@
 # Ecosystem Map — Military AI Zionist Israel  
+
 ## Layered Architecture (WHAT → WHO/HOW → WHY IT SCALES)
  
  
@@ -63,7 +64,7 @@
 ## Ringkasan Arsitektur
 
 - **[Layer A (WHAT)](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Layer-A-%E2%80%94-AI-Systems-(WHAT))** → Algoritma memutuskan  
-- **Layer B (WHO + HOW)** → Unit & platform mengeksekusi  
+- **[Layer B (WHO + HOW)](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Layer-B-%E2%80%94-IDF-Tech-Stack-&-Executor-Units-(WHO---HOW))** → Unit & platform mengeksekusi  
 - **Layer C (WHY)** → Big Tech & institusi membuatnya tak pernah berhenti  
 
 > **Palestina berada di ujung Layer A & B,  
