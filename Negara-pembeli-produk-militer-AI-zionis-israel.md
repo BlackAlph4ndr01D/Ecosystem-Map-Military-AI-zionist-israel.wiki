@@ -7,14 +7,14 @@
 
 Negara / Kawasan | Produk Utama yang Dibeli | Alasan / Status
 -- | -- | --
-India 🇮🇳 | Drone (Heron), Rudal (Barak), Pegasus | Pelanggan No. 1 Dunia. Membeli ±46% ekspor senjata Israel. Dipakai untuk pengawasan di Kashmir.
-Azerbaijan 🇦🇿 | Suicide Drones (Harop), SandCat | Field Test. Digunakan habis-habisan di perang Nagorno-Karabakh. Ekspor “Gaza-style” ke konflik lain.
-Singapura 🇸🇬 | Sistem intelijen, rudal, drone | Klien lama. Militer Singapura dibangun dengan blueprint dari penasihat militer Israel sejak lama.
-Amerika Serikat 🇺🇸 | Iron Dome, AI Scopes (Smart Shooter), Cyber Intelligence | Big Brother. Selain memberi dana, AS juga membeli balik teknologi “lulus uji” di Gaza untuk pasukan elite.
-Jerman 🇩🇪 | Sistem pertahanan Arrow 3 | Deal terbesar. Kontrak triliunan untuk pertahanan udara, dipicu perang Rusia–Ukraina.
-Maroko & UEA 🇲🇦🇦🇪 | Pegasus Spyware, Drone Elbit | Normalization Deal. Sejak Abraham Accords, langsung belanja alat pengawasan untuk aktivis domestik.
-Inggris 🇬🇧 | Drone Watchkeeper (basis Hermes 450) | Loophole. Membeli drone berbasis uji coba Gaza, tapi tetap klaim “pro-human rights.”
-Brasil 🇧🇷 | Drone Elbit, sistem pengenal wajah | Urban Warfare. Dipakai untuk operasi di favela, mirip pola operasi militer di kamp pengungsian.
+[[India 🇮🇳]] | Drone (Heron), Rudal (Barak), Pegasus | Pelanggan No. 1 Dunia. Membeli ±46% ekspor senjata Israel. Dipakai untuk pengawasan di Kashmir.
+[[Azerbaijan 🇦🇿]] | Suicide Drones (Harop), SandCat | Field Test. Digunakan habis-habisan di perang Nagorno-Karabakh. Ekspor “Gaza-style” ke konflik lain.
+[[Singapura 🇸🇬]] | Sistem intelijen, rudal, drone | Klien lama. Militer Singapura dibangun dengan blueprint dari penasihat militer Israel sejak lama.
+[[Amerika Serikat 🇺🇸]] | Iron Dome, AI Scopes (Smart Shooter), Cyber Intelligence | Big Brother. Selain memberi dana, AS juga membeli balik teknologi “lulus uji” di Gaza untuk pasukan elite.
+[[Jerman 🇩🇪]] | Sistem pertahanan Arrow 3 | Deal terbesar. Kontrak triliunan untuk pertahanan udara, dipicu perang Rusia–Ukraina.
+[[Maroko 🇲🇦]]& [[UEA 🇦🇪]] | Pegasus Spyware, Drone Elbit | Normalization Deal. Sejak Abraham Accords, langsung belanja alat pengawasan untuk aktivis domestik.
+[[Inggris 🇬🇧]] | Drone Watchkeeper (basis Hermes 450) | Loophole. Membeli drone berbasis uji coba Gaza, tapi tetap klaim “pro-human rights.”
+[[Brasil 🇧🇷]] | Drone Elbit, sistem pengenal wajah | Urban Warfare. Dipakai untuk operasi di favela, mirip pola operasi militer di kamp pengungsian.
 
 
 <hr>
@@ -42,53 +42,53 @@ Brasil 🇧🇷 | Drone Elbit, sistem pengenal wajah | Urban Warfare. Dipakai un
 
 - Maroko 🇲🇦: Beli drone Harop (Suicide Drone) dan sistem peperangan elektronik. Mereka tukar dukungan politik demi teknologi pembunuh otonom.
 
-- Bahrain 🇧🇭: Fokus di integrasi radar dan sistem keamanan siber (spyware) buat nahan gejolak internal.
+- [[Bahrain 🇧🇭]]: Fokus di integrasi radar dan sistem keamanan siber (spyware) buat nahan gejolak internal.
 
 ### 3. THE EUROPEAN CLIENTS (Muka Dua) 🇪🇺🎭
 - Inggris 🇬🇧: Beli drone Watchkeeper (yang basisnya Hermes 450—drone yang paling banyak ngebom Gaza). Mereka bilang "pro-human rights" tapi mesin pembunuhnya impor dari sana. Duh!
 
-- Yunani & Siprus 🇬🇷🇨🇾: Bangun pusat pelatihan pilot dan beli sistem rudal Spike. Pake teknologi Israel buat adu mekanik sama Turki.
+- [[Yunani 🇬🇷 & Siprus 🇨🇾]]: Bangun pusat pelatihan pilot dan beli sistem rudal Spike. Pake teknologi Israel buat adu mekanik sama Turki.
 
-- Italia 🇮🇹: Beli pesawat peringatan dini (AWACS) dan sistem intelijen siber.
+- [[Italia 🇮🇹]]: Beli pesawat peringatan dini (AWACS) dan sistem intelijen siber.
 
-- Hungaria 🇭🇺: Salah satu pengguna Pegasus paling brutal di Eropa buat bungkam jurnalis.
+- [[Hungaria 🇭🇺]]: Salah satu pengguna Pegasus paling brutal di Eropa buat bungkam jurnalis.
 
 ### 4. THE ASIAN & CASPIAN CONNECTION 🌏📡
-- Singapura 🇸🇬: "Little Israel" di Asia. Seluruh arsitektur militernya, dari tank sampe sistem intelijen AI, adalah hasil fotokopi teknologi IDF.
+- [[Singapura 🇸🇬]]: "Little Israel" di Asia. Seluruh arsitektur militernya, dari tank sampe sistem intelijen AI, adalah hasil fotokopi teknologi IDF.
 
-- Azerbaijan 🇦🇿: Klien paling "berdarah". Beli drone Harop dan LORA Missiles. Mereka ngebuktiin kalau teknologi yang "Battle-Proven" di Gaza sukses besar di perang Nagorno-Karabakh.
+- [[Azerbaijan 🇦🇿]]: Klien paling "berdarah". Beli drone Harop dan LORA Missiles. Mereka ngebuktiin kalau teknologi yang "Battle-Proven" di Gaza sukses besar di perang Nagorno-Karabakh.
 
-- Filipina 🇵🇭: Borong kendaraan lapis baja, peluncur rudal, dan drone buat perang lawan pemberontak di hutan.
+- [[Filipina 🇵🇭]]: Borong kendaraan lapis baja, peluncur rudal, dan drone buat perang lawan pemberontak di hutan.
 
-- Thailand 🇹🇭: Beli drone Hermes 450 buat pengawasan perbatasan.
+- [[Thailand 🇹🇭]]: Beli drone Hermes 450 buat pengawasan perbatasan.
 
 ### 5. THE LATIN AMERICAN LAB 🌎🇧🇷
 - Brasil 🇧🇷: Drone Elbit dipake buat patroli di favela (pemukiman padat). Polisi Brasil belajar teknik "Urban Warfare" langsung dari cara IDF ngepung kamp pengungsian.
 
-- Kolombia 🇨🇴: Pelanggan lama senapan Galil dan sistem intelijen buat lawan kartel dan pemberontak.
+- [[Kolombia 🇨🇴]]: Pelanggan lama senapan Galil dan sistem intelijen buat lawan kartel dan pemberontak.
 
 ## THE "DARK NETWORK" MAP: GLOBAL CUSTOMER LIST
 Daftar wilayah yang jarang dibahas, tapi sebenernya "kaki tangan" lewat belanjaan teknologi:
 
 ### 1. THE "HIDDEN" EUROPE (Eropa yang Sok Bersih) 🇪🇺🎭
-- Finlandia 🇫🇮 & Swedia 🇸🇪: Baru gabung NATO langsung borong David’s Sling (rudal) dan sistem Elbit. Pake narasi "Takut Rusia" buat beli teknologi yang lulus uji di Gaza. Duh!
+- [[Finlandia 🇫🇮 & Swedia 🇸🇪]]: Baru gabung NATO langsung borong David’s Sling (rudal) dan sistem Elbit. Pake narasi "Takut Rusia" buat beli teknologi yang lulus uji di Gaza. Duh!
 
-- Belanda 🇳🇱: Beli sistem roket PULS dari Elbit senilai ratusan juta dolar.
+- [[Belanda 🇳🇱]]: Beli sistem roket PULS dari Elbit senilai ratusan juta dolar.
 
-- Republik Ceko 🇨🇿: Borong radar ELM-2084 (radar yang dipake di Iron Dome). Mereka bangga pake radar "Battle-Proven"! 📉
+- [[Republik Ceko 🇨🇿]]: Borong radar ELM-2084 (radar yang dipake di Iron Dome). Mereka bangga pake radar "Battle-Proven"! 📉
 
-- Spanyol 🇪🇸: Meski pemerintahnya vokal di politik, militernya tetep beli rudal Spike dan sistem drone dari sana.   
+- [[Spanyol 🇪🇸]]: Meski pemerintahnya vokal di politik, militernya tetep beli rudal Spike dan sistem drone dari sana.   
 
 ### 2. THE ASIAN "GHOST" CLIENTS (Diam-diam Menghanyutkan) 🌏📡
-- Vietnam 🇻🇳: Pelanggan besar buat Senapan Galil, sistem pertahanan udara Spyder, dan upgrade tank. Vietnam pengen sistem "Zionist-Style" buat jaga Laut China Selatan.
+- [[Vietnam 🇻🇳]]: Pelanggan besar buat Senapan Galil, sistem pertahanan udara Spyder, dan upgrade tank. Vietnam pengen sistem "Zionist-Style" buat jaga Laut China Selatan.
 
-- Myanmar 🇲🇲: (Ini yang ngeri!) Sempat beli kapal perang dan sistem pengawasan sebelum embargo resmi. Teknologi mereka dipake buat nindas warga sipil lokal.
+- [[Myanmar 🇲🇲]]: (Ini yang ngeri!) Sempat beli kapal perang dan sistem pengawasan sebelum embargo resmi. Teknologi mereka dipake buat nindas warga sipil lokal.
 
-- Kazakhstan 🇰🇿: Borong drone Heron dan sistem artileri otonom.
+- [[Kazakhstan 🇰🇿]]: Borong drone Heron dan sistem artileri otonom.
 
-- Korea Selatan 🇰🇷: Beli radar peringatan dini dan drone bunuh diri buat adu mekanik sama Korea Utara.
+- [[Korea Selatan 🇰🇷]]: Beli radar peringatan dini dan drone bunuh diri buat adu mekanik sama Korea Utara.
 
--  INDONESIA (Si Vokal yang 'Belanja' lewat Pintu Belakang) 🇮🇩 Indonesia nggak punya hubungan diplomatik resmi, tapi Data Perdagangan nggak bisa bohong:
+-  [[INDONESIA 🇮🇩]] (Si Vokal yang 'Belanja' lewat Pintu Belakang) 🇮🇩 Indonesia nggak punya hubungan diplomatik resmi, tapi Data Perdagangan nggak bisa bohong:
 
 
 > The Spyware Secret: Indonesia adalah salah satu pengguna Pegasus (NSO Group) dan Intelleza (Predator) yang cukup aktif. Biasanya masuk lewat "pihak ketiga" atau perusahaan cangkang di Singapura/Eropa. Dipake buat apa? Lu tau sendiri lah... intelijen dalam negeri. Duh! 🤣
@@ -97,7 +97,7 @@ Daftar wilayah yang jarang dibahas, tapi sebenernya "kaki tangan" lewat belanjaa
 
 > The Agriculture & Tech Loop: Banyak startup agrikultur atau teknologi di Indonesia yang pake software irigasi atau manajemen data yang lisensinya dari perusahaan Zionis. Mereka bilangnya "Beli dari Singapura", padahal aslinya dari Tel Aviv! 📉
 
--  MALAYSIA (Si Tegas yang Kecolongan Pelabuhan) 🇲🇾 Malaysia lebih ketat, tapi tetep ada "kebocoran":
+-  [[MALAYSIA 🇲🇾]] (Si Tegas yang Kecolongan Pelabuhan) 🇲🇾 Malaysia lebih ketat, tapi tetep ada "kebocoran":
 
 
 > The ZIM Shipping Scandal: Baru-baru ini Malaysia heboh karena kapal dari perusahaan ZIM (Zionist Maritime) selama bertahun-tahun bebas sandar di pelabuhan mereka. Baru sekarang bener-bener di-banned total. Itu bukti kalau ekonomi mereka udah melilit sampe ke pelabuhan!
@@ -108,18 +108,18 @@ Daftar wilayah yang jarang dibahas, tapi sebenernya "kaki tangan" lewat belanjaa
 
 
 ### 3. THE AFRICAN "LABORATORY" (Eksperimen di Benua Hitam) 🌍🇿🇦
-- Ethiopia 🇪🇹: Pake drone SpyX dan sistem intelijen Israel di konflik internal mereka (Tigray). Gaza jadi "Tutorial" buat mereka.
+- [[Ethiopia 🇪🇹]]: Pake drone SpyX dan sistem intelijen Israel di konflik internal mereka (Tigray). Gaza jadi "Tutorial" buat mereka.
 
-- Rwanda 🇷🇼: Kerjasama erat di bidang keamanan siber dan surveillance.
+- [[Rwanda 🇷🇼]]: Kerjasama erat di bidang keamanan siber dan surveillance.
 
-- Angola & Nigeria 🇦🇴🇳🇬: Beli kapal patroli, sistem pengaman perbatasan, dan spyware buat pantau oposisi.
+- [[Angola 🇦🇴 & Nigeria 🇳🇬]]: Beli kapal patroli, sistem pengaman perbatasan, dan spyware buat pantau oposisi.
 
 ### 4. THE LATIN AMERICAN "URBAN WARFARE" 🌎🇧🇷
-- Chili 🇨🇱: Borong drone Hermes 900 buat pengawasan wilayah luas.
+- [[Chili 🇨🇱]]: Borong drone Hermes 900 buat pengawasan wilayah luas.
 
-- Argentina 🇦🇷: Upgrade pesawat tempur dan sistem radar pake teknologi IAI.
+- [[Argentina 🇦🇷]]: Upgrade pesawat tempur dan sistem radar pake teknologi IAI.
 
-- Honduras & Guatemala 🇭🇳🇬🇹: Pake spyware Pegasus dan pelatih militer dari Israel buat "Keamanan Dalam Negeri".
+- [[Honduras 🇭🇳 & Guatemala 🇬🇹]]: Pake spyware Pegasus dan pelatih militer dari Israel buat "Keamanan Dalam Negeri".
 ---
 [[Tabel Export Senjata Militer AI zionis israel]] 
 ---
