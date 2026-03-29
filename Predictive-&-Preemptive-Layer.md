@@ -73,4 +73,4 @@ Ini adalah bentuk penjajahan yang paling kejam:
 Mereka tidak hanya menguasai tanah dan hari ini, tapi juga **menguasai masa depan** melalui algoritma.
 
 ---
- 
+ ## [[Ecosystem Map: Military AI Zionist Israel]]
