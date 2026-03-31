@@ -12,6 +12,12 @@
 
 * [Level 4 (The Hardware)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Level-4-%28The-Hardware%29): Lockheed, Caterpillar, Rafael (Physical Execution).
 ---
+***understanding more the connection***
+
+ # [[AL AQSA and Anaconda Protocol]]
+
+
+---
 ##  [[The Layer]]
 
 >> 1. [[Layer A — AI Systems (WHAT)]] >> Sistem AI konkret yang melakukan fungsi tertentu (alat)
