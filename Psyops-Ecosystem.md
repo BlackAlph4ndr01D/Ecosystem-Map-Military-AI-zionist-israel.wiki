@@ -1,0 +1,4 @@
+- **Hasbara** → narasi publik.  
+- **Psyops militer** → operasi langsung di medan perang.  
+- **Psyops digital** → pengawasan & manipulasi media sosial.  
+- **Propaganda visual & soft power** → membentuk citra global dan menjual senjata.  
