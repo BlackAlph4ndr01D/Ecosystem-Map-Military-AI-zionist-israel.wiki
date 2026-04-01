@@ -4,11 +4,11 @@
 - **Propaganda visual & soft power** → membentuk citra global dan menjual senjata.  
 
 ---
-<html><head></head><body><p>Ya, ada. <strong>Hasbara</strong> hanyalah wajah “diplomasi publik” Israel, tapi di bawah kendali langsung negara dan militer Israel terdapat beberapa unit lain yang menjalankan fungsi serupa dalam spektrum psyops:</p>
+<html><head></head><body><p>  <strong>Hasbara</strong> hanyalah wajah “diplomasi publik” Israel, tapi di bawah kendali langsung negara dan militer Israel terdapat beberapa unit lain yang menjalankan fungsi serupa dalam spektrum psyops:</p>
 <hr>
 <h2>📊 Unit &amp; Fungsi Psyops Israel</h2>
 
-Ya, tepat sekali. **Hasbara hanyalah wajah “diplomasi publik” Israel** — semacam *front office* yang ditampilkan ke dunia internasional. Ia terkenal karena sifatnya **terbuka, resmi, dan dilembagakan**: ada kementerian, kantor komunikasi, dan jaringan think‑tank yang secara eksplisit menyebut diri mereka menjalankan “hasbara.”  
+  **Hasbara hanyalah wajah “diplomasi publik” Israel** — semacam *front office* yang ditampilkan ke dunia internasional. Ia terkenal karena sifatnya **terbuka, resmi, dan dilembagakan**: ada kementerian, kantor komunikasi, dan jaringan think‑tank yang secara eksplisit menyebut diri mereka menjalankan “hasbara.”  
 
 Sedangkan unit lain yang punya fungsi serupa (psyops, propaganda, pengaruh) biasanya **lebih tersembunyi** atau beroperasi di ranah intelijen, sehingga tidak sepopuler Hasbara di mata publik. Beberapa contohnya:  
 
@@ -87,10 +87,7 @@ Israel State Control
         └─ Branding “innovation nation”, ekspor teknologi, diplomasi budaya
 ```
 
-Berikut tabel perbandingan **“Hasbara vs Unit Tersembunyi”** untuk memperlihatkan level keterbukaan, metode, target, dan alasan kenapa dikenal atau tidak:  
-
----
-
+  
 ### 📊 Tabel Perbandingan Hasbara vs Unit Tersembunyi
 
 | Aspek                  | **Hasbara (Diplomasi Publik)**                          | **Unit Tersembunyi (8200, Psyops IDF, Mossad Pagan, Team Jorge)** |
