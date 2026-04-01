@@ -34,11 +34,7 @@ Sedangkan unit lain yang punya fungsi serupa (psyops, propaganda, pengaruh) bias
 Hasbara populer karena ia **“legal face”** dari strategi propaganda Israel, sementara unit lain seperti **8200, Mossad Pagan, atau Team Jorge** bekerja di balik layar, lebih sulit dilacak, dan biasanya hanya muncul lewat investigasi bocoran.  
 
 ---
-
  
-
-<html><head></head><body><p>Betul sekali — selain <strong>Hasbara</strong>, ada sejumlah entitas dan jaringan lain yang beroperasi di bawah kendali langsung atau tidak langsung Israel, dengan fungsi serupa dalam ranah <em>psyops</em> dan propaganda:</p>
-<hr>
 <h2>📊 Unit &amp; Jaringan Psyops Israel</h2>
 
 Nama / Entitas | Fungsi Utama | Catatan Strategis
@@ -90,3 +86,26 @@ Israel State Control
     └─ Soft Power Networks
         └─ Branding “innovation nation”, ekspor teknologi, diplomasi budaya
 ```
+
+Berikut tabel perbandingan **“Hasbara vs Unit Tersembunyi”** untuk memperlihatkan level keterbukaan, metode, target, dan alasan kenapa dikenal atau tidak:  
+
+---
+
+### 📊 Tabel Perbandingan Hasbara vs Unit Tersembunyi
+
+| Aspek                  | **Hasbara (Diplomasi Publik)**                          | **Unit Tersembunyi (8200, Psyops IDF, Mossad Pagan, Team Jorge)** |
+|-------------------------|---------------------------------------------------------|-------------------------------------------------------------------|
+| **Level keterbukaan**   | Terbuka, resmi, dilembagakan oleh pemerintah Israel     | Tersembunyi, rahasia, beroperasi di bawah militer/intelijen       |
+| **Metode**              | Kampanye media, think‑tank, influencer, diplomasi publik | Spyware, operasi siber, disinformasi, selebaran, SMS, bot, propaganda hitam |
+| **Target**              | Opini publik internasional, media global, komunitas diplomatik | Aktivis, jurnalis, oposisi politik, warga sipil di Gaza/Lebanon, pemilu luar negeri |
+| **Kenapa dikenal**      | Dipromosikan resmi sebagai “public diplomacy” → mudah dilacak media | Sengaja disembunyikan, hanya muncul lewat bocoran atau investigasi (Forbidden Stories, whistleblower) |
+| **Citra publik**        | Positif: dikemas sebagai diplomasi dan edukasi          | Negatif: muncul sebagai operasi rahasia, manipulasi, represi      |
+
+ 
+## 📌 Inti Perbedaan
+- **Hasbara** → wajah resmi, dilembagakan, dan sengaja dipublikasikan.  
+- **Unit tersembunyi** → beroperasi di balik layar, lebih agresif, dan hanya sesekali terungkap lewat investigasi.  
+- **Hasilnya:** Hasbara terkenal karena “legal face,” sementara unit lain tetap berada di ranah bayangan.  
+
+ 
+ 
