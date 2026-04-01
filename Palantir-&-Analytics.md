@@ -1,4 +1,4 @@
-**✅   & Analytics Layer**  
+**✅  Palantir & Analytics Layer**  
 **(Lapisan Integrasi & Otak Analitik Kedua)**
 
 ### Fungsi Utama
