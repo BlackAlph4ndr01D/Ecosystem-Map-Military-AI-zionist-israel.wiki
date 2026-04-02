@@ -3,7 +3,7 @@
 
 **Cyber Warrior Teams** adalah kelompok-kelompok **pejuang siber** yang dibentuk oleh pemerintah Israel (melalui Kementerian Luar Negeri, IDF, dan Unit 8200) untuk bertarung di medan perang informasi (information warfare) di media sosial.
 
-Mereka bukan unit militer resmi tunggal, melainkan **[[jaringan tim hybrid]]** yang menggabungkan:
+Mereka bukan unit militer resmi tunggal, melainkan ** jaringan tim hybrid ** yang menggabungkan:
 - Tentara aktif/reservis dari **Unit 8200**
 - Alumni 8200 yang bekerja di tech
 - Relawan sipil, influencer, dan kontraktor swasta (seperti Team Jorge)
