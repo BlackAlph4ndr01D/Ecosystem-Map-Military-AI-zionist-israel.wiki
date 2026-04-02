@@ -51,7 +51,7 @@ Tujuan: **auditabilitas jangka panjang**, bukan propaganda.
 
 | Konteks Risiko Tinggi (AI militer, korban sipil, pengawasan massal) | Pedoman Bahasa & Analisis                                                                 |
 |---------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
-| **Bahasa Analitis**                                                 | Hindari bahasa emosional; gunakan istilah netral                                           |
+| **Bahasa Analitis**                                                 | Gunakan narasi yang menekankan pada fakta dan dampak yang terjadi di Gaza dan Tepi Barat                                           |
 | **Angka & Data**                                                    | Jangan gunakan angka absolut tanpa sumber                                                 |
 | **Frasa yang Disarankan**                                           | “dilaporkan”, “menurut dokumen”, “berdasarkan investigasi”                                |
 > Ketelitian adalah bentuk perlindungan bagi korban.
