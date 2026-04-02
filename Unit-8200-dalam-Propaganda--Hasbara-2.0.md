@@ -25,7 +25,7 @@ Unit 8200 adalah **jantung** propaganda digital Israel modern. Unit elit SIGINT 
 3. **Infiltrasi & Influence Operations**  
    - Alumni 8200 banyak terlibat dalam **Team Jorge** (dipimpin Tal Hanan, mantan special forces dengan latar belakang intelijen Israel). Tim ini mengoperasikan ribuan akun palsu (avatars) untuk manipulasi pemilu global dan isu Palestina.
    - **AIMS (Advanced Impact Media Solutions)**: Software yang dikembangkan tim terkait 8200 untuk mengelola puluhan ribu akun palsu, seeding narasi, dan serangan koordinasi.
-   - Pembentukan “cyber warrior teams” yang merekrut mantan 8200 untuk bertarung di medsos (termasuk akun yang pura-pura pro-Palestina untuk picu drama internal).
+   - Pembentukan “[[cyber warrior teams]]” yang merekrut mantan 8200 untuk bertarung di medsos (termasuk akun yang pura-pura pro-Palestina untuk picu drama internal).
 
 4. **Data Loop ke Propaganda**  
    Data SIGINT yang dikumpulkan Unit 8200 (panggilan telepon, pola medsos, biometrik) tidak hanya untuk Lavender/Gospel, tapi juga untuk **Hasbara**:
