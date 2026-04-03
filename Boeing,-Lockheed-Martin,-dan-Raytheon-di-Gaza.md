@@ -1,4 +1,8 @@
+#### Ketiga perusahaan ini tidak membuat algoritma Lavender atau Gospel, tetapi mereka menyediakan **alat fisik dan pertahanan** yang membuat mesin AI militer Zionis bisa bekerja dengan efektif dan relatif aman.
+
+***Tanpa pertahanan udara dari Raytheon dan platform dari Boeing/Lockheed, Israel tidak akan berani melakukan operasi skala besar yang bergantung pada AI targeting massal di area padat penduduk seperti Gaza.***
  
+---
  
 | Perusahaan              | Sistem yang Digunakan di Gaza                          | Contoh Penggunaan Spesifik                                                                 | Dampak Langsung di Gaza                                                                 | Hubungan dengan AI Militer Zionis |
 |-------------------------|--------------------------------------------------------|---------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|-----------------------------------|
@@ -11,12 +15,8 @@
 - **Boeing** → Memberikan **platform udara** (F-15) yang membawa rudal presisi ke target yang sudah dipilih oleh AI.
 - **Lockheed Martin** → Memberikan **pesawat tempur generasi ke-5 dengan AI** yang paling canggih, sehingga serangan bisa dilakukan dengan akurasi tinggi dan risiko rendah.
 - **Raytheon** → Memberikan **perisai udara** (Iron Dome AI + Stunner) yang melindungi Israel, sehingga operasi ofensif AI di Gaza bisa berlangsung lama dan intens tanpa gangguan signifikan.
-
-**Inti yang Paling Penting:**
-
-Ketiga perusahaan ini tidak membuat algoritma Lavender atau Gospel, tetapi mereka menyediakan **alat fisik dan pertahanan** yang membuat mesin AI militer Zionis bisa bekerja dengan efektif dan relatif aman.
-
-Tanpa pertahanan udara dari Raytheon dan platform dari Boeing/Lockheed, Israel tidak akan berani melakukan operasi skala besar yang bergantung pada AI targeting massal di area padat penduduk seperti Gaza.
+ 
+---
 
 Dalam konteks **Anaconda Protocol**, ketiganya memperkuat **Phase 2 (Dependency Coil)** — Israel semakin bergantung pada teknologi Barat untuk menjaga superioritas udara, sehingga operasi AI di darat bisa terus berjalan.
  
