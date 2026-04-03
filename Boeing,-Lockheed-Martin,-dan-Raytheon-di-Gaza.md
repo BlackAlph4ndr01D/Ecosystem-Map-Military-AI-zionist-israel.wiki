@@ -1,9 +1,11 @@
-#### Ketiga perusahaan ini tidak membuat algoritma Lavender atau Gospel, tetapi mereka menyediakan **alat fisik dan pertahanan** yang membuat mesin AI militer Zionis bisa bekerja dengan efektif dan relatif aman.
+###  Ketiga perusahaan ini tidak membuat algoritma Lavender atau Gospel, tetapi mereka menyediakan **alat fisik dan pertahanan** yang membuat mesin AI militer Zionis bisa bekerja dengan efektif dan relatif aman.
 
 ***Tanpa pertahanan udara dari Raytheon dan platform dari Boeing/Lockheed, Israel tidak akan berani melakukan operasi skala besar yang bergantung pada AI targeting massal di area padat penduduk seperti Gaza.***
  
 ---
  
+# Tabel penggunaan Boeing, Lockheed Martin, dan Raytheon di Gaza
+
 | Perusahaan              | Sistem yang Digunakan di Gaza                          | Contoh Penggunaan Spesifik                                                                 | Dampak Langsung di Gaza                                                                 | Hubungan dengan AI Militer Zionis |
 |-------------------------|--------------------------------------------------------|---------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|-----------------------------------|
 | **Boeing**              | F-15I Ra’am + Avionik Upgrade<br>Komponen Arrow 3/4    | - Pesawat F-15I digunakan untuk meluncurkan rudal presisi ke target di Gaza Utara & Khan Younis<br>- Mendukung koordinasi serangan dengan sistem Arrow | Memberikan superioritas udara sehingga serangan drone & rudal AI bisa dilakukan tanpa risiko tinggi | Mendukung platform fisik untuk eksekusi target yang dipilih Lavender/Gospel |
