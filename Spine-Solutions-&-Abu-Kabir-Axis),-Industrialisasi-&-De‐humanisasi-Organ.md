@@ -3,8 +3,32 @@
 - Di sisi lain, bisa berfungsi sebagai **distraksi** dari isu etis dan sebagai **de‑humanizer** yang menghapus konteks kemanusiaan, terutama dalam situasi konflik.  
 
   Industrialisasi & De-humanisasi Organ (Spine Solutions & Abu Kabir Axis)
- 
+  
+
 ---
+
+## 📊 Penjelasan Rantai Proses
+1. **Jenazah**  
+   - Titik awal: tubuh manusia yang masih memiliki identitas, sejarah, dan konteks sosial.  
+
+2. **Scrubbing Identitas**  
+   - Proses penghapusan data personal (nama, asal, status).  
+   - Diklaim sebagai perlindungan privasi, tapi dalam konteks konflik bisa berfungsi sebagai penghilangan jejak kemanusiaan.  
+
+3. **Label “Anonymized Donor”**  
+   - Organ atau sampel medis diberi label anonim.  
+   - Standar etik internasional, namun di sini berfungsi sebagai mekanisme de‑humanisasi: manusia direduksi jadi “donor tanpa identitas.”  
+
+4. **Robot Navigasi Spine**  
+   - Teknologi medis digunakan untuk penelitian atau operasi dengan organ/sampel tersebut.  
+   - Publik melihat inovasi robotik, sementara konteks asal organ tidak lagi terlihat.  
+
+5. **Data Medis Global**  
+   - Sampel masuk ke basis data internasional, dipakai untuk riset atau komersialisasi.  
+   - Pada tahap ini, manusia sepenuhnya berubah menjadi “data point” atau “sampel medis.”  
+
+
+--- 
 
 ### **1. OVERVIEW: THE DISTRACTION STRATEGY**
 Teknologi kedokteran tingkat tinggi yang dipasarkan secara global oleh entitas seperti **Spine Solutions** dan sejenisnya berfungsi sebagai **"Distraksi Estetik"** (Aesthetic Distraction). 
@@ -51,5 +75,11 @@ Teknologi medis seperti **Spine Solutions** memang bisa dibaca sebagai berfungsi
 
  
   
+---
+
+## 📌 Inti
+- **Fungsi resmi:** inovasi medis, perlindungan privasi, branding teknologi.  
+- **Fungsi tersembunyi:** distraksi dari isu etis, penghapusan identitas, dan de‑humanisasi.  
+- **Kritik:** teknologi seperti Spine Solutions memperlihatkan bagaimana inovasi bisa berjalan beriringan dengan mekanisme penghilangan kemanusiaan, terutama dalam konteks konflik Palestina.  
  
  
