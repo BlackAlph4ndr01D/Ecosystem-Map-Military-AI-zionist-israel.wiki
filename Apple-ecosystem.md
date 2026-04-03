@@ -30,6 +30,6 @@ Apple ecosystem sendiri adalah jaringan miliaran perangkat aktif (iPhone, iPad, 
 ---
 
 🦁 **Notes:**  
-###  [APPLE]()  memperlakukan Palestina sebagai laboratorium pengawasan; Apple ecosystem adalah panggung global. Q.ai menjembatani keduanya, mengubah algoritma perang menjadi algoritma sehari‑hari.”  
+###  [APPLE](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/APPLE)  memperlakukan Palestina sebagai laboratorium pengawasan; Apple ecosystem adalah panggung global. Q.ai menjembatani keduanya, mengubah algoritma perang menjadi algoritma sehari‑hari.”  
 
  
