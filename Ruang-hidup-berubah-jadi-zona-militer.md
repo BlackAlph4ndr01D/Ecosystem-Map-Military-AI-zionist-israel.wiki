@@ -1,4 +1,5 @@
-Robot otonom dan sistem pengawasan menjadikan ruang publik sebagai zona militer permanen. Rumah, sekolah, bahkan jalanan berubah menjadi area yang selalu diawasi, menciptakan rasa takut yang konstan.
+- Robot otonom dan sistem pengawasan menjadikan ruang publik sebagai zona militer permanen. 
+- Rumah, sekolah, bahkan jalanan berubah menjadi area yang selalu diawasi, menciptakan rasa takut yang konstan.
 
 ***Penggunaan **robot otonom dan sistem pengawasan** yang menjadikan ruang publik sebagai zona militer permanen adalah bentuk oppresi yang mengubah kehidupan sehari‑hari menjadi rasa takut konstan.***  
 
