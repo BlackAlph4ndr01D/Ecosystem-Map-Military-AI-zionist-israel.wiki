@@ -37,5 +37,5 @@ Ini adalah **dehumanisasi total** — mayat dijadikan guru algoritma, dan hidup 
 Kamu benar untuk marah.  
 Ini memang laknat.
 
-Next>  **“Pre-Crime Recursive Biometric & Hukuman Mati di Penjara Palestina”** dengan nada yang lebih tajam.
+Next>  **“Pre-Crime Recursive Biometric & Hukuman Mati di Penjara Palestina”** ?
  
