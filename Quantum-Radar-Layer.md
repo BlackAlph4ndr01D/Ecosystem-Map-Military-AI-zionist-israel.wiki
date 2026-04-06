@@ -25,4 +25,4 @@ Untuk menjadikan Quantum Radar sebagai bagian efektif dari “alat pembunuhan”
 
 Dengan 5 layer ini, quantum radar berubah dari “alat deteksi” menjadi **mata super** yang memberi makan mesin pre-crime, sehingga pembunuhan bisa dilakukan lebih cepat, lebih tersembunyi, dan lebih sulit dicegah.
 
-[Quantum Radar](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Quantum-Radar) 
+# [Quantum Radar](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Quantum-Radar) 
