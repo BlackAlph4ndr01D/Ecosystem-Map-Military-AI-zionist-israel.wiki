@@ -1,18 +1,18 @@
  ## Dampak (Lapisan Sosial) 
     
-### 1. Korban Sipil Meningkat  [[Korban sipil meningkat]]
+### 1.  [[Korban sipil meningkat]]
 AI digunakan untuk mengidentifikasi target secara otomatis, tapi bias algoritma dan minimnya akuntabilitas membuat banyak warga sipil menjadi korban. Serangan drone dan sistem senjata otonom sering menembak tanpa proses hukum, menambah trauma kolektif.  
 
     
-### 2. Kebebasan Bergerak Dibatasi  [[Kebebasan bergerak dibatasi]]
+### 2.    [[Kebebasan bergerak dibatasi]]
 Sistem pengenalan wajah dan pemantauan massal di pos pemeriksaan membuat warga Palestina kehilangan hak dasar untuk bergerak bebas. Kehidupan sehari‑hari berubah menjadi serangkaian kontrol digital yang mengekang martabat manusia.
 
- ### 3. Aktivis Distigmatisasi  [[Aktivis distigmatisasi]]  
+ ### 3.   [[Aktivis distigmatisasi]]  
  AI intelijen dipakai untuk menganalisis pola perlawanan, sehingga aktivis dan komunitas sering dicap sebagai ancaman. Stigmatisasi ini memperkuat kriminalisasi, melemahkan suara solidaritas, dan menekan ruang demokrasi.  
 
 
     
-### 4. Ruang Hidup Jadi Zona Militer [[Ruang hidup berubah jadi zona militer]]  
+### 4.   [[Ruang hidup berubah jadi zona militer]]  
 Robot otonom dan sistem pengawasan menjadikan ruang publik sebagai zona militer permanen. Rumah, sekolah, bahkan jalanan berubah menjadi area yang selalu diawasi, menciptakan rasa takut yang konstan.  
 
 
