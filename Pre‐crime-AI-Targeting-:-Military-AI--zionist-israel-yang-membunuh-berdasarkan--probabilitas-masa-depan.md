@@ -1,5 +1,7 @@
 **✅ Pre-Crime AI di Ekosistem Militer Zionis Israel (Update 2026)**
 
+>> membongkar mesin AI militer Zionis — bagaimana sistem ini memakan data kematian, menggunakan recursive biometric, pre-crime targeting, dan bagaimana mayat dijadikan bahan baku agar mesin bisa terus membunuh lebih efisien
+
 **Pre-Crime AI** adalah tahap paling gelap dan paling maju dari sistem targeting.  
 Ini bukan lagi “menargetkan karena apa yang dilakukan seseorang”, melainkan **membunuh karena apa yang AI prediksi akan dilakukan seseorang di masa depan**.
 
