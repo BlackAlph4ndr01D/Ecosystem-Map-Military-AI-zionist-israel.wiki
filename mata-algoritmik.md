@@ -59,4 +59,4 @@ Kanibalisme Algoritmik | Belajar dari data kematian | Korban baru jadi input →
 
 ---
 
-## [[BigTech dan Mata Algoritmik]]
+##  [BigTech dan Mata Algoritmik](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/BigTech-dan-mata-algoritmik)
