@@ -1,6 +1,6 @@
-### **Sensor elektro‑optik adalah inti dari sistem pengawasan militer Israel berbasis AI, digunakan untuk mendeteksi, mengklasifikasi, dan menargetkan objek di medan perang, termasuk drone dan manusia. 
+###  Sensor elektro‑optik adalah inti dari sistem pengawasan militer Israel berbasis AI, digunakan untuk mendeteksi, mengklasifikasi, dan menargetkan objek di medan perang, termasuk drone dan manusia. 
 
->> Per April 2026, perusahaan seperti Thirdeye Systems dan Axon Vision memasarkan teknologi ini secara global dengan dukungan investasi dari UAE dan kontrak NATO.**  
+>> Per April 2026, perusahaan seperti Thirdeye Systems dan Axon Vision memasarkan teknologi ini secara global dengan dukungan investasi dari UAE dan kontrak NATO.   
 
 ---
 
