@@ -1,5 +1,6 @@
+#  📌 Lapisan Mata Algoritmik
+
  
-<h2>📌 Lapisan Mata Algoritmik</h2>
 <ul>
 <li><strong>Layer Sensor (EO/IR, kamera, drone, satelit)</strong>  <br>
 Menangkap citra visual, panas tubuh, gerakan mikro. Ini adalah “mata” literal yang melihat warga sipil.</li>
@@ -50,6 +51,7 @@ Integrasi Sistem | Pre‑crime scoring, system of systems | Data warga masuk ke 
 Autonomous Strike | Serangan tanpa override manusia | Drone/rudal menyerang rumah, jalan, individu
 Kanibalisme Algoritmik | Belajar dari data kematian | Korban baru jadi input → siklus genosida berulang
 
+##  [BigTech dan Mata Algoritmik](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/BigTech-dan-mata-algoritmik)
 
 <hr>
 <p>🌱 <strong>Intinya:</strong> “Mata algoritmik” adalah metafora sekaligus realitas: teknologi sensor dan AI yang tampak netral, tapi dalam konteks Gaza dan Tepi Barat menjadi <strong>mata predatorik</strong> yang mengawasi, mengklasifikasi, dan membunuh. Ia adalah lapisan oppresi yang lahir dari kolaborasi Israel, Big Tech, dan mitra internasional.</p>
@@ -57,6 +59,4 @@ Kanibalisme Algoritmik | Belajar dari data kematian | Korban baru jadi input →
 </body></html>
 
 
----
-
-##  [BigTech dan Mata Algoritmik](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/BigTech-dan-mata-algoritmik)
+ 
