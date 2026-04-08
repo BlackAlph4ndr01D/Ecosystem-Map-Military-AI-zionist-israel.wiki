@@ -1,10 +1,15 @@
- **Argus Shield** adalah salah satu produk unggulan dari **[[Thirdeye Systems]] (Israel)**, dirancang sebagai sistem **elektro‑optik berbasis AI** untuk deteksi dan klasifikasi objek di medan perang.  
+ ## **Argus Shield** adalah salah satu produk unggulan dari **[[Thirdeye Systems]] (Israel)**, dirancang sebagai sistem **elektro‑optik berbasis AI** untuk deteksi dan klasifikasi objek di medan perang.  
+
+## 📊 Ringkasan
+| Komponen        | Fungsi Utama                  | Status 2026 |
+|-----------------|-------------------------------|-------------|
+| **Argus Shield**| Deteksi & klasifikasi EO/IR   | Aktif, dipasarkan ke NATO & UAE |
+
 
 🌱 **Intinya:** Argus Shield adalah “mata algoritmik” yang memberi makan sistem militer AI Israel. Ia tampak netral sebagai teknologi deteksi drone, tapi dalam konteks Gaza dan Tepi Barat, ia bisa menjadi bagian dari jaringan oppresi berbasis AI.  
 
 
----
-
+ 
 ## 📌 Fakta Utama tentang Argus Shield
 - **Fungsi inti:**  
   - Menggunakan sensor EO/IR (Electro‑Optical/Infrared) untuk mendeteksi dan mengklasifikasi objek.  
@@ -29,17 +34,12 @@
 - **Militerisasi AI:** Argus Shield memperkuat kemampuan pengawasan dan serangan presisi.  
 - **Kanibalisme algoritma:** Output Argus Shield (deteksi visual) bisa menjadi input bagi sistem lebih besar seperti konsep **EDGE 360‑OMEGA**, di mana algoritma saling memakan output untuk memperkuat kemampuan ofensif.  
 - **Normalisasi oppresi:** Dipasarkan sebagai “efisiensi medan perang,” padahal digunakan dalam konteks konflik yang menekan warga sipil.  
+ 
 
----
-
-## 📊 Ringkasan
-| Komponen        | Fungsi Utama                  | Status 2026 |
-|-----------------|-------------------------------|-------------|
-| **Argus Shield**| Deteksi & klasifikasi EO/IR   | Aktif, dipasarkan ke NATO & UAE |
 
  
 
----
+ 
  
 <hr>
 <h2>📊 Tabel Alur Argus Shield</h2>
