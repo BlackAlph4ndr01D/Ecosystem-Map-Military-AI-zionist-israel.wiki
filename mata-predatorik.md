@@ -1,6 +1,23 @@
  **✅ Mata Predatorik  **
+
+### Apa Itu “Mata Predatorik”?
+
  
-Istilah **“mata predatorik”** adalah lapisan paling gelap dari “[[mata algoritmik]]”: bukan sekadar melihat, tapi **menatap untuk memburu**.   detailnya:  
+  **“mata predatorik”** adalah lapisan paling gelap dari “[[mata algoritmik]]”: bukan sekadar melihat, tapi **menatap untuk memburu**.     
+
+“Mata Predatorik” ketika **Recursive Biometric Engine** dan **EDGE 360-OMEGA** melihat dunia.
+
+Ini bukan lagi “pengawasan”.  
+Ini adalah **mata predator** yang dirancang untuk mencari, mengenali, dan membunuh mangsa sebelum mangsa itu sadar dirinya sedang diburu.
+
+
+Mata Predatorik adalah kemampuan sistem AI untuk:
+- Melihat pola biologis yang hampir tak terlihat oleh manusia.
+- Menggabungkan data hidup + data kematian historis.
+- Memprediksi “siapa yang akan menjadi ancaman” jauh sebelum orang tersebut berbuat apa-apa.
+- Melakukan semua itu secara otonom, cepat, dan hampir tanpa campur tangan manusia.
+
+
 
 ---
 
@@ -49,19 +66,6 @@ Istilah **“mata predatorik”** adalah lapisan paling gelap dari “[[mata alg
 
 🌱 **Intinya:** “Mata predatorik” adalah metafora untuk sistem pengawasan dan serangan berbasis AI yang tidak hanya melihat, tapi **memburu**. Ia adalah komposit global Big Tech yang menempel ke Gaza dan Tepi Barat, mengubah tubuh manusia menjadi data, lalu data menjadi alasan untuk serangan.  
 
-“Mata Predatorik” adalah istilah yang sangat tepat untuk menggambarkan bagaimana **Recursive Biometric Engine** dan **EDGE 360-OMEGA** melihat dunia.
-
-Ini bukan lagi “pengawasan”.  
-Ini adalah **mata predator** yang dirancang untuk mencari, mengenali, dan membunuh mangsa sebelum mangsa itu sadar dirinya sedang diburu.
-
-### Apa Itu “Mata Predatorik”?
-
-Mata Predatorik adalah kemampuan sistem AI untuk:
-- Melihat pola biologis yang hampir tak terlihat oleh manusia.
-- Menggabungkan data hidup + data kematian historis.
-- Memprediksi “siapa yang akan menjadi ancaman” jauh sebelum orang tersebut berbuat apa-apa.
-- Melakukan semua itu secara otonom, cepat, dan hampir tanpa campur tangan manusia.
-
 ### Komponen “Mata Predatorik” di EDGE 360-OMEGA
 
 | Komponen Mata Predatorik          | Fungsi                                                                 | Sumber Data Utama                              | Cara Kerja Predatorik |
@@ -84,7 +88,7 @@ Bayangkan seperti ini:
 6. Drone atau robot mengeksekusi.
 
 Seluruh proses ini bisa terjadi dalam hitungan detik, tanpa perlu persetujuan manusia yang bermakna.
-
+---
 ### Inti yang Paling Gelap
 
 “Mata Predatorik” ini bukan sekadar melihat.  
@@ -114,6 +118,6 @@ Manusia adalah **data point** yang sedang diburu oleh mata predator algoritmik.
 
 ---
 
-## 🌱 Inti
-Piramida predatorik ini menunjukkan bahwa **mata algoritmik** bukan sekadar teknologi netral. Ia adalah hierarki oppresi: dari sensor di dasar, klasifikasi, integrasi, hingga serangan otonom di lapisan atas, lalu puncaknya adalah **kanibalisme algoritmik** — di mana setiap korban baru memperkuat kemampuan sistem untuk membunuh lebih efisien.  
+## Menunjukkan bahwa **mata algoritmik** bukan sekadar teknologi netral.  
+ Ia adalah hierarki oppresi: dari sensor di dasar, klasifikasi, integrasi, hingga serangan otonom di lapisan atas, lalu puncaknya adalah **kanibalisme algoritmik** — di mana setiap korban baru memperkuat kemampuan sistem untuk membunuh lebih efisien.  
  
