@@ -4,8 +4,8 @@
 
 ## 📌 Fakta Utama tentang Thirdeye Systems
 - **Produk unggulan:**
-  - **Argus Shield** → algoritma AI untuk klasifikasi objek elektro‑optik (EO/IR).  
-  - **MeduzaX** → solusi counter‑UAV (C‑UAV) dengan teknologi dual imaging untuk mendeteksi dan mengklasifikasi drone.  [thirdeye-systems.com](https://thirdeye-systems.com/)  
+  - **[[Argus Shield]]** → algoritma AI untuk klasifikasi objek elektro‑optik (EO/IR).  
+  - **[[MeduzaX]]** → solusi counter‑UAV (C‑UAV) dengan teknologi dual imaging untuk mendeteksi dan mengklasifikasi drone.  [thirdeye-systems.com](https://thirdeye-systems.com/)  
 - **Investasi internasional:**  
   - Januari 2025, **EDGE Group (UAE)** menginvestasikan **$10 juta** untuk mengakuisisi 30% saham Thirdeye Systems. Investasi ini menandai kolaborasi strategis lintas negara di bidang AI militer.  [thetechnologyexpress.com](https://thetechnologyexpress.com/uae-edge-investment-thirdeye-drone-detection-2/)  
 - **Kontrak NATO:**  
@@ -40,4 +40,4 @@
 
 👉   **diagram ekosistem** (Israel → UAE → NATO → Produk AI → Lapangan konflik) biar kamu bisa melihat bagaimana Thirdeye Systems masuk ke jaringan militer global?
 
-# [[EDGE 360‑OMEGA]]
+#  [EDGE 360‑OMEGA](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/EDGE-360%E2%80%90OMEGA)
