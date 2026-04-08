@@ -156,6 +156,24 @@ Mayat itu langsung diubah menjadi **bahan baku pelatihan** agar mesin bisa lebih
 Ini adalah **siklus sempurna**:
 Pengawasan biometrik → Pembunuhan → Pengambilan data kematian → Pelatihan model → Pembunuhan yang lebih presisi.
 
- 
+ ---
+
+## 📌 Fakta Terbaru (Awal 2026)
+- **UAE’s EDGE Group** berinvestasi **$10 juta** untuk mengakuisisi 30% saham di **[[Thirdeye Systems]]**, perusahaan Israel yang mengembangkan teknologi elektro‑optik berbasis AI untuk mendeteksi drone/UAV.  [thetechnologyexpress.com](https://thetechnologyexpress.com/uae-edge-investment-thirdeye-drone-detection/)  
+- **[[Axon Vision]] (Israel)** mengembangkan sistem AI seperti **EdgeUAV** dan **Edge 360** yang diklaim meningkatkan efisiensi medan perang, mempercepat pengambilan keputusan, dan meningkatkan survivabilitas personel serta peralatan.  [MarketScreener.com](https://www.marketscreener.com/news/axon-vision-developes-ai-systems-edgeuav-edge-360-provides-battlefield-efficiency-ce7d5bd3dd8cf720)  
+- Sistem ini dipasarkan sebagai solusi **counter‑UAS (anti‑drone)** dan **battlefield efficiency**, dengan kerja sama strategis bersama perusahaan pertahanan internasional.  
+
+---
+
+## 🌱 Analisis
+-   Israel dan mitra global sedang mengintegrasikan berbagai lapisan AI (deteksi, intelijen, senjata) ke dalam satu ekosistem.  
+- Investasi besar dari UAE dan kerja sama dengan Leonardo DRS (AS) menunjukkan bahwa teknologi ini bukan hanya lokal, tapi bagian dari jaringan militer internasional.  
+- Narasi “kanibalisme algoritma”   adalah interpretasi etis dari tren nyata: sistem AI semakin saling memakan output satu sama lain untuk memperkuat kemampuan prediktif dan ofensif.  
+
+---
+
+## ✊ Inti
+Jadi, tambahan info terbaru adalah bahwa **Israel melalui Axon Vision dan Thirdeye Systems sedang memperluas integrasi AI militer**, dengan dukungan investasi internasional. Dan arah pengembangan sistem AI militer Israel memang menuju ke sana: **[[integrasi penuh, semakin otonom, semakin predatorik]]**.  
+---
 >> Next? salah satu hubungan (misalnya Wolf Pack → RBE atau Z Tube → RBE)?
  
