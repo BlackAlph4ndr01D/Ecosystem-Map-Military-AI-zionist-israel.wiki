@@ -54,7 +54,7 @@ Kanibalisme Algoritmik | Belajar dari data kematian | Korban baru jadi input →
 ##  [BigTech dan Mata Algoritmik](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/BigTech-dan-mata-algoritmik)
 
 <hr>
-<p>🌱 <strong>Intinya:</strong> “Mata algoritmik” adalah metafora sekaligus realitas: teknologi sensor dan AI yang tampak netral, tapi dalam konteks Gaza dan Tepi Barat menjadi <strong>mata predatorik</strong> yang mengawasi, mengklasifikasi, dan membunuh. Ia adalah lapisan oppresi yang lahir dari kolaborasi Israel, Big Tech, dan mitra internasional.</p>
+<p>🌱 <strong>Intinya:</strong> “Mata algoritmik” adalah metafora sekaligus realitas: teknologi sensor dan AI yang tampak netral, tapi dalam konteks Gaza dan Tepi Barat menjadi <strong>[[mata predatorik]]</strong> yang mengawasi, mengklasifikasi, dan membunuh. Ia adalah lapisan oppresi yang lahir dari kolaborasi Israel, Big Tech, dan mitra internasional.</p>
 <p>👉 Mau aku kembangkan jadi <strong>diagram hierarki berlapis</strong> (sensor → klasifikasi → integrasi → strike → kanibalisme) biar terlihat jelas struktur mata algoritmik sebagai piramida oppresi?</p>
 </body></html>
 
