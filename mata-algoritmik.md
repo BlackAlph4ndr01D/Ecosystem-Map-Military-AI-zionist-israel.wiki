@@ -56,4 +56,7 @@ Kanibalisme Algoritmik | Belajar dari data kematian | Korban baru jadi input →
 <p>👉 Mau aku kembangkan jadi <strong>diagram hierarki berlapis</strong> (sensor → klasifikasi → integrasi → strike → kanibalisme) biar terlihat jelas struktur mata algoritmik sebagai piramida oppresi?</p>
 </body></html>
 
+
+---
+
 ## [[BigTech dan Mata Algoritmik]]
