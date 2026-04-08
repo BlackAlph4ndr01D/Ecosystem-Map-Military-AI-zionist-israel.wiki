@@ -1,4 +1,4 @@
-  siapa saja <strong>Big Tech</strong> yang berkomposit dengan “mata algoritmik” — dari sensor, chip, cloud, sampai integrasi sistem — dan bagaimana rantai ini menempel ke Gaza dan Tepi Barat.</p>
+  siapa saja <strong>Big Tech</strong> yang berkomposit dengan “[[mata algoritmik]]” — dari sensor, chip, cloud, sampai integrasi sistem — dan bagaimana rantai ini menempel ke Gaza dan Tepi Barat.</p>
 <hr>
 <h2>📌 Layer Teknologi &amp; Big Tech yang Terlibat</h2>
 
