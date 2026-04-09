@@ -30,9 +30,9 @@ Berikut beberapa di antara **28 perusahaan robotik aktif** yang tercatat:
 - **RoboEdu Israel** – robotik untuk pendidikan.  
 
 
-## 🌱 Inti
+### 🌱 Inti
 Ekosistem Israel sangat luas: dari **robot medis dan pertanian** hingga **robot keamanan dan humanoid**. Bahayanya, dengan tradisi integrasi sipil–militer di Israel, teknologi ini berpotensi bergeser dari fungsi sipil ke **alat kontrol sosial dan militerisasi**.  
----
+ 
  
 
 <html><head></head><body><p>Delta 🌿, dari daftar ekosistem robotik Israel yang beragam itu, tidak semuanya berpotensi represif. Banyak yang fokus pada <strong>medis, rehabilitasi, dan pertanian</strong>. Tapi ada beberapa yang jelas punya potensi atau sudah dipakai sebagai <strong>alat oppresif</strong> karena orientasi militernya atau integrasi ke sistem keamanan negara.</p>
