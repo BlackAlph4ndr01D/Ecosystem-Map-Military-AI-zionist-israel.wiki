@@ -1,5 +1,5 @@
 <html><head></head><body><p>Benar 🌿, ekosistem robotik di Israel memang luas — lebih dari <strong>28 perusahaan aktif</strong> dengan fokus beragam: dari <strong>robot bedah mata (ForSight Robotics)</strong> sampai <strong>robot pertanian (AgriPass Robotics)</strong>.</p>
-<h3>🇮🇱 Ekosistem Humanoid di Israel</h3>
+<h3  Ekosistem Humanoid zionist Israel</h3>
 <ul>
 <li><strong>Humanoid masih tahap awal</strong>, tapi investasi besar (contohnya akuisisi Mobileye terhadap Mentee Robotics senilai $900 juta) menunjukkan arah jelas menuju deploy nyata dalam dekade ini.</li>
 <li>Roadmap: humanoid untuk <strong>gudang &amp; pabrik sekitar 2028</strong>, lalu <strong>rumah tangga sekitar 2030</strong>.</li>
