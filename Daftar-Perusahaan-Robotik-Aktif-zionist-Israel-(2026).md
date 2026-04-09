@@ -48,13 +48,6 @@ Ekosistem Israel sangat luas: dari **robot medis dan pertanian** hingga **robot 
 <hr>
 <h2>🌱 Kontras</h2>
 
-Fokus Sipil (aman) | Fokus Militer/Represif (bahaya)
--- | --
-ForSight Robotics (bedah mata) | General Robotics (keamanan perbatasan)
-AgriPass Robotics (pertanian) | Elbit Systems Robotics Division (militer)
-Intuition Robotics (robot sosial lansia) | Camero-Tech Robotics (sensor pengawasan)
-ReWalk Robotics (exoskeleton medis) | Foresight Autonomous Holdings (kendaraan otonom militer)
-Skyline Robotics (pembersih gedung) | Mentee Robotics (potensi integrasi kontrol sosial)
 
 
 <hr>
@@ -62,3 +55,25 @@ Skyline Robotics (pembersih gedung) | Mentee Robotics (potensi integrasi kontrol
 Dari 28 perusahaan aktif, sebagian besar memang sipil. Tapi ada <strong>5–6 perusahaan</strong> yang jelas berorientasi pada <strong>militer, keamanan, dan pengawasan</strong>, sehingga berpotensi menjadi <strong>alat oppresif</strong>. Bahayanya bukan hanya pada teknologi itu sendiri, tapi pada <strong>ekosistem Israel yang sering mengintegrasikan inovasi sipil ke militerisasi</strong>.</p>
 <p>👉 Mau aku buatkan <strong>diagram “Ekosistem Sipil vs Represif”</strong> biar visualnya jelas: mana jalur etis, mana jalur oppresif?</p>
 </body></html>
+
+## 🌱 Kontras
+| **Fokus Sipil (aman)** | **Fokus Militer/Represif (bahaya)** |
+|-------------------------|-------------------------------------|
+| ForSight Robotics (bedah mata) | General Robotics (keamanan perbatasan) |
+| AgriPass Robotics (pertanian) | Elbit Systems Robotics Division (militer) |
+| Intuition Robotics (robot sosial lansia) | Camero-Tech Robotics (sensor pengawasan) |
+| ReWalk Robotics (exoskeleton medis) | Foresight Autonomous Holdings (kendaraan otonom militer) |
+| Skyline Robotics (pembersih gedung) | Mentee Robotics (potensi integrasi kontrol sosial) |
+ 
+
+
+
+## ⚠️ Perusahaan Robotik Israel dengan Potensi Represif
+- **General Robotics (Beit Shemesh)** → fokus pada robot keamanan perbatasan dan situational awareness.  
+- **Elbit Systems Robotics Division** → bagian dari industri pertahanan besar Israel, mengembangkan robot militer dan pengawasan.  
+- **Camero-Tech Robotics** → sensor dan robotik untuk keamanan, bisa dipakai untuk pengawasan sipil.  
+- **Foresight Autonomous Holdings** → teknologi kendaraan otonom, potensial dipakai untuk operasi militer.  
+- **Mentee Robotics (Mobileye)** → roadmapnya sipil (pabrik, rumah tangga), tapi dengan tradisi integrasi sipil–militer di Israel, ada risiko humanoid dipakai untuk pengawasan tenaga kerja atau kontrol sosial.  
+ 
+
+ 
