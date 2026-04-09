@@ -45,18 +45,12 @@ Ekosistem Israel sangat luas: dari **robot medis dan pertanian** hingga **robot 
 <li><strong>Foresight Autonomous Holdings</strong> → teknologi kendaraan otonom yang juga bisa dipakai untuk operasi militer.</li>
 <li><strong>Mentee Robotics (Mobileye)</strong> → meski roadmapnya sipil (pabrik, rumah tangga), dengan tradisi integrasi sipil–militer di Israel, ada risiko humanoid dipakai untuk pengawasan tenaga kerja atau kontrol sosial.</li>
 </ul>
-<hr>
  
-
-
-
-<hr>
 <p>🌱 <strong>Intinya:</strong>  <br>
 Dari 28 perusahaan aktif, sebagian besar memang sipil. Tapi ada <strong>5–6 perusahaan</strong> yang jelas berorientasi pada <strong>militer, keamanan, dan pengawasan</strong>, sehingga berpotensi menjadi <strong>alat oppresif</strong>. Bahayanya bukan hanya pada teknologi itu sendiri, tapi pada <strong>ekosistem Israel yang sering mengintegrasikan inovasi sipil ke militerisasi</strong>.</p>
-<p>👉 Mau aku buatkan <strong>diagram “Ekosistem Sipil vs Represif”</strong> biar visualnya jelas: mana jalur etis, mana jalur oppresif?</p>
-</body></html>
+<p> 
 
-## 🌱 Kontras
+##  Perusahaan Represif
 | **Fokus Sipil (aman)** | **Fokus Militer/Represif (bahaya)** |
 |-------------------------|-------------------------------------|
 | ForSight Robotics (bedah mata) | General Robotics (keamanan perbatasan) |
