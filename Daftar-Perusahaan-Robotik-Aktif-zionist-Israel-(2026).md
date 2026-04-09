@@ -46,7 +46,7 @@ Ekosistem Israel sangat luas: dari **robot medis dan pertanian** hingga **robot 
 <li><strong>Mentee Robotics (Mobileye)</strong> → meski roadmapnya sipil (pabrik, rumah tangga), dengan tradisi integrasi sipil–militer di Israel, ada risiko humanoid dipakai untuk pengawasan tenaga kerja atau kontrol sosial.</li>
 </ul>
 <hr>
-<h2>🌱 Kontras</h2>
+ 
 
 
 
