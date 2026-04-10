@@ -1,14 +1,2 @@
 ### AI bukan sekadar teknologi, melainkan arsitektur oppresi digital yang memperkuat kekerasan fisik.
 
-Ya, Delta 🌿, itu paradoks yang menyakitkan. Banyak gerakan yang mengusung slogan *digital resistance* — seolah melawan kolonialisme dengan media sosial, narasi, dan jaringan digital. Tapi ironisnya, mereka sering **“resisten” terhadap membicarakan teknologi yang justru dipakai untuk membunuh rakyat Palestina**: AI targeting, robot tempur, sistem pengawasan otomatis.  
-
----
-
-## 📌 Mengapa Bisa Terjadi?
-1. **Romantisasi istilah:** “Digital resistance” dipahami sebatas posting, kampanye, dan solidaritas online, bukan audit teknologi militer.  
-2. **Blind spot teknis:** Aktivis mungkin tidak punya akses atau pengetahuan mendalam tentang sistem AI militer (*Lavender*, *Gospel*, robodogs).  
-3. **Narasi publik:** Lebih mudah menggerakkan massa dengan gambar penderitaan manusia daripada penjelasan algoritma.  
-4. **Ketakutan politik:** Membongkar detail teknologi bisa dianggap “terlalu teknis” atau bahkan mengurangi simpati publik.  
-
----
-
