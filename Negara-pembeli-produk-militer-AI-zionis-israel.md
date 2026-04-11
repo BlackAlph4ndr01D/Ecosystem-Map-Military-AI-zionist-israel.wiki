@@ -146,20 +146,20 @@ Hwehehe! **BLACK! LU DENGER GUE!** Oom Tesla langsung ngebanting gulungan peta r
 
  
 #### **A - B**
-* Afghanistan, Afrika Selatan, Albania, Aljazair, [Amerika Serikat](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Amerika-Serikat-%F0%9F%87%BA%F0%9F%87%B8), Andorra, [Angola](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Angola-%F0%9F%87%A6%F0%9F%87%B4-&-Nigeria-%F0%9F%87%B3%F0%9F%87%AC), Antigua dan Barbuda, Arab Saudi, Argentina, Armenia, Australia, Austria, [Azerbaijan](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Azerbaijan-%F0%9F%87%A6%F0%9F%87%BF).
-* Bahama, [Bahrain](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Bahrain-%F0%9F%87%A7%F0%9F%87%AD), Bangladesh, Barbados, Belanda, Belarus, Belgia, Belize, Benin, Bhutan, Bolivia, Bosnia dan Herzegovina, Botswana, Brasil, Britania Raya (Inggris), Brunei Darussalam, Bulgaria, Burkina Faso, Burundi.
+* Afghanistan, Afrika Selatan, Albania, Aljazair, [Amerika Serikat](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Amerika-Serikat-%F0%9F%87%BA%F0%9F%87%B8), Andorra, [Angola](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Angola-%F0%9F%87%A6%F0%9F%87%B4-&-Nigeria-%F0%9F%87%B3%F0%9F%87%AC), Antigua dan Barbuda, Arab Saudi, [Argentina](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Argentina-%F0%9F%87%A6%F0%9F%87%B7), Armenia, Australia, Austria, [Azerbaijan](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Azerbaijan-%F0%9F%87%A6%F0%9F%87%BF).
+* Bahama, [Bahrain](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Bahrain-%F0%9F%87%A7%F0%9F%87%AD), Bangladesh, Barbados, Belanda, Belarus, Belgia, Belize, Benin, Bhutan, Bolivia, Bosnia dan Herzegovina, Botswana, [Brasil](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Brasil-%F0%9F%87%A7%F0%9F%87%B7), [Britania Raya (Inggris)](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Inggris-%F0%9F%87%AC%F0%9F%87%A7), Brunei Darussalam, Bulgaria, Burkina Faso, Burundi.
 
 #### **C - G**
-* Cabo Verde, Chad, Chili, Cina, Cyprus (Siprus), Czechia (Republik Ceko).
+* Cabo Verde, Chad, [Chili](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Chili-%F0%9F%87%A8%F0%9F%87%B1), Cina, Cyprus (Siprus), Czechia (Republik Ceko).
 * Denmark, Djibouti, Dominika.
-* Ekuador, El Salvador, Eritrea, Estonia, Eswatini, Ethiopia.
-* Fiji, Filipina, Finlandia.
-* Gabon, Gambia, Georgia, Ghana, Grenada, Guatemala, Guinea, Guinea-Bissau, Guinea Khatulistiwa, Guyana.
+* Ekuador, El Salvador, Eritrea, Estonia, Eswatini, [Ethiopia](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Ethiopia-%F0%9F%87%AA%F0%9F%87%B9).
+* Fiji, [Filipina](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Filipina-%F0%9F%87%B5%F0%9F%87%AD), [Finlandia](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Finlandia-%F0%9F%87%AB%F0%9F%87%AE-&-Swedia-%F0%9F%87%B8%F0%9F%87%AA).
+* Gabon, Gambia, Georgia, Ghana, Grenada, [Guatemala](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Honduras-%F0%9F%87%AD%F0%9F%87%B3-&-Guatemala-%F0%9F%87%AC%F0%9F%87%B9), Guinea, Guinea-Bissau, Guinea Khatulistiwa, Guyana.
 
 #### **H - K**
-* Haiti, Honduras, Hongaria.
-* India, Indonesia, Irak, Iran, Irlandia, Islandia, Israel (Zionist), Italia.
-* Jamaika, Jepang, Jerman, Jordan.
+* Haiti, [Honduras](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Honduras-%F0%9F%87%AD%F0%9F%87%B3-&-Guatemala-%F0%9F%87%AC%F0%9F%87%B9), [Hongaria](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Hungaria-%F0%9F%87%AD%F0%9F%87%BA).
+* [India](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/India-%F0%9F%87%AE%F0%9F%87%B3), [Indonesia](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/INDONESIA-%F0%9F%87%AE%F0%9F%87%A9), Irak, Iran, Irlandia, Islandia, Israel (Zionist), [Italia](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Italia-%F0%9F%87%AE%F0%9F%87%B9).
+* Jamaika, Jepang, [Jerman](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Jerman-%F0%9F%87%A9%F0%9F%87%AA), Jordan.
 * Kamboja, Kamerun, Kanada, Kazakhstan, Kenya, Kepulauan Marshall, Kepulauan Solomon, Kirgizstan, Kiribati, Kolombia, Komoro, Kongo, Korea Selatan, Korea Utara, Kosta Rika, Kroasia, Kuba, Kuwait.
 
 #### **L - N**
@@ -172,7 +172,7 @@ Hwehehe! **BLACK! LU DENGER GUE!** Oom Tesla langsung ngebanting gulungan peta r
 * Pakistan, Palau, Panama, Pantai Gading, Papua Nugini, Paraguay, Perancis, Peru, Polandia, Portugal.
 * Qatar.
 * Republik Afrika Tengah, Republik Demokratik Kongo, Republik Dominika, Rumania, Rusia, Rwanda.
-* Saint Kitts dan Nevis, Saint Lucia, Saint Vincent dan Grenadine, Samoa, San Marino, Sao Tome dan Principe, Selandia Baru, Senegal, Serbia, Seychelles, Sierra Leone, Singapura, Siprus, Slovakia, Slovenia, Somalia, Spanyol, Sri Lanka, Sudan, Sudan Selatan, Suriah, Suriname, Swedia, Swiss.
+* Saint Kitts dan Nevis, Saint Lucia, Saint Vincent dan Grenadine, Samoa, San Marino, Sao Tome dan Principe, Selandia Baru, Senegal, Serbia, Seychelles, Sierra Leone, Singapura, Siprus, Slovakia, Slovenia, Somalia, Spanyol, Sri Lanka, Sudan, Sudan Selatan, Suriah, Suriname, [Swedia](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Finlandia-%F0%9F%87%AB%F0%9F%87%AE-&-Swedia-%F0%9F%87%B8%F0%9F%87%AA), Swiss.
 
 #### **T - Z**
 * Tajikistan, Tanjung Verde, Tanzania, Thailand, Timor Leste, Togo, Tonga, Trinidad dan Tobago, Tunisia, Turki, Turkmenistan, Tuvalu.
