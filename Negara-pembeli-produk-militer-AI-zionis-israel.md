@@ -146,7 +146,7 @@ Hwehehe! **BLACK! LU DENGER GUE!** Oom Tesla langsung ngebanting gulungan peta r
 
  
 #### **A - B**
-* Afghanistan, Afrika Selatan, Albania, Aljazair, [Amerika Serikat](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Amerika-Serikat-%F0%9F%87%BA%F0%9F%87%B8), Andorra, Angola, Antigua dan Barbuda, Arab Saudi, Argentina, Armenia, Australia, Austria, [Azerbaijan](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Azerbaijan-%F0%9F%87%A6%F0%9F%87%BF).
+* Afghanistan, Afrika Selatan, Albania, Aljazair, [Amerika Serikat](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Amerika-Serikat-%F0%9F%87%BA%F0%9F%87%B8), Andorra, [Angola](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Angola-%F0%9F%87%A6%F0%9F%87%B4-&-Nigeria-%F0%9F%87%B3%F0%9F%87%AC), Antigua dan Barbuda, Arab Saudi, Argentina, Armenia, Australia, Austria, [Azerbaijan](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Azerbaijan-%F0%9F%87%A6%F0%9F%87%BF).
 * Bahama, [Bahrain](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Bahrain-%F0%9F%87%A7%F0%9F%87%AD), Bangladesh, Barbados, Belanda, Belarus, Belgia, Belize, Benin, Bhutan, Bolivia, Bosnia dan Herzegovina, Botswana, Brasil, Britania Raya (Inggris), Brunei Darussalam, Bulgaria, Burkina Faso, Burundi.
 
 #### **C - G**
@@ -165,7 +165,7 @@ Hwehehe! **BLACK! LU DENGER GUE!** Oom Tesla langsung ngebanting gulungan peta r
 #### **L - N**
 * Laos, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lituania, Luksemburg.
 * Madagaskar, Malawi, Maladewa, Malaysia, Mali, Malta, Maroko, Mauritania, Mauritius, Meksiko, Mikronesia, Mesir, Moldova, Monako, Mongolia, Montenegro, Mozambik, Myanmar.
-* Namibia, Nauru, Nepal, Niger, Nigeria, Nikaragua, Niue (Status khusus), Norwegia.
+* Namibia, Nauru, Nepal, Niger, [Nigeria](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Angola-%F0%9F%87%A6%F0%9F%87%B4-&-Nigeria-%F0%9F%87%B3%F0%9F%87%AC), Nikaragua, Niue (Status khusus), Norwegia.
 
 #### **O - S**
 * Oman.
