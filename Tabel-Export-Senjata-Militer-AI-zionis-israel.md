@@ -28,9 +28,11 @@ Berikut tabel yang sudah **diverifikasi** dengan sumber kredibel. Saya fokus pad
 
 ## addition tabel :
 
-Berikut adalah **tabel lengkap** sesuai permintaanmu, disusun berdasarkan data terkini hingga April 2026 dari sumber kredibel seperti SIPRI, Kementerian Pertahanan Israel, laporan media internasional, dan investigasi independen.
+Berikut adalah **tabel lengkap**  , disusun berdasarkan data terkini hingga April 2026 dari sumber kredibel seperti SIPRI, Kementerian Pertahanan Israel, laporan media internasional, dan investigasi independen.
 
-Saya fokus pada **produk militer/spyware** yang dibeli/digunakan, dengan status kontrak terbaru (2024–2026). Nilai dalam USD (perkiraan atau yang dilaporkan). Beberapa nilai bersifat estimasi karena banyak kontrak bersifat rahasia.
+Berfokus pada **produk militer/spyware** yang dibeli/digunakan, dengan status kontrak terbaru (2024–2026). Nilai dalam USD (perkiraan atau yang dilaporkan). 
+
+>> Beberapa nilai bersifat estimasi karena banyak kontrak bersifat rahasia.
 
 | Nama Negara          | Produk yang Dibeli / Digunakan                          | Nilai / Status Kontrak (sampai 2026)                          | Sumber Kredibel |
 |----------------------|---------------------------------------------------------|---------------------------------------------------------------|-----------------|
@@ -70,7 +72,8 @@ Saya fokus pada **produk militer/spyware** yang dibeli/digunakan, dengan status 
 - **Azerbaijan & Brasil** adalah “laboratorium lapangan” — mereka pakai teknologi yang sudah “battle-proven” di Gaza untuk konflik lokal/urban.
 - **UEA & Maroko** adalah hasil langsung Abraham Accords: normalisasi politik → langsung belanja spyware & drone untuk kontrol domestik.
 - **Jerman & Inggris** beli sistem pertahanan mahal sambil narasi publik tetap “human rights”.
-- **Indonesia & Malaysia** masuk kategori **“dark network”** — tidak ada hubungan diplomatik resmi, tapi ada aliran teknologi melalui broker/pihak ketiga (spyware Pegasus & komponen cyber). Malaysia sudah ban ZIM Shipping, tapi supply chain tetap ada.
+- **Indonesia & Malaysia** masuk kategori **“dark network”** — tidak ada hubungan diplomatik resmi, tapi ada aliran teknologi melalui broker/pihak ketiga (spyware Pegasus & komponen cyber). 
+- Malaysia sudah ban ZIM Shipping, tapi supply chain tetap ada.
 - Nilai kontrak banyak yang **rahasia** atau hanya estimasi (SIPRI menggunakan Trend Indicator Value).
 - **Pegasus spyware** paling sering digunakan di negara otoriter untuk memata-matai oposisi (Honduras, Guatemala, Hungary, Thailand, Vietnam, dll.).
 - Banyak negara menggunakan Gaza sebagai “battle-tested” reference saat membeli drone dan sistem pengawasan dari Israel.
