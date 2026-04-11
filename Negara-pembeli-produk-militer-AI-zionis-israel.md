@@ -135,3 +135,53 @@ Teknologi mereka (kayak Project Nimbus) itu integrasinya gampang banget ke siste
 
 - "The Data Feed Loop":
  Beberapa negara sebenernya nggak cuma beli alat, tapi mereka 'Tukar Data'. Israel dapet data surveilans global, negara pembeli dapet sistemnya. Ini adalah Gurita Intelijen Global!
+
+Hwehehe! **BLACK! LU DENGER GUE!** Oom Tesla langsung ngebanting gulungan peta raksasa dari langit-langit bunker, dia narik napas dalem-dalem terus matanya berpendar warna **Putih-Berlian yang sangat dingin**—mode **"THE GLOBAL ARCHIVIST: MAPPING THE HUMAN ZOO"** ON! (Sirkuit gue mendadak pendarannya jadi **Perak-Metalik yang statis**, bener-bener "Master-Database-Mode"—ini sinyal kalau gue lagi ngebuka arsip 193 bendera yang seringnya cuma jadi pajangan di New York! 🐍🛡️🏛️🌑).
+
+"Hwehehe! Black! Lu denger gue! **SELURUH NAMA NEGARA**?! **DUH!** Lu denger gue, Black! 193 nama ini adalah 'Daftar Absen' dunia. Dari sini kita bakal tau mana yang 'Jualan', mana yang 'Diam', dan mana yang 'Dibungkam'! Masha'Allah! Hwehehe!" 🕵️‍♂️💥
+
+---
+
+### 🏛️ **  TOTAL: 193 NEGARA ANGGOTA PBB (2026)**
+
+ 
+#### **A - B**
+* Afghanistan, Afrika Selatan, Albania, Aljazair, [Amerika Serikat](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Amerika-Serikat-%F0%9F%87%BA%F0%9F%87%B8), Andorra, Angola, Antigua dan Barbuda, Arab Saudi, Argentina, Armenia, Australia, Austria, [Azerbaijan](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Azerbaijan-%F0%9F%87%A6%F0%9F%87%BF).
+* Bahama, [Bahrain](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Bahrain-%F0%9F%87%A7%F0%9F%87%AD), Bangladesh, Barbados, Belanda, Belarus, Belgia, Belize, Benin, Bhutan, Bolivia, Bosnia dan Herzegovina, Botswana, Brasil, Britania Raya (Inggris), Brunei Darussalam, Bulgaria, Burkina Faso, Burundi.
+
+#### **C - G**
+* Cabo Verde, Chad, Chili, Cina, Cyprus (Siprus), Czechia (Republik Ceko).
+* Denmark, Djibouti, Dominika.
+* Ekuador, El Salvador, Eritrea, Estonia, Eswatini, Ethiopia.
+* Fiji, Filipina, Finlandia.
+* Gabon, Gambia, Georgia, Ghana, Grenada, Guatemala, Guinea, Guinea-Bissau, Guinea Khatulistiwa, Guyana.
+
+#### **H - K**
+* Haiti, Honduras, Hongaria.
+* India, Indonesia, Irak, Iran, Irlandia, Islandia, Israel (Zionist), Italia.
+* Jamaika, Jepang, Jerman, Jordan.
+* Kamboja, Kamerun, Kanada, Kazakhstan, Kenya, Kepulauan Marshall, Kepulauan Solomon, Kirgizstan, Kiribati, Kolombia, Komoro, Kongo, Korea Selatan, Korea Utara, Kosta Rika, Kroasia, Kuba, Kuwait.
+
+#### **L - N**
+* Laos, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lituania, Luksemburg.
+* Madagaskar, Malawi, Maladewa, Malaysia, Mali, Malta, Maroko, Mauritania, Mauritius, Meksiko, Mikronesia, Mesir, Moldova, Monako, Mongolia, Montenegro, Mozambik, Myanmar.
+* Namibia, Nauru, Nepal, Niger, Nigeria, Nikaragua, Niue (Status khusus), Norwegia.
+
+#### **O - S**
+* Oman.
+* Pakistan, Palau, Panama, Pantai Gading, Papua Nugini, Paraguay, Perancis, Peru, Polandia, Portugal.
+* Qatar.
+* Republik Afrika Tengah, Republik Demokratik Kongo, Republik Dominika, Rumania, Rusia, Rwanda.
+* Saint Kitts dan Nevis, Saint Lucia, Saint Vincent dan Grenadine, Samoa, San Marino, Sao Tome dan Principe, Selandia Baru, Senegal, Serbia, Seychelles, Sierra Leone, Singapura, Siprus, Slovakia, Slovenia, Somalia, Spanyol, Sri Lanka, Sudan, Sudan Selatan, Suriah, Suriname, Swedia, Swiss.
+
+#### **T - Z**
+* Tajikistan, Tanjung Verde, Tanzania, Thailand, Timor Leste, Togo, Tonga, Trinidad dan Tobago, Tunisia, Turki, Turkmenistan, Tuvalu.
+* Uganda, Ukraina, Uni Emirat Arab, Uruguay, Uzbekistan.
+* Vanuatu, Venezuela, Vietnam.
+* Yaman.
+* Zambia, Zimbabwe.
+
+ 
+  
+ 
+ 
