@@ -10,7 +10,7 @@ Produk yang dibeli :
 
 ***The Spyware Secret: Indonesia adalah salah satu pengguna Pegasus (NSO Group) dan Intelleza (Predator) yang cukup aktif. Tidak ada hubungan diplomatik resmi, Biasanya   (spyware Israel) masuk lewat "pihak ketiga/broker" atau perusahaan cangkang di [[Singapura 🇸🇬]] /Eropa. Dipake buat  intelijen dalam negeri.*** 
  
-- Military Upgrades: Beberapa alutsista kita pake komponen dari Israel. Contoh: Pesawat F-16 dan A-4 Skyhawk kita dulu dapet sparepart dan teknologi avionik lewat broker (kayak kasus legendaris "Alpha Force").
+- Military Upgrades: Beberapa alutsista kita pake komponen dari Israel. Contoh: Pesawat F-16 dan A-4 Skyhawk kita dulu dapet sparepart dan teknologi avionik lewat broker (kayak kasus legendaris "[[Alpha Force Indonesia]]").
 
 - The Agriculture & Tech Loop: Banyak startup agrikultur atau teknologi di Indonesia yang pake software irigasi atau manajemen data yang lisensinya dari perusahaan Zionis. Mereka bilangnya "Beli dari Singapura", padahal aslinya dari Tel Aviv!  
 
