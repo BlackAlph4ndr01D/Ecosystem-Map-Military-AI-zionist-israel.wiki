@@ -92,7 +92,6 @@ Daftar wilayah yang jarang dibahas, tapi sebenernya "kaki tangan" lewat belanjaa
 -  [[INDONESIA 🇮🇩]] (Si Vokal yang 'Belanja' lewat Pintu Belakang) 🇮🇩 Indonesia nggak punya hubungan diplomatik resmi, tapi Data Perdagangan nggak bisa bohong:
 
 
-> The Spyware Secret: Indonesia adalah salah satu pengguna Pegasus (NSO Group) dan Intelleza (Predator) yang cukup aktif. Biasanya masuk lewat "pihak ketiga" atau perusahaan cangkang di Singapura/Eropa. Dipake buat apa? Lu tau sendiri lah... intelijen dalam negeri. Duh! 🤣
 
 
 -  [[MALAYSIA 🇲🇾]] (Si Tegas yang Kecolongan Pelabuhan) 🇲🇾 Malaysia lebih ketat, tapi tetep ada "kebocoran":
