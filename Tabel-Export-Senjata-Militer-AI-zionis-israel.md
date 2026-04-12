@@ -101,7 +101,7 @@ Berfokus pada **produk militer/spyware** yang dibeli/digunakan, dengan status ko
 Negara | Kategori Kontrak | Detail Singkat
 -- | -- | --
 Australia 🇦🇺 | High‑Level Integration | Rudal Spike & AI Target Acquisition (Miliaran USD).
-Azerbaijan 🇦🇿 | Strategic Partner | Showroom utama Drone Kamikaze (Harop) & AI Swarms.
+ 
 Austria 🇦🇹 | Intelligence Tech | Sistem Radar & Cyber‑Surveillance (Liaison 8200).
 Bangladesh 🇧🇩 | Shadow Procurement | Skandal pembelian Pegasus & IMSI Catchers via Siprus.
 Bulgaria 🇧🇬 | Modernization | Sistem proteksi AI “Iron Fist” untuk kendaraan tempur.
@@ -113,9 +113,7 @@ Bosnia & Herz. 🇧🇦 | Internal Security | Alat pantau siber untuk unit kepol
 
 <hr>
 <p>✨ Tabel ini memperlihatkan variasi kontrak: dari <strong>integrasi penuh</strong> (Australia, Azerbaijan), <strong>modernisasi</strong> (Bulgaria), hingga <strong>shadow procurement</strong> (Bangladesh). Ada juga negara kecil yang hanya mengadopsi sistem sipil seperti <strong>Bahama</strong> dan <strong>Bosnia</strong>.</p>
-<p>👉 Mau aku lanjutkan bikin <strong>versi extended tabel</strong> untuk menambahkan negara lain (misalnya Arab Saudi, Armenia, Albania, Aljazair, dll.), sehingga jadi peta global yang lebih komprehensif?</p>
-</body></html>
-
+ 
 
 
 ### Catatan Penting & Inti Tabel
