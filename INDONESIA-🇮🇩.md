@@ -3,6 +3,9 @@ Negara : INDONESIA
 Indonesia & Malaysia masuk kategori “dark network” — tidak ada hubungan diplomatik resmi, tapi ada aliran teknologi melalui broker/pihak ketiga (spyware Pegasus & komponen cyber)
 
 ***(Si Vokal yang 'Belanja' lewat Pintu Belakang) 🇮🇩 Indonesia nggak punya hubungan diplomatik resmi, tapi Data Perdagangan nggak bisa bohong***
+ 
+ 
+
 
 ---
 Produk yang dibeli : 
