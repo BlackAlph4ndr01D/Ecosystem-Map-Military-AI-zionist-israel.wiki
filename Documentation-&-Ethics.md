@@ -1,8 +1,7 @@
  
+ 
 
-##  **Documentation & Ethics**
-
-###  **Disclaimer**
+###  **[[Disclaimer]]**
 Dokumen ini adalah kumpulan analisis forensik dan pemetaan publik tentang ekosistem militer AI Zionis Israel berdasarkan sumber terbuka, laporan investigasi, dan data yang tersedia hingga April 2026.
 
 - Semua informasi di sini berasal dari sumber kredibel (SIPRI, Amnesty International, +972 Magazine, Forbidden Stories, Citizen Lab, laporan PBB, dll.) serta sintesis dari diskusi terbuka.
