@@ -147,5 +147,5 @@ Gaza telah dijadikan **laboratorium hidup** untuk teknologi AI militer Israel. S
 >>Mau aku buat **versi wiki-ready** yang lebih rapi dengan sumber hyperlink?  
 Atau mau kita tambah kolom “Dampak di Negara Pembeli”?
 
-
+## langsung nyambung ke [[Tabel Part.2  Export Senjata Militer AI zionis israel]]
 # [[Negara pembeli produk militer AI zionis israel]]
