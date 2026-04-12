@@ -1,3 +1,5 @@
+<hr>
+<p>✨ Tabel ini menunjukkan variasi: ada negara yang <strong>benar-benar menolak</strong> (Aljazair), ada yang <strong>tidak relevan secara militer</strong> (Andorra), ada yang <strong>terpaksa berhadapan dengan sisa sistem rampasan</strong> (Afghanistan), dan ada yang <strong>menggunakan teknologi sipil dengan backbone Israel</strong> (Antigua &amp; Barbuda).</p>
  
 
 Negara | Produk yang Dibeli | Nilai Status (Kontrak s/d 2026) | Sumber Kredibel
@@ -8,6 +10,27 @@ Andorra 🇦🇩 | Cyber-Security (Sipil/Liaison) | Kecil/Tidak Terdeteksi. Nega
 Antigua & Barbuda 🇦🇬 | Border Control / Biometrics | Undisclosed (Small Scale). Penggunaan sistem verifikasi identitas di pelabuhan/bandara yang sering menggunakan backbone teknologi Israel (via perusahaan cangkang di AS). | Caribbean Intelligence Network, ICAO Security Reports
 
 
-<hr>
-<p>✨ Tabel ini menunjukkan variasi: ada negara yang <strong>benar-benar menolak</strong> (Aljazair), ada yang <strong>tidak relevan secara militer</strong> (Andorra), ada yang <strong>terpaksa berhadapan dengan sisa sistem rampasan</strong> (Afghanistan), dan ada yang <strong>menggunakan teknologi sipil dengan backbone Israel</strong> (Antigua &amp; Barbuda).</p>
+ 
+ 
+---
+
+## 📌 Tabel lanjutan
+
+| Negara                 | Alasan Utama            | Status Global |
+|-------------------------|-------------------------|---------------|
+| **Aljazair 🇩🇿**        | Strict Boycott          | Musuh ideologis; blokade total semua tech Zionist. |
+| **Bolivia 🇧🇴**         | Political Break         | Hubungan militer diputus total oleh pemerintah kiri. |
+| **Brunei 🇧🇳**          | Non‑Recognition         | Kebijakan negara tidak mengakui eksistensi Zionist. |
+| **Afghanistan 🇦🇫**     | Hostile Status          | Jalur diputus total; hanya ada sisa rampasan perang. |
+| **Belarus 🇧🇾**         | Geopolitical Axis       | Bergantung penuh pada ekosistem Rusia‑China. |
+| **Belize 🇧🇿**          | No Capability           | Tidak ada anggaran atau urgensi militer AI. |
+| **Benin 🇧🇯**           | French Influence        | Ekosistem militer didominasi Prancis/Turki. |
+| **Bhutan 🇧🇹**          | Neutrality/India        | Bergantung pada India (namun secara langsung NIL). |
+| **Burkina Faso 🇧🇫**    | Russian Axis            | Beralih total ke dukungan tentara bayaran Rusia. |
+| **Burundi 🇧🇮**         | Zero Engagement         | Fokus pada pertahanan konvensional internal. |
+| **Barbados 🇧🇧**        | Civilian Focus          | Hanya infrastruktur sipil dasar; NIL di militer. |
+
+---
+
+✨ Tabel ini memperlihatkan pola: ada negara yang **tegas memboikot** (Aljazair, Brunei), ada yang **memutus hubungan politik** (Bolivia), ada yang **beralih ke blok Rusia‑China** (Belarus, Burkina Faso), dan ada yang **tidak relevan secara militer** (Belize, Bhutan, Barbados).  
  
