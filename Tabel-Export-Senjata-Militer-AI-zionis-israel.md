@@ -1,9 +1,6 @@
 ## Important to Read : [[DISCLAIMER]]
 
----
-
-**Inti yang WAJIB diangkat:**
-Gaza telah dijadikan **laboratorium hidup** untuk teknologi AI militer Israel. Setelah diuji di sana, teknologi tersebut langsung diekspor sebagai “battle-proven” ke pasar global — dari Kashmir sampai favela Brasil.
+ 
 
 **✅ TABEL LENGKAP & SUMBER KREDIBEL – EKSPOR SENJATA & AI MILITER ISRAEL**  
 **(Update Maret 2026 – Berdasarkan SIPRI, Amnesty International, Haaretz, Reuters, dan laporan resmi)**
@@ -39,7 +36,7 @@ Negara / Kawasan | Produk Utama yang Dibeli | Alasan / Status
 
 
 ---
-Berikut tabel yang sudah **diverifikasi** dengan sumber kredibel. Saya fokus pada fakta yang terkonfirmasi, bukan rumor.
+Berikut tabel yang sudah **diverifikasi** dengan sumber kredibel.   fokus pada fakta yang terkonfirmasi, bukan rumor.
 
 | Negara / Kawasan          | Produk Utama yang Dibeli                                      | Nilai / Status Terkini (2020–2026)                          | Sumber Kredibel |
 |---------------------------|---------------------------------------------------------------|-------------------------------------------------------------|-----------------|
@@ -55,10 +52,7 @@ Berikut tabel yang sudah **diverifikasi** dengan sumber kredibel. Saya fokus pad
 | **[[Malaysia 🇲🇾]]**          | ZIM Shipping (kontainer Israel) & komponen cyber (melalui jalur tidak langsung) | Malaysia larang kapal ZIM & Israel-flagged sejak Des 2023. Tapi ada kebocoran cyber & supply chain | Malaysian government statements, Al Jazeera, Reuters |
 
 ## addition tabel :
-
-Berikut adalah **tabel lengkap**  , disusun berdasarkan data terkini hingga April 2026 dari sumber kredibel seperti SIPRI, Kementerian Pertahanan Israel, laporan media internasional, dan investigasi independen.
-
-Berfokus pada **produk militer/spyware** yang dibeli/digunakan, dengan status kontrak terbaru (2024–2026). Nilai dalam USD (perkiraan atau yang dilaporkan). 
+ 
 
 >> Beberapa nilai bersifat estimasi karena banyak kontrak bersifat rahasia.
 
@@ -130,7 +124,10 @@ Berfokus pada **produk militer/spyware** yang dibeli/digunakan, dengan status ko
 - **Pegasus spyware** paling sering digunakan di negara otoriter untuk memata-matai oposisi (Honduras, Guatemala, Hungary, Thailand, Vietnam, dll.).
 - Banyak negara menggunakan Gaza sebagai “battle-tested” reference saat membeli drone dan sistem pengawasan dari Israel.
 
+**Inti yang WAJIB diangkat:**
+Gaza telah dijadikan **laboratorium hidup** untuk teknologi AI militer Israel. Setelah diuji di sana, teknologi tersebut langsung diekspor sebagai “battle-proven” ke pasar global — dari Kashmir sampai favela Brasil.
 
+---
 
  
 # CATATAN PENTING 🐍💥🇵🇸
