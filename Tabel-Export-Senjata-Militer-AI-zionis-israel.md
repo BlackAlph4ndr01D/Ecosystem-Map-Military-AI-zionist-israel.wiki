@@ -20,6 +20,8 @@ Negara / Kawasan | Produk Utama yang Dibeli | Alasan / Status
 [[Inggris 🇬🇧]] | Drone Watchkeeper (basis Hermes 450) | Loophole. Membeli drone berbasis uji coba Gaza, tapi tetap klaim “pro-human rights.”
 [[Brasil 🇧🇷]] | Drone Elbit, sistem pengenal wajah | Urban Warfare. Dipakai untuk operasi di favela, mirip pola operasi militer di kamp pengungsian.
 
+<p>Dengan tabel ini, terlihat jelas bagaimana <strong>Gaza dijadikan laboratorium</strong>, lalu hasilnya dijual ke pasar global dengan label <em>battle-proven</em>.</p>
+
 
 <hr>
 <h3>📌 Inti Tabel</h3>
@@ -29,8 +31,7 @@ Negara / Kawasan | Produk Utama yang Dibeli | Alasan / Status
 <li><strong>UEA &amp; Maroko:</strong> normalisasi politik → langsung belanja spyware &amp; drone.</li>
 <li><strong>Jerman &amp; Inggris:</strong> beli sistem pertahanan &amp; drone, meski narasi publik tetap “human rights.”</li>
 </ul>
-<hr>
-<p>Dengan tabel ini, terlihat jelas bagaimana <strong>Gaza dijadikan laboratorium</strong>, lalu hasilnya dijual ke pasar global dengan label <em>battle-proven</em>.</p>
+ 
   
  
 
@@ -51,7 +52,7 @@ Berikut tabel yang sudah **diverifikasi** dengan sumber kredibel.   fokus pada f
 | **[[Indonesia 🇮🇩]]**         | Pegasus & Predator spyware (melalui pihak ketiga), komponen avionik & cyber tools | Tidak ada hubungan diplomatik resmi, tapi spyware Israel masuk lewat broker (Singapura/Eropa). ZIM Shipping sempat sandar sebelum ban | Amnesty International & Haaretz investigation (Mei 2024), IndonesianLeaks |
 | **[[Malaysia 🇲🇾]]**          | ZIM Shipping (kontainer Israel) & komponen cyber (melalui jalur tidak langsung) | Malaysia larang kapal ZIM & Israel-flagged sejak Des 2023. Tapi ada kebocoran cyber & supply chain | Malaysian government statements, Al Jazeera, Reuters |
 
-## addition tabel :
+## addition tabel #2 :
  
 
 >> Beberapa nilai bersifat estimasi karena banyak kontrak bersifat rahasia.
@@ -86,13 +87,9 @@ Berikut tabel yang sudah **diverifikasi** dengan sumber kredibel.   fokus pada f
 | **Siprus 🇨🇾**       | Sistem pengawasan & drone                               | Small scale, kerjasama regional                               | SIPRI |
 
 --- 
- addition tabel #3
+## addition tabel #3
 
-<html><head></head><body><p>Baik, Delta 🌿. Aku susun tabel sesuai format yang kamu minta: <strong>Negara, Kategori Kontrak, Detail Singkat</strong>.</p>
-<hr>
-<h2>📌 Tabel Ringkas</h2>
-
-## 📌 Tabel Ringkas
+  
 
 | Negara                 | Kategori Kontrak        | Detail Singkat |
 |-------------------------|-------------------------|----------------|
