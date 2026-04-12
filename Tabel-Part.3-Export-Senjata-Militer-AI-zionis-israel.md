@@ -20,5 +20,5 @@
  
 
 
-Sebelumnya [[Tabel Part.2 Export Senjata Militer AI zionis israel]]
+Sebelumnya  [Tabel Part.2 Export Senjata Militer AI zionis israel](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Tabel-Part.2--Export-Senjata-Militer-AI-zionis-israel)
 ## [[Negara pembeli produk militer AI zionis israel]]
