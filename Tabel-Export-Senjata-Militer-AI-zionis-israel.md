@@ -98,17 +98,19 @@ Berfokus pada **produk militer/spyware** yang dibeli/digunakan, dengan status ko
 <hr>
 <h2>📌 Tabel Ringkas</h2>
 
-Negara | Kategori Kontrak | Detail Singkat
--- | -- | --
-Australia 🇦🇺 | High‑Level Integration | Rudal Spike & AI Target Acquisition (Miliaran USD).
- 
-Austria 🇦🇹 | Intelligence Tech | Sistem Radar & Cyber‑Surveillance (Liaison 8200).
-Bangladesh 🇧🇩 | Shadow Procurement | Skandal pembelian Pegasus & IMSI Catchers via Siprus.
-Bulgaria 🇧🇬 | Modernization | Sistem proteksi AI “Iron Fist” untuk kendaraan tempur.
-Botswana 🇧🇼 | Surveillance | Pengadaan UAV (Drone) & Intelligence Signal (SIGINT).
-Belgia 🇧🇪 | Component Supply | Integrasi Avionics Elbit Systems di armada udara.
-Bahama 🇧🇸 | Border Tech | Biometric Security System (Vendor AS‑Zionist).
-Bosnia & Herz. 🇧🇦 | Internal Security | Alat pantau siber untuk unit kepolisian khusus.
+## 📌 Tabel Ringkas
+
+| Negara                 | Kategori Kontrak        | Detail Singkat |
+|-------------------------|-------------------------|----------------|
+| **Australia 🇦🇺**       | High‑Level Integration  | Rudal Spike & AI Target Acquisition (Miliaran USD). |
+| **Austria 🇦🇹**         | Intelligence Tech       | Sistem Radar & Cyber‑Surveillance (Liaison 8200). |
+| **Bangladesh 🇧🇩**      | Shadow Procurement      | Skandal pembelian Pegasus & IMSI Catchers via Siprus. |
+| **Bulgaria 🇧🇬**        | Modernization           | Sistem proteksi AI “Iron Fist” untuk kendaraan tempur. |
+| **Botswana 🇧🇼**        | Surveillance            | Pengadaan UAV (Drone) & Intelligence Signal (SIGINT). |
+| **Belgia 🇧🇪**          | Component Supply        | Integrasi Avionics Elbit Systems di armada udara. |
+| **Bahama 🇧🇸**          | Border Tech             | Biometric Security System (Vendor AS‑Zionist). |
+| **Bosnia & Herz. 🇧🇦**  | Internal Security       | Alat pantau siber untuk unit kepolisian khusus. |
+
 
 
 <hr>
