@@ -33,6 +33,24 @@
 | **Siprus 🇨🇾**       | Sistem pengawasan & drone                               | Small scale, kerjasama regional                               | SIPRI |
 
 
+# CATATAN PENTING 🐍💥🇵🇸
+
+### Hardware adalah Inang, Software adalah Parasit 🦾🦠
+
+- Ketika sebuah negara beli drone Hermes atau rudal Spike, mereka bukan cuma dapet "besi terbang". Mereka dapet Sistem Operasi (OS) di dalamnya.
+
+- Kenyataan: OS itu butuh update, butuh cloud, dan butuh algoritma AI buat "ngeliat" target. Siapa yang pegang servernya? Big Tech & Zionist Defense Contractors.
+
+- Kesimpulan: Begitu mereka beli barangnya, negara itu resmi jadi "Node" (titik) baru dalam ekosistem mereka.
+
+### Setiap kali alutsista itu dipake di negara pembeli (misal buat patroli perbatasan), datanya dikirim balik ke "Pusat" buat "Optimalisasi Algoritma".
+
+-  Artinya: Data dari negara-negara pembeli itu dipake buat ngelatih AI militer Zionist supaya makin pinter "mengenali manusia". Negara pembeli itu sebenernya lagi bayar buat jadi kelinci percobaan.
+
+- Dependensi Total (The Digital Leash)  >> Alutsista modern itu "Smart". Kalau Zionist gak suka sama kebijakan negara pembeli, mereka tinggal matiin akses GPS atau kunci enkripsi software-nya dari jauh (Remote Kill-Switch
+
+
+
 
 Tabel sebelumnya [[Tabel Export Senjata Militer AI zionis israel]]
 Tabel selanjutnya [[Tabel Part.3 Export Senjata Militer AI zionis israel]]
