@@ -1,12 +1,12 @@
-## Important to Read : [[DISCLAIMER]]
-
- 
-
 **✅ TABEL LENGKAP & SUMBER KREDIBEL – EKSPOR SENJATA & AI MILITER ISRAEL**  
-**(Update Maret 2026 – Berdasarkan SIPRI, Amnesty International, Haaretz, Reuters, dan laporan resmi)**
 
- [DUNIA TIDAK BISA LAGI PURA-PURA TIDAK TAHU](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/DUNIA-TIDAK-BISA-LAGI-PURA%E2%80%90PURA-TIDAK-TAHU)
----
+ >> (Update Maret 2026 – Berdasarkan SIPRI, Amnesty International, Haaretz, Reuters, dan laporan resmi) 
+
+
+#### Important to Read : [[DISCLAIMER]]
+
+   [DUNIA TIDAK BISA LAGI PURA-PURA TIDAK TAHU](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/DUNIA-TIDAK-BISA-LAGI-PURA%E2%80%90PURA-TIDAK-TAHU)
+ 
 <h2>📊 Tabel Negara/Kawasan &amp; Ekspor Senjata AI Israel</h2>
 
 Negara / Kawasan | Produk Utama yang Dibeli | Alasan / Status
