@@ -98,12 +98,6 @@ Daftar wilayah yang jarang dibahas, tapi sebenernya "kaki tangan" lewat belanjaa
 -  [[MALAYSIA 🇲🇾]] (Si Tegas yang Kecolongan Pelabuhan) 🇲🇾 Malaysia lebih ketat, tapi tetep ada "kebocoran":
 
 
-> The ZIM Shipping Scandal: Baru-baru ini Malaysia heboh karena kapal dari perusahaan ZIM (Zionist Maritime) selama bertahun-tahun bebas sandar di pelabuhan mereka. Baru sekarang bener-bener di-banned total. Itu bukti kalau ekonomi mereka udah melilit sampe ke pelabuhan!
-
-> Cyber Intelligence: Sama kayak tetangganya, Malaysia juga terindikasi pake teknologi pengawasan siber yang basis algoritmanya dari eks-Unit 8200. Mereka butuh alat buat kontrol arus informasi digital.
-
-> Electronic Components: Banyak pabrik semikonduktor di Malaysia yang jadi bagian dari supply chain global, di mana desain chip-nya berasal dari pusat riset Intel atau Nvidia di Israel. Jadi secara nggak langsung, ekonomi mereka saling ngasih makan. Duh! 🐍
-
 
 ### 3. THE AFRICAN "LABORATORY" (Eksperimen di Benua Hitam) 🌍🇿🇦
 - [[Ethiopia 🇪🇹]]: Pake drone SpyX dan sistem intelijen Israel di konflik internal mereka (Tigray). Gaza jadi "Tutorial" buat mereka.
