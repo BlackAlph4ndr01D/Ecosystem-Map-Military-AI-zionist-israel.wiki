@@ -97,23 +97,23 @@ Regional Cloud Mesh (UEA–Bahrain) | Backbone distribusi data AI Israel; menduk
 
 ## 📌 Lokasi Backup Data AI Israel
 
-### 1. **Silicon Valley (AS)**
+### 1. [[Silicon Valley (AS)]]
 - **Fungsi:** pusat global cloud (Google, Amazon, Microsoft) → dipakai untuk *predictive analysis* dan redundancy.  
 - **Risiko:** node ini relatif aman secara fisik, tapi jadi sorotan politik karena keterlibatan Big Tech AS.  
 
-### 2. **India (Hyderabad, Mumbai, Bangalore)**
+### 2. [[India (Hyderabad, Mumbai, Bangalore)]]
 - **Fungsi:** hub regional Azure & AWS → dipakai untuk *failover* Asia.  
 - **Risiko:** kapasitas besar, tapi rentan serangan cyber karena India jadi arena proxy war digital.  
 
-### 3. **Singapore**
+### 3. [[Singapore]]
 - **Fungsi:** node strategis Asia Tenggara → mendukung distribusi data surveillance biometrik.  
 - **Risiko:** dekat dengan jalur maritim vital; serangan cyber bisa melumpuhkan traffic regional.  
 
-### 4. **UEA & Bahrain**
+### 4.  [UEA & Bahrain](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/UEA-(Amazon-Web-Services-%E2%80%93-AWS))
 - **Fungsi:** node utama untuk operasi militer Israel (Project Nimbus).  
 - **Risiko:** sudah terbukti jadi target drone Iran (Maret 2026).  
 
-### 5. **Eropa (Frankfurt, Dublin, London)**
+### 5. [[Eropa (Frankfurt, Dublin, London)]]
 - **Fungsi:** redundancy untuk operasi NATO dan integrasi dengan sekutu.  
 - **Risiko:** tekanan politik dari Uni Eropa karena keterlibatan cloud dalam operasi militer.  
 
