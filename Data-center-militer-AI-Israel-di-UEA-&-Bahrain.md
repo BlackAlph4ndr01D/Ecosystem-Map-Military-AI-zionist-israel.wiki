@@ -61,22 +61,22 @@ Regional Cloud Mesh (UEA–Bahrain) | Backbone distribusi data AI Israel; menduk
 
 ## 📌 Lokasi & Pola Backup Data AI Israel
 
-### 1. **Tel Aviv / Israel Domestic**
+### 1.  [[Tel Aviv / Israel Domestic]]
 - **Fungsi:** pusat komando C4I, Unit 8200, dan server lokal untuk operasi langsung.  
 - **Risiko:** kapasitas listrik terbatas; overload bisa bikin sistem crash.  
 - **Backup:** biasanya hanya *redundant local cluster*, bukan full mirror.
 
-### 2. **UEA (Amazon Web Services – AWS)**
+### 2. [[UEA (Amazon Web Services – AWS)]]
 - **Fungsi:** node utama Project Nimbus; menyimpan data real‑time surveillance & targeting.  
 - **Backup:** disiapkan sebagai *regional redundancy* untuk mendukung operasi militer Israel.  
 - **Risiko:** sudah jadi target drone Iran (Maret 2026), terbukti rapuh.
 
-### 3. **Bahrain (AWS + Microsoft Azure)**
+### 3. [[Bahrain (AWS + Microsoft Azure)]]
 - **Fungsi:** hub integrasi satelit Ofek/Orion dengan AI targeting.  
 - **Backup:** mirror data dari UEA, sekaligus *failover* untuk Tel Aviv.  
 - **Risiko:** serangan drone menyebabkan pemadaman listrik & kebocoran sistem pendingin.
 
-### 4. **Global Cloud Mesh (Google Cloud, Microsoft Azure)**
+### 4. [[Global Cloud Mesh (Google Cloud, Microsoft Azure)]]
 - **Fungsi:** distribusi data lintas region; dipakai untuk *predictive analysis* dan *cyber ops*.  
 - **Backup:** multi‑region replication (Eropa, AS) → tapi sifatnya komersial, bukan militer eksklusif.  
 - **Risiko:** reputasi Big Tech ikut terbakar karena terbukti mendukung operasi militer.
