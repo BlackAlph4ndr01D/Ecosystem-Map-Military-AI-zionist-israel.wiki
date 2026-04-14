@@ -26,7 +26,7 @@ Ini adalah lapisan paling rahasia dan spekulatif. Berdasarkan pola infrastruktur
   - Lokasi dugaan (Ini termasuk dalam kategori “high speculation with reasonable technical basis") Mirroring Safe House Oracle cadangan. 
   - Berada di pertemuan jalur kereta cepat A1 dan lereng Yudea. Ada gardu listrik bawah tanah berkapasitas kota kecil + kabel fiber backbone dari Givat Ram yang “menghilang” di terowongan beton.
   -  Fungsi: Jika Har Hotzvim dan Southern Gate lumpuh, data biometrik Palestina dan model AI dipindah ke sini secara instan.
- - DISCLAOMER >> **Lokasi ini Tidak sepenuhnya valid , belum   ada bukti publik yang kuat bahwa Bunker “Gua Daud” & Mirroring Safe House Oracle** persisi di koridor A1 → ini bersifat **spekulatif**, meski logis berdasarkan pola teknis.   
+ - DISCLAIMER >> **Lokasi ini Tidak sepenuhnya valid , belum   ada bukti publik yang kuat bahwa Bunker “Gua Daud” & Mirroring Safe House Oracle** persisi di koridor A1 → ini bersifat **spekulatif**, meski logis berdasarkan pola teknis.   
   - **“Dugaan logis Berdasarkan Pola OSINT”**.
   -  Dan berdasarkan pola infrastruktur militer Israel (kabel fiber yang “menghilang”, gardu listrik bawah tanah, konsumsi energi anomali). 
   - Banyak analis OSINT memang menduga ada fasilitas deep underground di area Yerusalem dan Negev, tapi **nama “Gua Daud” dan detail spesifiknya belum terverifikasi secara independen**.  
