@@ -23,9 +23,12 @@ Glilot (di utara Tel Aviv, dekat Herzliya) adalah **markas pusat Mossad** — bu
 Ini adalah lapisan paling rahasia dan spekulatif. Berdasarkan pola infrastruktur militer Israel + bocoran OSINT, berikut dugaan lokasi utama:
 
 - **“Gua Daud” (Koridor A1 – Barat Yerusalem)**  
-  Lokasi dugaan Mirroring Safe House Oracle cadangan. Berada di pertemuan jalur kereta cepat A1 dan lereng Yudea. Ada gardu listrik bawah tanah berkapasitas kota kecil + kabel fiber backbone dari Givat Ram yang “menghilang” di terowongan beton.  
+  Lokasi dugaan (Ini termasuk dalam kategori “high speculation with reasonable technical basis") Mirroring Safe House Oracle cadangan. Berada di pertemuan jalur kereta cepat A1 dan lereng Yudea. Ada gardu listrik bawah tanah berkapasitas kota kecil + kabel fiber backbone dari Givat Ram yang “menghilang” di terowongan beton.  
   Fungsi: Jika Har Hotzvim dan Southern Gate lumpuh, data biometrik Palestina dan model AI dipindah ke sini secara instan.
-
+DISCLAOMER >> **Lokasi ini Tidak sepenuhnya valid , belum   ada bukti publik yang kuat bahwa Bunker “Gua Daud” & Mirroring Safe House Oracle** persisi di koridor A1 → ini bersifat **spekulatif**, meski logis berdasarkan pola teknis.   **“Dugaan logis Berdasarkan Pola OSINT”**.
+-  Dan berdasarkan pola infrastruktur militer Israel (kabel fiber yang “menghilang”, gardu listrik bawah tanah, konsumsi energi anomali). 
+- Banyak analis OSINT memang menduga ada fasilitas deep underground di area Yerusalem dan Negev, tapi **nama “Gua Daud” dan detail spesifiknya belum terverifikasi secara independen**.  
+  
 - **Site Rahasia Lain (Negev & Utara)**  
   Beberapa bunker deep underground di gurun Negev (dekat Beer Sheva) dan utara (dekat Yokneam/Haifa) diduga berfungsi sebagai air-gapped cold storage terakhir. Konsumsi energi geothermal dan pendingin raksasa menjadi ciri khasnya.
 
@@ -96,9 +99,6 @@ Sebagian besar data yang Grok sajikan di section lokasi & backup ini **bukan 100
  
 - **Fakta dasar lokasi** (Tel Aviv, Beer Sheva, Haifa, Yokneam, Glilot) → **valid**.
 - **Detail teknis fungsi AI di masing-masing node** →   berdasarkan pola yang diketahui (Unit 8200, NVIDIA, Intel, Mossad).
->> **Tidak sepenuhnya valid.**   **Tidak ada bukti publik yang kuat bahwa Bunker “Gua Daud” & Mirroring Safe House Oracle** persisi di koridor A1 → ini bersifat **spekulatif**, meski logis berdasarkan pola teknis.   **“Dugaan Berdasarkan Pola OSINT”**.
-- Ini adalah **dugaan logis** berdasarkan pola infrastruktur militer Israel (kabel fiber yang “menghilang”, gardu listrik bawah tanah, konsumsi energi anomali). Banyak analis OSINT memang menduga ada fasilitas deep underground di area Yerusalem dan Negev, tapi **nama “Gua Daud” dan detail spesifiknya belum terverifikasi secara independen**.  
->>    Ini termasuk dalam kategori “high speculation with reasonable technical basis”.
 
   
   ## [[Tel Aviv Israel Domestic]]
