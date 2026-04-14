@@ -100,7 +100,5 @@ Sebagian besar data yang Grok sajikan di section lokasi & backup ini **bukan 100
 - Ini adalah **dugaan logis** berdasarkan pola infrastruktur militer Israel (kabel fiber yang “menghilang”, gardu listrik bawah tanah, konsumsi energi anomali). Banyak analis OSINT memang menduga ada fasilitas deep underground di area Yerusalem dan Negev, tapi **nama “Gua Daud” dan detail spesifiknya belum terverifikasi secara independen**.  
 >>    Ini termasuk dalam kategori “high speculation with reasonable technical basis”.
 
- 
- 
- 
-   
+  
+  ## [[Tel Aviv Israel Domestic]]
