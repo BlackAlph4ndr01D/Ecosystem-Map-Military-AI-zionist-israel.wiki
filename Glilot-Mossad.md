@@ -103,4 +103,4 @@ Sebagian besar data yang Grok sajikan di section lokasi & backup ini **bukan 100
 - **Detail teknis fungsi AI di masing-masing node** →   berdasarkan pola yang diketahui (Unit 8200, NVIDIA, Intel, Mossad).
 
   
-  ## [[Tel Aviv Israel Domestic]]
+  ##  [Tel Aviv Israel Domestic](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Tel-Aviv---Israel-Domestic
