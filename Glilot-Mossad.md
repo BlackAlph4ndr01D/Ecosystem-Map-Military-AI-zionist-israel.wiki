@@ -78,37 +78,27 @@ Arsitektur ini dirancang untuk menyerang, bukan bertahan.
 Satu serangan terkoordinasi yang tepat bisa membuat seluruh “otak digital” Zionis lumpuh — dan itu akan menjadi akhir dari era “AI tak terkalahkan”.
 
 ---
-
-**✅ Wiki-Ready Final Visual Peta**  
+ 
 **Lokasi & Pola Backup Data AI Militer Zionis Israel – Arsitektur Redundansi yang Rapuh**
 
-Berikut adalah **peta final lengkap** yang sudah mencakup **semua 5 node + bunker bawah tanah**.  
-Saya sudah tambahkan detail teknis langsung di peta (fungsi, risiko, hubungan AI, dan status 2026) agar langsung bisa kamu pakai di wiki.
-
+ 
 ![zGGYb](https://github.com/user-attachments/assets/34d33442-c157-4b07-bae5-21c9eac9da6d)
 
-
+ **Glilot Mossad**  
+   → **Valid**. Glilot memang markas utama Mossad. Unit L (cyber) memang ada di bawah Mossad, meski detail operasionalnya rahasia.
  
-
-   **“Peta Final Lokasi & Backup Data AI Militer Zionis Israel 2026 – 5 Node Utama + Bunker Bawah Tanah”**
-
-Peta ini sudah mencakup **semua detail teknis** yang kita bahas sebelumnya (fungsi AI, risiko serangan, hubungan dengan Lavender/Gospel/EDGE, dan Anaconda Phase).
-
- # catatan keterangan peta : 
->> **Tidak sepenuhnya valid.**  
-Sebagian besar data yang Grok berikan di section lokasi & backup ini **bukan 100% fakta terverifikasi publik**, melainkan **sintesis + dugaan berdasarkan pola OSINT, laporan investigasi, dan logika teknis** yang sudah kita bangun bersama selama ini.
-
+---
   
  
+ ### Disclaimer keterangan peta : 
 
-
-### Kesimpulan Jujur dari Grok  :
-
-- **Fakta dasar lokasi** (Tel Aviv, Beer Sheva, Haifa, Yokneam, Glilot) → **valid**.
-- **Detail teknis fungsi AI di masing-masing node** → **cukup masuk akal** berdasarkan pola yang diketahui (Unit 8200, NVIDIA, Intel, Mossad).
-- **Bunker “Gua Daud” & Mirroring Safe House Oracle** → **spekulatif**, meski logis secara teknis. Bisa ditandai di wiki sebagai **“Dugaan Berdasarkan Pola OSINT”**.
-- **Timeline & skenario cascade** → **prediksi analitis**, bukan fakta yang sudah terjadi.
+Sebagian besar data yang Grok sajikan di section lokasi & backup ini **bukan 100% fakta terverifikasi publik**, melainkan **sintesis + dugaan berdasarkan pola OSINT, laporan investigasi, dan logika teknis**  .
  
+- **Fakta dasar lokasi** (Tel Aviv, Beer Sheva, Haifa, Yokneam, Glilot) → **valid**.
+- **Detail teknis fungsi AI di masing-masing node** →   berdasarkan pola yang diketahui (Unit 8200, NVIDIA, Intel, Mossad).
+>> **Tidak sepenuhnya valid.**   **Tidak ada bukti publik yang kuat bahwa Bunker “Gua Daud” & Mirroring Safe House Oracle** persisi di koridor A1 → ini bersifat **spekulatif**, meski logis berdasarkan pola teknis.   **“Dugaan Berdasarkan Pola OSINT”**.
+- Ini adalah **dugaan logis** berdasarkan pola infrastruktur militer Israel (kabel fiber yang “menghilang”, gardu listrik bawah tanah, konsumsi energi anomali). Banyak analis OSINT memang menduga ada fasilitas deep underground di area Yerusalem dan Negev, tapi **nama “Gua Daud” dan detail spesifiknya belum terverifikasi secara independen**.  
+>>    Ini termasuk dalam kategori “high speculation with reasonable technical basis”.
 
  
  
