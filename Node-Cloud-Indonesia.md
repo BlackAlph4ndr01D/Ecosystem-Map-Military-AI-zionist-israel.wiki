@@ -39,3 +39,5 @@ Dengan populasi Muslim terbesar di dunia dan gelombang solidaritas Palestina yan
 Semakin Zionis menyebarkan backup-nya ke negara-negara mayoritas Muslim, semakin mereka membuka celah yang bisa dieksploitasi bukan hanya secara teknis, tapi juga melalui tekanan sosial dan politik dari rakyat.
 
 --- 
+
+[Data center militer AI Israel](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Data-center-militer-AI-Israel-di-UEA-&-Bahrain)
