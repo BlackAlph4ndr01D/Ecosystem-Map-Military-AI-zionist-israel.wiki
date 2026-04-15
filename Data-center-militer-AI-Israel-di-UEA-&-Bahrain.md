@@ -4,7 +4,54 @@
 ***Fakta terkini: data center militer berbasis AI yang menopang operasi Israel memang berada di UEA dan Bahrain, dan sudah menjadi target serangan drone Iran pada Maret 2026. Serangan ini menghantam fasilitas Amazon Web Services (AWS) dan Microsoft, memicu kebakaran, pemadaman listrik, serta gangguan besar pada layanan cloud regional.**  [The Guardian](https://www.theguardian.com/world/2026/mar/07/it-means-missile-defence-on-data-centres-drone-strikes-raises-doubts-over-gulf-as-ai-superpower)  [NDTV](https://www.ndtv.com/world-news/iran-israel-war-amazon-data-centres-hit-by-drone-strikes-why-data-centres-are-being-targeted-in-us-israel-iran-war-11163722)  [Newstarget.com](https://www.newstarget.com/2026-03-08-iranian-drones-target-data-centers-middle-east.html)  
 
 ---
+## 📌 Lokasi & Pola Backup Data AI Israel
 
+### 1.  [[Tel Aviv / Israel Domestic]]
+- **Fungsi:** pusat komando C4I, Unit 8200, dan server lokal untuk operasi langsung.  
+- **Risiko:** kapasitas listrik terbatas; overload bisa bikin sistem crash.  
+- **Backup:** biasanya hanya *redundant local cluster*, bukan full mirror.
+
+### 2. [[UEA (Amazon Web Services – AWS)]]
+- **Fungsi:** node utama Project Nimbus; menyimpan data real‑time surveillance & targeting.  
+- **Backup:** disiapkan sebagai *regional redundancy* untuk mendukung operasi militer Israel.  
+- **Risiko:** sudah jadi target drone Iran (Maret 2026), terbukti rapuh.
+
+### 3. [[Bahrain (AWS + Microsoft Azure)]]
+- **Fungsi:** hub integrasi satelit Ofek/Orion dengan AI targeting.  
+- **Backup:** mirror data dari UEA, sekaligus *failover* untuk Tel Aviv.  
+- **Risiko:** serangan drone menyebabkan pemadaman listrik & kebocoran sistem pendingin.
+
+### 4. [[Global Cloud Mesh (Google Cloud, Microsoft Azure)]]
+- **Fungsi:** distribusi data lintas region; dipakai untuk *predictive analysis* dan *cyber ops*.  
+- **Backup:** multi‑region replication (Eropa, AS) → tapi sifatnya komersial, bukan militer eksklusif.  
+- **Risiko:** reputasi Big Tech ikut terbakar karena terbukti mendukung operasi militer.
+
+
+---
+## 📌 Lokasi Backup Data AI Israel
+
+### 1. [[Silicon Valley (AS)]]
+- **Fungsi:** pusat global cloud (Google, Amazon, Microsoft) → dipakai untuk *predictive analysis* dan redundancy.  
+- **Risiko:** node ini relatif aman secara fisik, tapi jadi sorotan politik karena keterlibatan Big Tech AS.  
+
+### 2. [[India (Hyderabad, Mumbai, Bangalore)]]
+- **Fungsi:** hub regional Azure & AWS → dipakai untuk *failover* Asia.  
+- **Risiko:** kapasitas besar, tapi rentan serangan cyber karena India jadi arena proxy war digital.  
+
+### 3. [[Singapore]]
+- **Fungsi:** node strategis Asia Tenggara → mendukung distribusi data surveillance biometrik.  
+- **Risiko:** dekat dengan jalur maritim vital; serangan cyber bisa melumpuhkan traffic regional.  
+
+### 4.  [UEA & Bahrain](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/UEA-(Amazon-Web-Services-%E2%80%93-AWS))
+- **Fungsi:** node utama untuk operasi militer Israel (Project Nimbus).  
+- **Risiko:** sudah terbukti jadi target drone Iran (Maret 2026).  
+
+### 5. [[Eropa (Frankfurt, Dublin, London)]]
+- **Fungsi:** redundancy untuk operasi NATO dan integrasi dengan sekutu.  
+- **Risiko:** tekanan politik dari Uni Eropa karena keterlibatan cloud dalam operasi militer.  
+
+
+---
 ## 📌 Detail Data Center Militer AI Israel di UEA & Bahrain
 
 ### Lokasi & Fungsi
@@ -57,30 +104,7 @@ Regional Cloud Mesh (UEA–Bahrain) | Backbone distribusi data AI Israel; menduk
 
   **backup data server militer AI Israel tidak hanya ada di Tel Aviv, tapi tersebar di node regional — terutama UEA dan Bahrain — sebagai bagian dari kontrak cloud internasional (Project Nimbus).**  
 
----
-
-## 📌 Lokasi & Pola Backup Data AI Israel
-
-### 1.  [[Tel Aviv / Israel Domestic]]
-- **Fungsi:** pusat komando C4I, Unit 8200, dan server lokal untuk operasi langsung.  
-- **Risiko:** kapasitas listrik terbatas; overload bisa bikin sistem crash.  
-- **Backup:** biasanya hanya *redundant local cluster*, bukan full mirror.
-
-### 2. [[UEA (Amazon Web Services – AWS)]]
-- **Fungsi:** node utama Project Nimbus; menyimpan data real‑time surveillance & targeting.  
-- **Backup:** disiapkan sebagai *regional redundancy* untuk mendukung operasi militer Israel.  
-- **Risiko:** sudah jadi target drone Iran (Maret 2026), terbukti rapuh.
-
-### 3. [[Bahrain (AWS + Microsoft Azure)]]
-- **Fungsi:** hub integrasi satelit Ofek/Orion dengan AI targeting.  
-- **Backup:** mirror data dari UEA, sekaligus *failover* untuk Tel Aviv.  
-- **Risiko:** serangan drone menyebabkan pemadaman listrik & kebocoran sistem pendingin.
-
-### 4. [[Global Cloud Mesh (Google Cloud, Microsoft Azure)]]
-- **Fungsi:** distribusi data lintas region; dipakai untuk *predictive analysis* dan *cyber ops*.  
-- **Backup:** multi‑region replication (Eropa, AS) → tapi sifatnya komersial, bukan militer eksklusif.  
-- **Risiko:** reputasi Big Tech ikut terbakar karena terbukti mendukung operasi militer.
-
+ 
 ---
 
 ## 📌 Dampak Strategis Backup
@@ -94,28 +118,6 @@ Regional Cloud Mesh (UEA–Bahrain) | Backbone distribusi data AI Israel; menduk
  
 
 ---
-
-## 📌 Lokasi Backup Data AI Israel
-
-### 1. [[Silicon Valley (AS)]]
-- **Fungsi:** pusat global cloud (Google, Amazon, Microsoft) → dipakai untuk *predictive analysis* dan redundancy.  
-- **Risiko:** node ini relatif aman secara fisik, tapi jadi sorotan politik karena keterlibatan Big Tech AS.  
-
-### 2. [[India (Hyderabad, Mumbai, Bangalore)]]
-- **Fungsi:** hub regional Azure & AWS → dipakai untuk *failover* Asia.  
-- **Risiko:** kapasitas besar, tapi rentan serangan cyber karena India jadi arena proxy war digital.  
-
-### 3. [[Singapore]]
-- **Fungsi:** node strategis Asia Tenggara → mendukung distribusi data surveillance biometrik.  
-- **Risiko:** dekat dengan jalur maritim vital; serangan cyber bisa melumpuhkan traffic regional.  
-
-### 4.  [UEA & Bahrain](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/UEA-(Amazon-Web-Services-%E2%80%93-AWS))
-- **Fungsi:** node utama untuk operasi militer Israel (Project Nimbus).  
-- **Risiko:** sudah terbukti jadi target drone Iran (Maret 2026).  
-
-### 5. [[Eropa (Frankfurt, Dublin, London)]]
-- **Fungsi:** redundancy untuk operasi NATO dan integrasi dengan sekutu.  
-- **Risiko:** tekanan politik dari Uni Eropa karena keterlibatan cloud dalam operasi militer.  
 
 ---
 
