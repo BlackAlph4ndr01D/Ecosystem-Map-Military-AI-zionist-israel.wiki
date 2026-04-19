@@ -123,7 +123,7 @@
 - Dunia tidak bisa pura‑pura tidak tahu  
 
 ---
-  
+ ### [[Peta Ulang Struktur Dokumen Military AI zionist israel]]
 
 Open your eyes 👇: 
 
