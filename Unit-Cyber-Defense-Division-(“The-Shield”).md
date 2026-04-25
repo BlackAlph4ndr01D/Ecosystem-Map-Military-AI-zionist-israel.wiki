@@ -54,4 +54,37 @@ Ini adalah unit resmi di bawah **Kementerian Pertahanan Israel** (Ministry of De
 - Detail operasional internal (teknik pertahanan spesifik, sistem AI yang digunakan, integrasi dengan Unit 8200, dll.) sebagian besar **classified** (rahasia militer).
 - Tidak ada sumber kredibel publik yang merinci secara teknis bagaimana Cyber Defense Directorate berinteraksi dengan sistem AI militer seperti Lavender atau Gospel.
 
+ **✅ Jawaban Ketat & Hanya Berdasarkan Sumber Kredibel**
+
+Berikut adalah **perbandingan resmi** antara **Cyber Defense Directorate** dan **Unit 8200** berdasarkan sumber yang dapat diverifikasi:
+
+| Aspek                    | **Cyber Defense Directorate**                          | **Unit 8200**                                      |
+|--------------------------|-------------------------------------------------------|----------------------------------------------------|
+| **Nama Resmi**           | Ha-Agf Le-Haganat Ha-Syber (אגף להגנת הסייבר)       | Unit 8200 (יחידה 8200)                            |
+| **Induk Organisasi**     | Kementerian Pertahanan Israel                         | Direktorat Intelijen Militer (AMAN) – IDF         |
+| **Fokus Utama**          | **Pertahanan Siber** (Defensive Cyber)                | **Intelijen Siber & Serangan Siber** (Offensive + SIGINT) |
+| **Tugas Pokok**          | Melindungi infrastruktur penting nasional (listrik, air, bank, komunikasi, dll.) dari serangan siber | Mengumpulkan intelijen sinyal (SIGINT), pengembangan tools cyber, dan operasi ofensif siber |
+| **Ruang Lingkup**        | Nasional (melindungi seluruh Israel, termasuk sektor swasta) | Militer & Intelijen (fokus pada target luar negeri dan operasi tempur) |
+| **Hubungan dengan AI**   | Menggunakan AI untuk deteksi ancaman dan incident response | Mengembangkan dan menggunakan AI untuk targeting, analisis data massal, dan operasi ofensif (contoh: Lavender, Gospel) |
+| **Tahun Pendirian**      | 2011                                                  | 1953 (sebagai Unit 515, kemudian menjadi 8200)    |
+| **Kepemimpinan**         | Dipimpin oleh Mayor Jenderal (saat ini Yiftach Ron Tal) | Dipimpin oleh Brigadir Jenderal                   |
+| **Keterlibatan Publik**  | Lebih banyak berkoordinasi dengan perusahaan swasta dan sektor sipil | Sangat rahasia, banyak lulusannya mendirikan startup cybersecurity |
+
+### Ringkasan Perbedaan Utama
+
+- **Cyber Defense Directorate** = “Pemadam Kebakaran Siber”  
+  Tugasnya **mempertahankan** Israel dari serangan siber yang datang dari luar (Iran, Hezbollah, aktor pro-Palestina, dll.).
+
+- **Unit 8200** = “Pasukan Serangan & Intelijen Siber”  
+  Tugasnya **menyerang**, mengumpulkan data, dan mengembangkan sistem AI untuk operasi militer (termasuk targeting di Gaza dan Tepi Barat).
+
+Keduanya saling melengkapi:
+- Unit 8200 lebih ofensif dan inovatif (pengembang AI).
+- Cyber Defense Directorate lebih defensif dan protektif (melindungi infrastruktur).
+
+**Sumber Kredibel yang Digunakan:**
+- Haaretz (berbagai liputan tentang struktur cyber Israel)
+- Kementerian Pertahanan Israel (situs resmi)
+- Ynet dan The Jerusalem Post
+- Laporan Atlantic Council dan Carnegie Endowment tentang kemampuan cyber Israel
  
