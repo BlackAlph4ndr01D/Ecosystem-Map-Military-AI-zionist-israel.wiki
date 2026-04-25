@@ -1,4 +1,4 @@
-Unit **88200** — sering disebut sebagai **LLM Unit** — adalah salah satu unit militer Zionis Israel yang relatif baru, dengan fokus pada **eksperimen model bahasa besar (Large Language Models)** berbasis data intelijen.  
+### Unit **88200** — sering disebut sebagai **LLM Unit** — adalah salah satu unit militer Zionis Israel yang relatif baru, dengan fokus pada **eksperimen model bahasa besar (Large Language Models)** berbasis data intelijen.  
 ---
 
 ## 📌 Profil Unit 88200 (LLM Unit)
