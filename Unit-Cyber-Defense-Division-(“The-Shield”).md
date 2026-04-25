@@ -1,5 +1,7 @@
 
-### Cyber Defense Directorate adalah badan resmi pemerintah Israel yang bertugas melindungi negara dari serangan siber. Ia merupakan bagian penting dari ekosistem pertahanan siber Israel, tetapi fokusnya lebih ke **defensif** dibandingkan Unit 8200 yang lebih ke arah ofensif dan pengembangan AI.
+#### Cyber Defense Directorate adalah badan resmi pemerintah Israel yang bertugas melindungi negara dari serangan siber. 
+
+Ia merupakan bagian penting dari ekosistem pertahanan siber Israel, tetapi fokusnya lebih ke **defensif** dibandingkan Unit 8200 yang lebih ke arah ofensif dan pengembangan AI.
  
  
 - Israel memang memiliki unit-unit cyber defense resmi di bawah **IDF** dan **MAMRAM** (Center of Computing and Information Systems).
@@ -11,7 +13,7 @@
 Sumber kredibel yang menyebutkan struktur cyber defense Israel:
 - Haaretz dan Ynet (media Israel) sering melaporkan tentang penguatan Cyber Defense Directorate.
 - Laporan internasional seperti dari Atlantic Council atau Carnegie Endowment juga membahas kemampuan cyber defense Israel, tapi tidak menyebut nama “Unit Cyber Defense Division” atau “The Shield” sebagai unit resmi.
-
+---
 ### Kesimpulan:
 
 - Julukan **“The Shield”** untuk Unit Cyber Defense Division **tidak ditemukan** di sumber kredibel publik.
