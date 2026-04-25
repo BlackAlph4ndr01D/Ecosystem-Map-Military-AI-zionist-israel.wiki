@@ -66,3 +66,5 @@ Sumber utama yang paling sering dikutip:
 - AFSC (American Friends Service Committee)
 - UN Expert Reports (2025)
  
+
+## [Netralitas ke Kanibalisme Big Tech](https://github.com/BlackAlph4ndr01D/Kanibalisme-Algoritma-Militer-AI-zionist-israel-/wiki/Dari-Netralitas-ke-Kanibalisme:-Big-Tech-dalam-Militer-AI-Israel)
