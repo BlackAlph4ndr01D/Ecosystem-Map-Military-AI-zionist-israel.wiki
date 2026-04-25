@@ -53,3 +53,4 @@ Semua unit ini saling terhubung lewat **Big Tech enabler** (Microsoft, Google, A
 - Semua nomor unit di atas adalah **resmi** dan sudah banyak disebut dalam media Israel serta laporan internasional.
 - Detail operasional internal (misalnya bagaimana tepatnya data dari Unit 504 mengalir ke Lavender) sebagian besar **classified** dan tidak ada sumber kredibel publik yang merinci alur teknisnya.
  
+## [Unit angka militer zionis](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Unit--%22penomoran-angka%22----militer-Zionis-Israel)
