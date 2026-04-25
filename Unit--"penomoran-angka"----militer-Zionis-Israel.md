@@ -28,4 +28,28 @@
 Semua unit ini saling terhubung lewat **Big Tech enabler** (Microsoft, Google, Amazon, Palantir, NVIDIA, Meta), sehingga membentuk ekosistem militer AI yang menyatu.
 
 ---
+ addendum
+---
+
+ 
+### Tabel Unit Militer Zionis Israel dengan Nomor Resmi
+
+| No Unit | Nama Resmi | Fungsi Utama | Keterlibatan dengan AI / Teknologi | Sumber Kredibel |
+|---------|------------|--------------|------------------------------------|-----------------|
+| **Unit 8200** | Unit 8200 (Sigint & Cyber Intelligence) | Intelijen sinyal, cyber warfare, pengembangan AI, pengumpulan data massal | Otak utama di balik pengembangan Lavender, Gospel, Wolf Pack, dan banyak sistem AI targeting | +972 Magazine, Haaretz, The Guardian |
+| **Unit 504** | Unit 504 (Field Intelligence / HUMINT) | Intelijen lapangan, pengumpulan data manusia, interogasi, pengamatan langsung | Menyediakan data lapangan (drone, sensor, agen) sebagai input utama untuk sistem AI seperti Lavender | +972 Magazine, Haaretz |
+| **Unit 9900** | Unit 9900 (Visual Intelligence) | Analisis citra satelit, drone, dan foto udara | Mengolah data visual untuk targeting AI dan identifikasi target | Haaretz, Jane’s Intelligence Review |
+| **Unit 81** | Unit 81 (Cyber & Technology Unit) | Pengembangan teknologi siber dan senjata cyber | Terlibat dalam pengembangan tools cyber dan integrasi AI untuk operasi ofensif | The Intercept, +972 Magazine |
+| **Unit 414** | Unit 414 (Field Intelligence Corps) | Intelijen lapangan langsung di medan perang | Menyediakan data sensor dan drone sebagai input awal pipeline AI | Laporan militer Israel (melalui media) |
+| **MAMRAM** | MAMRAM (Center of Computing and Information Systems) | Pusat komputasi militer, infrastruktur cloud militer | Infrastruktur utama yang mendukung running model AI militer | Haaretz, Ynet |
+
+### Penjelasan Tambahan (Hanya Fakta)
+
+- **Unit 8200** adalah unit paling terkenal dan paling sering disebut dalam konteks AI militer. Banyak lulusannya mendirikan startup cybersecurity dan AI yang kemudian bekerja sama dengan militer.
+- **Unit 504** adalah unit HUMINT (Human Intelligence) yang paling penting untuk menyediakan data lapangan mentah yang kemudian diolah oleh Unit 8200 dan sistem AI.
+- **Unit 9900** fokus pada visual intelligence (citra satelit dan drone) yang sangat krusial untuk sistem targeting AI.
+
+**Catatan Penting:**
+- Semua nomor unit di atas adalah **resmi** dan sudah banyak disebut dalam media Israel serta laporan internasional.
+- Detail operasional internal (misalnya bagaimana tepatnya data dari Unit 504 mengalir ke Lavender) sebagian besar **classified** dan tidak ada sumber kredibel publik yang merinci alur teknisnya.
  
