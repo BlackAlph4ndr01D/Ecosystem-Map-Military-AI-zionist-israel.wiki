@@ -52,7 +52,7 @@
 - Lavender → klasifikasi target  
 - Gospel → prioritisasi target  
 - Fire Factory → penjadwalan serangan  
-- Meta Orion, EDGE 360‑Omega, Anaconda Protocol → pengawasan & targeting lanjutan  
+- Meta Orion, EDGE 360‑Omega     → pengawasan & targeting lanjutan  
 - Pre‑crime AI Targeting → prediksi probabilitas masa depan  
 
 ---
@@ -84,8 +84,8 @@
 ## 🌍 **Negara Terlibat**
 - **Pendukung utama**: AS, Inggris, Jerman, Belanda, Italia, Nordik  
 - **Pembeli teknologi**: India, Korea Selatan, Singapura, Jepang, Australia, Kanada  
-- **Timur Tengah**: UAE, Bahrain, Maroko, Azerbaijan, Myanmar  
-- **Lainnya**: Brasil, Kolombia, Polandia, Ceko, Spanyol, Yunani, Thailand, Vietnam, Indonesia, Malaysia, Filipina  
+- **Timur Tengah**: UAE, Bahrain, Maroko, Azerbaijan,   
+- **Lainnya**: Brasil, Kolombia, Polandia, Ceko, Spanyol, Yunani, Thailand, Vietnam, Indonesia, Malaysia, Filipina, Myanmar  
 
 ---
 
