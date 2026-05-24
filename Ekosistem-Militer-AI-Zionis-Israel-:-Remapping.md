@@ -78,24 +78,6 @@
 
 ## [[Ekosistem Big Tech → Unit IDF → Gaza dan Tepi Barat]]
  
-## Dampak Spesifik ke Palestina
- 
-### Penggunaan Militer AI di Palestina
-- **Penggunaan Meta Orion di Gaza**: Sistem pengawasan dan targeting
-- **Penggunaan Meta Orion di Rafah & Khan Yunis**: Skenario operasional spesifik
-- **Pre-crime AI Targeting**: Pembunuhan berdasarkan probabilitas masa depan
-- **Pattern of Life Analysis**: Analisis pola kehidupan warga Palestina
-- **Algorithmic Scoring Systems**: Sistem penilaian algoritmik target
-- **Civilian Data Collection**: Pengumpulan data sipil Palestina
- 
-### Dampak Sosial dan Humaniter
-- **Digital Apartheid**: Apartheid digital terhadap warga Palestina
-- **Kebebasan bergerak dibatasi**: Pembatasan gerak melalui AI
-- **Ruang hidup berubah jadi zona militer**: Transformasi ruang hidup menjadi zona militer
-- **Korban sipil meningkat**: Peningkatan korban sipil akibat AI targeting
-- **Activis distigmatisasi**: Diskreditasi aktivis melalui AI
-- **Hukuman Mati warga Palestina adalah data Pre-crime AI**: Eksekusi berdasarkan prediksi AI
- 
 ## Rantai Pasokan dan Keuangan
  
 ### Rantai Infrastruktur Kekerasan Algoritmik
