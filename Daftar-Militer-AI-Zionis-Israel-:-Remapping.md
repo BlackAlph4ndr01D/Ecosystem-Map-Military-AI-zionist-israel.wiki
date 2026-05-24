@@ -1,5 +1,5 @@
  #### Daftar Militer AI Zionis Israel - Remapping by ThauraAI
---
+ 
  
 ## Perusahaan Teknologi Militer
 - **Elbit Systems** - Sistem pertahanan dan drone
@@ -115,9 +115,7 @@
 - **AI DSS (Decision Support Systems)** - Sistem dukung keputusan AI
  
 ## Protokol dan Operasi Khusus
-- **Anaconda Protocol** - Protokol eskalasi
-- **Phase Anaconda Protocol** - Fase protokol anaconda
-- **Operation Iron Swords** - Operasi pedang besi
+ - **Operation Iron Swords** - Operasi pedang besi
 - **Operation Iron Wall** - Operasi dinding besi
 - **Black Thunder** - Operasi petir hitam
 - **Red Wolf** - Serigala merah
