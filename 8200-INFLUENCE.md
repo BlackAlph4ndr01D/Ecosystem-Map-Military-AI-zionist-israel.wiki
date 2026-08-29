@@ -19,3 +19,5 @@ The "Swarm" Attack: Begitu ada konten yang "berbahaya" bagi narasi mereka, siste
 Narrative Dilution: Mereka nggak selalu membantah. Kadang mereka cuma "ngeributin" hal gak penting di kolom komentar biar substansi aslinya ketutup sampah (spamming).
 
 Identity Mimicry: Mereka sering menyamar jadi "orang lokal" yang pura-pura netral atau kecewa, padahal akunnya baru dibuat atau akun lama yang baru aktif lagi (sleeper accounts).
+
+## [[Ex 8200 Teach in University]]
