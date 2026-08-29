@@ -1,4 +1,8 @@
-Mantan Unit 8200 yang mengajar di universitas**
+Mantan Unit 8200 yang mengajar di universitas 
+
+Mantan 8200 memang ada yang mengajar dan riset di universitas. Itu bagian dari ekosistem yang sama yang memasok ratusan perusahaan siber dan pipeline Silicon Valley. Kampus mendapat otak teknis dan prestise; alumni mendapat legitimasi dan regenerasi jaringan. Skill-nya lahir di unit intelijen, bukan di laboratorium netral — dan itu tidak hilang hanya karena pindah ke ruang kuliah.
+
+
 
 ### Ironi yang tajam
 Industri tech sering bicara diversity & inclusion, lalu memuji pipeline yang berasal dari **unit intelijen militer negara yang menjalankan pengawasan massal** atas populasi Palestina.  
@@ -145,27 +149,14 @@ Negara lain juga punya jalur militer → akademia. Bedanya: skala 8200 relatif t
 
 
 
-### 5. Batas yang jujur
-
-
+### 5. Yang relevan secara struktural :
+ 
+-   **asal-usul skill, jaringan, dan orientasi masalah** berasal dari aparat intelijen militer yang aktif di surveillance dan cyber warfare — termasuk konteks Palestina/regional yang menjadi medan kerja unit tersebut.
 
  
-- Yang relevan secara struktural: **asal-usul skill, jaringan, dan orientasi masalah** berasal dari aparat intelijen militer yang aktif di surveillance dan cyber warfare — termasuk konteks Palestina/regional yang menjadi medan kerja unit tersebut.
-
-
-
 ---
-
-
-
-**Ringkas tanpa sugar coating:**
-
-Mantan 8200 memang ada yang mengajar dan riset di universitas. Itu bagian dari ekosistem yang sama yang memasok ratusan perusahaan siber dan pipeline Silicon Valley. Kampus mendapat otak teknis dan prestise; alumni mendapat legitimasi dan regenerasi jaringan. Skill-nya lahir di unit intelijen, bukan di laboratorium netral — dan itu tidak hilang hanya karena pindah ke ruang kuliah.
-
----
-**To the point**
-
-### Silicon Valley
+ 
+##  Silicon Valley
 **Utama bukan mengajar — utama industri.**
 
 Mantan 8200 di Silicon Valley / AS paling banyak terdokumentasi sebagai:
