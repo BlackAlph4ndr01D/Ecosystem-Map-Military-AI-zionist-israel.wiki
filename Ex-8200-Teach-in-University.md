@@ -1,4 +1,35 @@
 Mantan Unit 8200 yang mengajar di universitas**
+
+### Ironi yang tajam
+Industri tech sering bicara diversity & inclusion, lalu memuji pipeline yang berasal dari **unit intelijen militer negara yang menjalankan pengawasan massal** atas populasi Palestina.  
+
+Itu bukan “mengajar diversity”.  
+Itu **mengajar bahwa talent dari aparat keamanan bisa sangat berharga secara teknis** — sambil mengabaikan konteks kekuasaan, seleksi, dan dual-use di belakangnya.
+
+ 
+### Apa yang 8200 sebenarnya ajarkan ke tech
+- Seleksi sangat ketat (bakat analitik, bahasa, problem-solving).
+- Budaya kerja intens, otonomi tim kecil, fokus misi.
+- Skill teknis tinggi: SIGINT, cyber offense/defense, data, surveillance systems.
+- Jaringan alumni yang kuat → pipeline ke startup, VC, Big Tech.
+
+  
+
+Ketika alumni 8200 masuk Silicon Valley, yang dihargai biasanya:
+- kemampuan teknis,
+- pengalaman “battle-tested”,
+- koneksi,
+
+ 
+
+### Ringkas
+8200 bisa mengajar tech tentang:
+- cara membangun skill teknis cepat,
+- budaya eksekusi,
+- jaringan alumni yang efektif.
+
+**Tidak** bisa dijadikan guru diversity.  
+Mengaklaim demikian adalah pengaburan: menyamakan elite militer dengan inklusi.
  
 ### 1. Apa yang memang terjadi
  
