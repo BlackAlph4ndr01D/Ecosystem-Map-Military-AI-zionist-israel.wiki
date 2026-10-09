@@ -73,7 +73,8 @@ Sumber: profil perusahaan, TechCrunch/Times of Israel deal 2017, biografi Shashu
 
 ---
 
-**Satu kalimat arsip**  
-Mobileye is Hebrew University computer-vision turned global ADAS, sold to Intel for $15.3B — Israeli deep-tech scale, **not** a Unit 8200 cyber node and **not** a documented Gaza targeting system; list under **autonomous-driving vision**, not military AI kill-chain.
+## **Meskipun tidak ada bukti publik produknya dipakai sebagai alat targeting di Gaza, fondasi sensor dan kapabilitas otonomisinya terhubung dengan uji coba matra udara (IAF), logistik otonom militer, serta dukungan korporat terbuka terhadap IDF.**
 
+>> Klasifikasi: Academic CV → ADAS giant × Intel — ditempatkan di bawah kategori infrastruktur otonom dual-use, di luar kolom core military targeting AI.  
+ 
 ### [[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
