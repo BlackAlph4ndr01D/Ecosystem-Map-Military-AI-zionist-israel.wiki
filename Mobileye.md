@@ -1,6 +1,22 @@
 **Mobileye — entri daftar**
 
 ---
+Secara struktural dan historis, hubungan antara **Mobileye** (yang didirikan oleh Amnon Shashua dan Ziv Avramov, dengan akar kuat dari ekosistem teknologi pertahanan Israel) dan militer zionis (IDF) menunjukkan pola khas **dual-use technology**—di mana teknologi sipil dan militer saling mengalir dan berkelindan erat.
+
+Berikut adalah beberapa titik krusial hubungan Mobileye dengan militer Israel dan penerapannya di lapangan:
+
+1. **Akar Unit Intelijen & Standar Militer (The Institutional Pipeline):**
+Meskipun Mobileye dipasarkan secara global sebagai perusahaan komersial pemimpin *Advanced Driver Assistance Systems* (ADAS) dan kendaraan otonom yang akhirnya diakuisisi oleh Intel, para pendiri dan eksekutif kuncinya lahir dari rahim ekosistem teknologi pertahanan Israel yang sangat dipengaruhi oleh standar militer. Keahlian *computer vision*, pemrosesan sensor optik, dan *machine learning* yang dikembangkan Mobileye sejak awal adalah fondasi yang sama yang dipakai dalam sistem penginderaan militer.
+2. **Pengujian Integrasi Militer Langsung (The IAF Flight Test Trials):**
+Hubungan teknis mereka bukan rahasia di lingkaran pertahanan. Contoh nyata yang pernah tercatat secara terbuka adalah bagaimana **Skuadron Uji Penerbangan Angkatan Udara Israel (IAF Flight Test Squadron)** menggunakan dan menguji teknologi Mobileye untuk sistem peringatan dini (*early-warning systems*) pada platform penerbangan militer mereka. Artinya, algoritma *computer vision* yang membaca objek jalan raya di mobil sipil juga dikalibrasi untuk kebutuhan deteksi taktis matra udara.
+3. **Logistik Otonom dan Kendaraan Militer Tanpa Awak:**
+Dalam kerangka doktrin militer modern IDF yang sedang gencar mengarah ke otomatisasi robotik dan logistik tempur otonom (seperti program-program penelitian *Directorate of Defense Research & Development* / DDR&D), teknologi navigasi, sensor, dan pemetaan *crowdsourced* milik Mobileye (seperti teknologi *Road Experience Management* / REM) memberikan fondasi spasial yang sangat berharga. Pemetaan geospasial presisi tinggi ini sangat krusial baik untuk navigasi kendaraan taktis lapis baja maupun sistem kendali jarak jauh di perbatasan Gaza dan Tepi Barat.
+4. **Dukungan Korporat Terbuka Saat Perang:**
+Ketika eskalasi genosida memuncak sejak akhir 2023, para petinggi Mobileye (termasuk CEO Amnon Shashua) secara terbuka menyatakan dukungan penuh terhadap operasi militer dan pasukan cadangan IDF, menyalurkan program bantuan, serta mengintegrasikan solidaritas korporat ke dalam mesin perang negara.
+
+**Kesimpulan untuk Repo Ekosistem AI Militer:**
+Mobileye mewakili kategori **"The Civilian Mask"** (Topeng Sipil). Di permukaan, ia adalah perusahaan teknologi kendaraan otonom global yang melayani produsen mobil dunia (Porsche, Polestar, dll.), namun di hulu, fondasi sensor, visi komputer, dan kapabilitas otonomisinya merupakan bagian dari rantai pasok teknologi otonom yang memperkuat infrastruktur militer Israel. Memasukkannya ke dalam daftar ekosistem memperjelas bagaimana teknologi yang ada di kaca depan mobil jutaan orang di seluruh dunia memiliki akar pengembangan yang terhubung langsung dengan kompleks militer-industri Israel.
+---
 
 ### 1. Fakta pendiri & latar
 
