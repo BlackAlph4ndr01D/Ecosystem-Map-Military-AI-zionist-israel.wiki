@@ -1,1 +1,62 @@
+**Palo Alto Networks — entri daftar Unit 8200**
+
+---
+
+### 1. Fakta pendiri & Unit 8200 (terverifikasi)
+
+| Item | Detail |
+|------|--------|
+| **Perusahaan** | Palo Alto Networks (Nasdaq: **PANW**) |
+| **Didirikan** | 2005, AS (Santa Clara); R&D besar di Israel |
+| **Pendiri** | **Nir Zuk** — Israel; wajib militer di **Unit 8200**; disebut sebagai *head of software development* di unit tersebut |
+| **Jalur karier** | 8200 → early engineer di **Check Point** (Firewall-1) → OneSecure → NetScreen (diakuisisi Juniper) → keluar → dirikan Palo Alto Networks |
+| **Produk penentu** | *Next-generation firewall* (application-aware) — menantang model firewall lama (termasuk Check Point) |
+| **Skala** | Sering disebut **perusahaan cybersecurity publik terbesar** di dunia (market cap historis ratusan miliar USD; angka bergerak) |
+| **Status Zuk** | Pensiun sebagai CTO/board ~Agustus 2025 (Founder Emeritus); CEO korporat: Nikesh Arora |
+
+Sumber: profil perusahaan, wawancara Zuk, pemberitaan industri, WSJ soal pipeline 8200.
+
+---
+
+### 2. Apa yang dilakukan (bukan spekulasi)
+
+- Network security, cloud security, firewall generasi baru, threat intelligence (**Unit 42**)  
+- Klien enterprise & pemerintah global  
+- Akuisisi besar termasuk perusahaan Israel (mis. **CyberArk** ~$25B — pendiri CyberArk juga alumni 8200)  
+- **Bukan** vendor rudal, drone, atau sistem scoring target kinetik tipe Lavender/Gospel yang dipublikasikan sebagai produk PANW  
+
+---
+
+### 3. Hubungan dengan militer AI Zionis / Palestina — lapisan
+
+| Lapisan | Status | Isi |
+|---------|--------|-----|
+| **A. Genealogi 8200** | **Terbukti** | Pendiri = 8200; perusahaan ikon pipeline 8200 → Silicon Valley cyber. |
+| **B. Kontrak IDF/AI targeting bernama** | **Tidak disamakan dengan Lavender** | Tidak ada bukti publik setara bahwa PANW *menjalankan* sistem targeting Gaza. Yang ada: jejak tender/keamanan jaringan di Israel (termasuk laporan soal kontrak infrastruktur kritis dengan pelanggan besar Israel — spekulasi “pemerintah” ada di media aktivis, perlu diperlakukan hati-hati tanpa dokumen tender penuh). |
+| **C. Ekosistem** | **Kuat secara struktural** | R&D besar di Israel; serial akuisisi startup Israel/8200; memperkuat sirkuit talent + modal cyber Israel–AS. |
+| **D. “PANW = senjata AI di Gaza”** | **Overclaim** | Produk inti = cybersecurity komersial. Peran dalam peta: **simpul pipeline & infrastruktur cyber**, bukan kill-chain kinetik. |
+
+---
+
+### 4. Formulasi wiki-ready (disiplin sama Check Point)
+
+> **Palo Alto Networks (PANW)** — perusahaan cybersecurity AS, didirikan 2005 oleh **Nir Zuk**, veteran **Unit 8200** dan mantan engineer Check Point. Memelopori next-generation firewall; menjadi salah satu perusahaan cybersecurity publik terbesar di dunia.  
+> **Peran dalam peta:** simpul utama **Unit 8200 → global cyber industry**; memperbesar bobot modal & talent Israel di pasar keamanan dunia (termasuk lewat akuisisi seperti CyberArk).  
+> **Hubungan dengan Palestina:** tidak ada bukti publik bahwa produk PANW = sistem AI penargetan di Gaza. Hubungan relevan = **genealogi 8200** (unit yang sama yang beroperasi di SIGINT/surveillance dan, menurut investigasi media, AI targeting) plus integrasi ekosistem cyber Israel.  
+> **Klasifikasi:** 8200 alumni infrastructure / dual-use cyber giant — Level struktural, bukan vendor munisi atau Lavender.
+
+---
+
+### 5. Satu paragraf siap arsip
+
+Palo Alto Networks is the scale end of the same conveyor that produced Check Point: founded by Unit 8200 veteran Nir Zuk, built into the world’s leading public cybersecurity franchise, and still tightly coupled to Israeli talent and acquisitions. Its business is enterprise and cloud security, not published kinetic targeting AI. In an ecosystem map of military-AI and occupation-enabling tech, it belongs under **8200 alumni capital and infrastructure** — evidence of how signals-intelligence skill becomes global market power — not under a claim that PANW software selects strike lists in Gaza, unless a named contract for that function is produced.
+
+---
+
+**Baris daftar singkat**
+
+| Perusahaan | Pendiri / 8200 | Peran | Complicity layer |
+|------------|----------------|-------|------------------|
+| **Palo Alto Networks** | Nir Zuk (8200; ex-Check Point) | Next-gen firewall; cyber publik terbesar | Pipeline 8200 + ekosistem cyber Israel–AS; bukan vendor AI targeting terdokumentasi |
+
 [[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
