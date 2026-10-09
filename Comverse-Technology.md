@@ -1,14 +1,12 @@
-**Comverse Technology — bedah struktural (bukan profil korporat)**
+**Comverse Technology**
 
 ---
 
-### 1. Apa yang diklaim vs apa yang terbukti
+### 1. core product based directly on 8200 surveillance technology per company insiders.
+    
 
-Klaimmu: *core product based directly on 8200 surveillance technology per company insiders.*
-
-**Yang didukung sumber terbuka (dengan nuansa):**
-
-| Klaim kasar | Formulasi yang lebih ketat |
+ 
+| Klaim   | Formulasi yang lebih ketat |
 |-------------|----------------------------|
 | “Seluruh Comverse = 8200” | Terlalu luas. Comverse punya **dua tulang punggung**: (1) **voice/fax messaging** untuk operator telco (**Trilogue**), (2) **rekaman & penyimpanan intercept** untuk intelijen/polisi (**AudioDisk** / monitoring). |
 | “Langsung dari 8200” | **AudioDisk** dan lini monitoring dilahirkan di ekosistem yang sama dengan kebutuhan SIGINT: rekam massal percakapan yang disadap, simpan di disk, multi-station listening. Sumber industri menyebut **pembeli awal termasuk organisasi intelijen**; dalam narasi Ibrani/industri, Unit 8200 disebut sebagai pembeli unit percobaan awal (1980-an). |
@@ -49,7 +47,7 @@ Itu **bukan** fitur sampingan: itu mesin bisnis paralel yang menempatkan Comvers
 | **Talent & pasar awal** | Doktrin 8200 = intercept + rekam + analisis komunikasi. Comverse menjual **kelas alat** yang memungkinkan itu di skala disk/server. |
 | **Kontinuum industri** | Comverse → **Verint** = jalur yang sama yang kita bedah sebelumnya: intercept/recording → “actionable intelligence” → ekspor ke pemerintah & polisi. |
 | **Palestina** | Tidak ada bukti publik “AudioDisk Comverse = sistem yang dipakai menargetkan Gaza 2023–26”. Yang struktural: **kelas teknologi** (mass voice recording of intercepted traffic) adalah fondasi historis pengawasan suara atas populasi di OPT — yang hari ini dilanjutkan dengan skala cloud (mis. laporan 8200 + Microsoft Azure untuk penyimpanan panggilan massal). Comverse adalah **generasi industri awal** dari stack itu. |
-| **Jangan samakan** | Comverse ≠ Lavender / Gospel. Comverse = **infra rekaman & messaging + intercept storage**, nenek moyang Verint/NICE-class, bukan AI scoring target kinetik. |
+| **keterangan** | Comverse ≠ Lavender / Gospel. Comverse = **infra rekaman & messaging + intercept storage**, nenek moyang Verint/NICE-class, bukan AI scoring target kinetik. |
 
 ---
 
