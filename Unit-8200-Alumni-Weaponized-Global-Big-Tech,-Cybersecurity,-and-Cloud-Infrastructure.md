@@ -16,76 +16,76 @@ STEP 5: The technology (apps, software, etc.) then collects troves of data on U.
 ---
 | Company | Founder(s) / Associated Figure(s) | Sector | Brief Description |
 |----------|----------------------------------|---------|------------------|
-| Check Point Software | Gil Shwed, Marius Nacht | Cybersecurity | Pioneer of the commercial firewall |
-| Palo Alto Networks | Nir Zuk | Cybersecurity | One of the world's largest cybersecurity companies |
-| CyberArk | Udi Mokady | Identity Security | Privileged Access Management (PAM) |
-| Wiz | Assaf Rappaport, Ami Luttwak, Yinon Costica, Roy Reznik | Cloud Security | Acquired by Google |
-| SentinelOne | Tomer Weingarten, Almog Cohen | Endpoint Security | AI-driven security platform |
-| Waze | Uri Levine (co-founder) | Navigation | Acquired by Google |
-| Viber | Talmon Marco | Messaging | Instant messaging platform |
-| Wix | Avishai Abrahami | Web Platform | Website creation platform |
-| ICQ | Israeli founding team | Messaging | One of the first instant messaging applications |
-| Mobileye | Founded in Israel | Autonomous Vehicles | Autonomous driving technology |
-| NICE Systems | - | Analytics & Surveillance | Communications analytics solutions |
-| Verint Systems | - | Intelligence & Surveillance | Communications intelligence technologies |
-| Comverse Technology | - | Telecommunications | Telecommunications infrastructure solutions |
-| AudioCodes | - | Voice Networking | Voice networking equipment |
-| Gilat Satellite Networks | - | Satellite Communications | Satellite communications provider |
-| EZchip (Mellanox/NVIDIA) | - | Networking Hardware | Network processor technology |
-| Imperva | - | Data Security | Web and data security solutions |
-| Cellebrite | - | Digital Forensics | Mobile device forensic technology |
-| NSO Group | Niv Karmi, Shalev Hulio, Omri Lavie | Cyber Intelligence | Developer of Pegasus spyware |
-| Cybereason | Lior Div, Yossi Naar, Yonatan Striem-Amit | Cybersecurity | Threat detection and response platform |
-| Armis Security | Nadir Izrael, Yevgeny Dibrov | IoT Security | Internet of Things (IoT) security |
-| Guardicore | Pavel Gurvich, Ariel Zeitlin, Dror Sal'ee | Cloud Security | Acquired by Akamai |
-| Cyera | Yotam Segev, Tamar Bar-Ilan | Data Security | Cloud data protection platform |
-| Orca Security | Avi Shua | Cloud Security | Cloud-native security company |
-| Noname Security | Oz Golan, Shay Levi | API Security | API security platform |
-| Argus Cyber Security | Ofer Ben-Noon | Automotive Security | Connected vehicle cybersecurity |
-| Indegy | Barak Perelman et al. | Industrial Security | Industrial infrastructure security |
-| Aqua Security | Amir Jerbi | Container Security | Cloud-native and container security |
-| Sentra | Yoav Regev | Data Security | Cloud data security platform |
-| Zafran | Sanaz Yashar | Exposure Management | Cyber risk and exposure management |
-| Toka | Ehud Barak et al. | Cyber Operations | Device investigation and cyber operations technology |
-| Candiru | Unit 8200 alumni | Spyware | Firm associated with malware operations |
-| Black Cube | Unit 8200 alumni | Private Intelligence | Private-sector intelligence services |
-| Circles | NSO Group affiliate | Surveillance | Phone-based location tracking technology |
-| Axonius | Unit 8200 alumni | Asset Management | Cyber asset management platform |
-| Hunters | Unit 8200 alumni | Threat Detection | Security operations and threat detection |
-| XM Cyber | Unit 8200 alumni | Attack Path Analysis | Attack path validation platform |
-| Pentera | Unit 8200 alumni | Automated Pentesting | Automated penetration testing |
-| Rein Security | Matan Bar-Efrat, Netanel Rubin | Application Security | Application security platform |
-| Koi Security | Unit 8200 alumni | Supply Chain Security | Software supply chain security |
-| Lacoon Security | Unit 8200 alumni | Mobile Security | Mobile threat defense |
-| WireX Systems | Unit 8200 alumni | Network Forensics | Network forensic solutions |
-| LightCyber | Unit 8200 alumni | Behavioral Analytics | Acquired by Palo Alto Networks |
-| Dig Security | Unit 8200 alumni | Cloud Data Security | Acquired by Palo Alto Networks |
-| Talon Cybersecurity | Unit 8200 alumni | Browser Security | Acquired by Palo Alto Networks |
-| Secdo | Unit 8200 alumni | Endpoint Detection | Acquired by Palo Alto Networks |
-| Bridgecrew | Unit 8200 alumni | Cloud Security | Acquired by Palo Alto Networks |
-| Cyvera | IDF intelligence alumni | Endpoint Protection | Acquired by Palo Alto Networks |
-| Twistlock | IDF cyber alumni | Container Security | Acquired by Palo Alto Networks |
-| PureSec | IDF cyber alumni | Serverless Security | Acquired by Palo Alto Networks |
-| Laminar | Unit 8200 alumni | Data Security | Acquired by Rubrik |
-| Illusive Networks | Team8 / Unit 8200 | Deception Technology | Cyber deception platform |
-| Claroty | Team8 / Unit 8200 | Industrial Cybersecurity | ICS/OT security solutions |
-| Sygnia | Team8 / Unit 8200 | Incident Response | Cyber incident response services |
-| Hysolate | Team8 / Unit 8200 | Endpoint Isolation | Workspace isolation technology |
-| Au10tix | Ron Atzmon | Identity Verification | Digital identity verification services |
-| Carbyne911 | Unit 8200 alumni | Emergency Response Technology | Emergency call management systems |
-| Sanctum | Gili Ra'anan | Web Application Security | Web Application Firewall (WAF) platform |
-| BillGuard (Prosper) | Raphael Ouzan | Financial Security | Transaction monitoring and financial protection |
-| Metacafe | Eyal Herzog | Video Platform | Early online video platform |
-| Innoviz | - | LiDAR & Autonomous Vehicles | Autonomous vehicle sensor technology |
-| Intuition Robotics | Dor Skuler | Robotics | Companion robots for older adults |
-| Leadspace | - | Customer Data Platform | B2B customer data solutions |
-| Monday.com | Founders connected to the Unit 8200 ecosystem | Work Management | Team collaboration and work management platform |
-| Team8 | Nadav Zafrir et al. | Venture Studio | Startup incubator and venture builder |
-| Glilot Capital Partners | Kobi Samboursky | Venture Capital | Cybersecurity-focused venture investor |
-| Cyberstarts | Gili Ra'anan | Venture Capital | Cybersecurity startup investor |
-| Sequoia Capital (Israel) | Partners linked to the Israeli tech ecosystem | Venture Capital | Technology startup investments |
-| Greylock Partners (Israel) | Partners linked to the Israeli tech ecosystem | Venture Capital | Technology startup investments |
-| 8200 EISP | Unit 8200 Alumni Association | Accelerator | Startup accelerator program | 
+| [[Check Point Software]] | Gil Shwed, Marius Nacht | Cybersecurity | Pioneer of the commercial firewall |
+| [[Palo Alto Networks]] | Nir Zuk | Cybersecurity | One of the world's largest cybersecurity companies |
+| [[CyberArk]] | Udi Mokady | Identity Security | Privileged Access Management (PAM) |
+| [[Wiz]] | Assaf Rappaport, Ami Luttwak, Yinon Costica, Roy Reznik | Cloud Security | Acquired by Google |
+| [[SentinelOne]] | Tomer Weingarten, Almog Cohen | Endpoint Security | AI-driven security platform |
+| [[Waze]] | Uri Levine (co-founder) | Navigation | Acquired by Google |
+| [[Viber]] | Talmon Marco | Messaging | Instant messaging platform |
+| [[Wix]] | Avishai Abrahami | Web Platform | Website creation platform |
+| [[ICQ]] | Israeli founding team | Messaging | One of the first instant messaging applications |
+| [[Mobileye]] | Founded in Israel | Autonomous Vehicles | Autonomous driving technology |
+| [[NICE Systems]] | - | Analytics & Surveillance | Communications analytics solutions |
+| [[Verint Systems]] | - | Intelligence & Surveillance | Communications intelligence technologies |
+| [[Comverse Technology]] | - | Telecommunications | Telecommunications infrastructure solutions |
+| [[AudioCodes]] | - | Voice Networking | Voice networking equipment |
+| [[Gilat Satellite Networks]] | - | Satellite Communications | Satellite communications provider |
+| [[EZchip (Mellanox/NVIDIA)]] | - | Networking Hardware | Network processor technology |
+| [[Imperva]] | - | Data Security | Web and data security solutions |
+| [[Cellebrite]] | - | Digital Forensics | Mobile device forensic technology |
+| [[NSO Group]] | Niv Karmi, Shalev Hulio, Omri Lavie | Cyber Intelligence | Developer of Pegasus spyware |
+| [[Cybereason]] | Lior Div, Yossi Naar, Yonatan Striem-Amit | Cybersecurity | Threat detection and response platform |
+| [[Armis Security]] | Nadir Izrael, Yevgeny Dibrov | IoT Security | Internet of Things (IoT) security |
+| [[Guardicore]] | Pavel Gurvich, Ariel Zeitlin, Dror Sal'ee | Cloud Security | Acquired by Akamai |
+| [[Cyera]] | Yotam Segev, Tamar Bar-Ilan | Data Security | Cloud data protection platform |
+| [[Orca Security]] | Avi Shua | Cloud Security | Cloud-native security company |
+| [[Noname Security]] | Oz Golan, Shay Levi | API Security | API security platform |
+| [[Argus Cyber Security]] | Ofer Ben-Noon | Automotive Security | Connected vehicle cybersecurity |
+| [[Indegy]] | Barak Perelman et al. | Industrial Security | Industrial infrastructure security |
+| [[Aqua Security]] | Amir Jerbi | Container Security | Cloud-native and container security |
+| [[Sentra]] | Yoav Regev | Data Security | Cloud data security platform |
+| [[Zafran]] | Sanaz Yashar | Exposure Management | Cyber risk and exposure management |
+| [[Toka]] | Ehud Barak et al. | Cyber Operations | Device investigation and cyber operations technology |
+| [[Candiru]] | Unit 8200 alumni | Spyware | Firm associated with malware operations |
+| [[Black Cube]] | Unit 8200 alumni | Private Intelligence | Private-sector intelligence services |
+| [[Circles]] | NSO Group affiliate | Surveillance | Phone-based location tracking technology |
+| [[Axonius]] | Unit 8200 alumni | Asset Management | Cyber asset management platform |
+| [[Hunters]] | Unit 8200 alumni | Threat Detection | Security operations and threat detection |
+| [[XM Cyber]] | Unit 8200 alumni | Attack Path Analysis | Attack path validation platform |
+| [[Pentera]] | Unit 8200 alumni | Automated Pentesting | Automated penetration testing |
+| [[Rein Security]] | Matan Bar-Efrat, Netanel Rubin | Application Security | Application security platform |
+| [[Koi Security]] | Unit 8200 alumni | Supply Chain Security | Software supply chain security |
+| [[Lacoon Security]] | Unit 8200 alumni | Mobile Security | Mobile threat defense |
+| [[WireX Systems]] | Unit 8200 alumni | Network Forensics | Network forensic solutions |
+| [[LightCyber]] | Unit 8200 alumni | Behavioral Analytics | Acquired by Palo Alto Networks |
+| [[Dig Security]] | Unit 8200 alumni | Cloud Data Security | Acquired by Palo Alto Networks |
+| [[Talon Cybersecurity]] | Unit 8200 alumni | Browser Security | Acquired by Palo Alto Networks |
+| [[Secdo]] | Unit 8200 alumni | Endpoint Detection | Acquired by Palo Alto Networks |
+| [[Bridgecrew]] | Unit 8200 alumni | Cloud Security | Acquired by Palo Alto Networks |
+| [[Cyvera]] | IDF intelligence alumni | Endpoint Protection | Acquired by Palo Alto Networks |
+| [[Twistlock]] | IDF cyber alumni | Container Security | Acquired by Palo Alto Networks |
+| [[PureSec]] | IDF cyber alumni | Serverless Security | Acquired by Palo Alto Networks |
+| [[Laminar]] | Unit 8200 alumni | Data Security | Acquired by Rubrik |
+| [[Illusive Networks]] | Team8 / Unit 8200 | Deception Technology | Cyber deception platform |
+| [[Claroty]] | Team8 / Unit 8200 | Industrial Cybersecurity | ICS/OT security solutions |
+| [[Sygnia]] | Team8 / Unit 8200 | Incident Response | Cyber incident response services |
+| [[Hysolate]] | Team8 / Unit 8200 | Endpoint Isolation | Workspace isolation technology |
+| [[Au10tix]] | Ron Atzmon | Identity Verification | Digital identity verification services |
+| [[Carbyne911]] | Unit 8200 alumni | Emergency Response Technology | Emergency call management systems |
+| [[Sanctum]] | Gili Ra'anan | Web Application Security | Web Application Firewall (WAF) platform |
+| [[BillGuard (Prosper)]] | Raphael Ouzan | Financial Security | Transaction monitoring and financial protection |
+| [[Metacafe]] | Eyal Herzog | Video Platform | Early online video platform |
+| [[Innoviz]] | - | LiDAR & Autonomous Vehicles | Autonomous vehicle sensor technology |
+| [[Intuition Robotics]] | Dor Skuler | Robotics | Companion robots for older adults |
+| [[Leadspace]] | - | Customer Data Platform | B2B customer data solutions |
+| [[Monday.com]] | Founders connected to the Unit 8200 ecosystem | Work Management | Team collaboration and work management platform |
+| [[Team8]] | Nadav Zafrir et al. | Venture Studio | Startup incubator and venture builder |
+| [[Glilot]] Capital Partners | Kobi Samboursky | Venture Capital | Cybersecurity-focused venture investor |
+| [[Cyberstarts]] | Gili Ra'anan | Venture Capital | Cybersecurity startup investor |
+| [[Sequoia Capital (Israel)]] | Partners linked to the Israeli tech ecosystem | Venture Capital | Technology startup investments |
+| [[Greylock Partners (Israel)]] | Partners linked to the Israeli tech ecosystem | Venture Capital | Technology startup investments |
+| [[8200 EISP]] | Unit 8200 Alumni Association | Accelerator | Startup accelerator program | 
  
 ---
 *Here's a list of the Tech industry companies founded by, funded by, or ran by Unit 8200* graduates. Keep in mind, they're the equivalent of our NSA employees, gone private: 
