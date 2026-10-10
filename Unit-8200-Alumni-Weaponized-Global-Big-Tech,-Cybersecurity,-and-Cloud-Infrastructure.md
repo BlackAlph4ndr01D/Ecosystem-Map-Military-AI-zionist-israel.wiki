@@ -81,7 +81,7 @@ STEP 5: The technology (apps, software, etc.) then collects troves of data on U.
 | [[Leadspace]] | - | Customer Data Platform | B2B customer data solutions |
 | [[Monday.com]] | Founders connected to the Unit 8200 ecosystem | Work Management | Team collaboration and work management platform |
 | [[Team8]] | Nadav Zafrir et al. | Venture Studio | Startup incubator and venture builder |
-| [[Glilot]] Capital Partners | Kobi Samboursky | Venture Capital | Cybersecurity-focused venture investor |
+| [[Glilot Capital Partners]] | Kobi Samboursky | Venture Capital | Cybersecurity-focused venture investor |
 | [[Cyberstarts]] | Gili Ra'anan | Venture Capital | Cybersecurity startup investor |
 | [[Sequoia Capital (Israel)]] | Partners linked to the Israeli tech ecosystem | Venture Capital | Technology startup investments |
 | [[Greylock Partners (Israel)]] | Partners linked to the Israeli tech ecosystem | Venture Capital | Technology startup investments |
