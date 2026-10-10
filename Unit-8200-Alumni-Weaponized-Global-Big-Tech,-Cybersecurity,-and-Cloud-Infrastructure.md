@@ -231,4 +231,4 @@ STEP 5: The technology (apps, software, etc.) then collects troves of data on U.
 
 ### Meanwhile, companies not founded or owned by Unit 8200 alum but staffed with dozens of Unit 8200 alumni in key positions of cyber security include Microsoft, Google, Meta, Amazon, Nvidia, Intel, and Apple.
 
-## for guideline prompt [[Daftar Periksa Audit Perusahaan Alumni Unit 8200]]
+## for guideline prompt  [Daftar Periksa Audit Perusahaan Alumni Unit 8200](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Daftar-Periksa-Audit-Perusahaan-Alumni-Unit--8200)
