@@ -230,3 +230,5 @@ STEP 5: The technology (apps, software, etc.) then collects troves of data on U.
 [[8200 EISP]] — the official accelerator of the Unit 8200 Alumni Association; accepts 20 entrepreneurs per year; 75% of graduates lead active startups
 
 ### Meanwhile, companies not founded or owned by Unit 8200 alum but staffed with dozens of Unit 8200 alumni in key positions of cyber security include Microsoft, Google, Meta, Amazon, Nvidia, Intel, and Apple.
+
+## for guideline prompt [[Daftar Periksa Audit Perusahaan Alumni Unit 8200]]
