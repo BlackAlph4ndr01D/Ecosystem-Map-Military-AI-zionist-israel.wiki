@@ -1,4 +1,4 @@
-### Daftar Periksa Audit Perusahaan — Dokumen @LostMyHats_ [[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
+###  Daftar Periksa Audit Perusahaan — Dokumen source info dari akun [Xtwitter @LostMyHats_  tentang Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure](https://x.com/LostMyHats/status/2026787387360293066)
 
 **Tujuan:** mengurutkan ~70 perusahaan dalam dokumen @LostMyHats_ dari yang jejak militer-Israel-nya PALING terdokumentasi ke yang jejaknya lemah atau keliru, supaya urutan bertanya ke Grok/AI menghasilkan paling banyak fakta terverifikasi.
 
