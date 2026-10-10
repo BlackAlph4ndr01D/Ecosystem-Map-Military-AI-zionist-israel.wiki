@@ -62,5 +62,64 @@ Sumber: wawancara CTech/Calcalist dengan Weingarten; profil perusahaan; pemberit
 **Satu kalimat arsip**  
 SentinelOne is Israeli-born AI endpoint security at public-market scale — but unlike Check Point, Palo Alto, CyberArk, and Wiz, its founders are **not** Unit 8200 graduates; put it in the broader Israeli cyber cluster, not the 8200-founder column, unless new evidence changes that.
 
+#  ADDENDUM
+
+**SentinelOne — penentuan berbasis bukti (bukan asumsi)**
+
+---
+
+### 1. Apakah para pendiri berasal dari Unit 8200?
+
+| Klaim | Penilaian | Keyakinan | Sumber |
+|-------|-----------|-----------|--------|
+| Pendiri **bukan** alumni Unit 8200 | **Benar** | **Tinggi** | Wawancara Tomer Weingarten (CTech/Calcalist, 2021): secara eksplisit menolak label 8200; investor sering bertanya “8200 atau 81?” — jawabannya **tidak**; “We do not have the 8200’s frame of mind.” Pendiri: **Tomer Weingarten**, **Almog Cohen** (teman SD; Cohen pernah di **Check Point**), sering disebut juga **Ehud “Udi” Shamir**. |
+
+**Apa yang bisa mengubah penilaian:** dokumen dinas resmi, bio SEC/LinkedIn terverifikasi, atau wawancara di mana Weingarten/Cohen mengakui dinas 8200.
+
+**Catatan:** Beberapa situs sekunder menyamaratakan “Israeli cyber / 8200 network.” Itu **bertentangan** dengan pernyataan pendiri sendiri → diabaikan untuk klaim “pendiri = 8200.”
+
+---
+
+### 2. Kontrak pengadaan / dokumen pengadilan / investigasi: produk dipakai otoritas Israel (IDF, Unit 8200, Shin Bet, dll.)?
+
+| Klaim | Penilaian | Keyakinan | Sumber / temuan |
+|-------|-----------|-----------|-----------------|
+| Ada kontrak publik IDF / Unit 8200 / Shin Bet untuk SentinelOne sebagai alat **pengawasan atau penargetan** | **Tidak ada** dalam sumber terbuka yang diperiksa | **Tinggi** (untuk “tidak ditemukan”) | Pencarian kontrak, liputan investigatif, pengadilan: **tidak muncul** pengadaan militer/intelijen Israel untuk surveillance/targeting. |
+| Ada hubungan administratif dengan negara Israel | **Ya, terbatas** | **Tinggi** | Settlement pajak dengan **Israeli Tax Authority** (Sentinel Labs Israel Ltd., transfer pricing) — urusan fiskal, **bukan** kontrak senjata/pengawasan. |
+| Perusahaan Israel-founded + R&D Israel + penjualan komersial di Israel | **Ya** | **Tinggi** | Didirikan 2013 oleh entrepreneur Israel; kantor Tel Aviv; reseller/MSSP Israel menjual **endpoint security** ke perusahaan sipil. Produk = **EDR/XDR defensif** (proteksi endpoint), bukan intercept/SIGINT. |
+
+**Apa yang bisa mengubah penilaian:** tender Kementerian Pertahanan / IDF yang menyebut SentinelOne; dokumen pengadilan; investigasi (+972, Guardian, Haaretz, Amnesty) yang membuktikan deployment oleh intelijen Israel untuk surveillance populasi.
+
+---
+
+### 3. Bukti produk dipakai terhadap warga Palestina di Gaza atau Tepi Barat?
+
+| Klaim | Penilaian | Keyakinan |
+|-------|-----------|-----------|
+| SentinelOne dipakai untuk **pengawasan massal** atau **penargetan** warga Palestina di Gaza/Tepi Barat | **Tidak ada bukti** | **Tinggi** (untuk ketiadaan bukti terbuka) |
+
+Tidak ditemukan dalam liputan investigatif tentang Lavender, Gospel, Wolf Pack, Blue Wolf, mass call storage, atau checkpoint biometrics yang menamai **SentinelOne** sebagai sistem tersebut.
+
+Yang ada justru sebaliknya secara fungsi: SentinelOne Labs mempublikasikan analisis ancaman (mis. cluster “Gaza Cybergang”) — itu **threat intelligence defensif**, bukan operasi pengawasan IDF.
+
+**Apa yang bisa mengubah penilaian:** dokumen internal, kesaksian operator, atau investigasi yang mengaitkan agent/platform SentinelOne dengan database target atau intercept atas Palestina.
+
+---
+
+### 4. Ringkas penentuan
+
+| Pertanyaan | Jawaban tegas |
+|------------|----------------|
+| Pendiri dari Unit 8200? | **Tidak** (pernyataan pendiri sendiri). |
+| Kontrak IDF/8200 untuk pengawasan/penargetan? | **Tidak ditemukan**. |
+| Dipakai terhadap warga Palestina di Gaza/Tepi Barat untuk surveillance/targeting? | **Tidak ada bukti**. |
+| Keterkaitan yang **ada** | Perusahaan **Israel-founded**; R&D/talent Israel; penjualan **komersial** endpoint security di Israel; urusan pajak dengan otoritas Israel. Itu **bukan** bukti alat pengawasan militer atau targeting. |
+
+**Klasifikasi arsip:** Israeli-founded commercial **endpoint protection (EDR/XDR)** — **adjacent** ekosistem cyber Israel; **bukan** simpul 8200-founded; **bukan** vendor surveillance/targeting terdokumentasi terhadap Palestina.
+
+---
+
+**Satu kalimat:**  
+There is **no documented evidence** that SentinelOne’s founders came from Unit 8200, that the IDF/8200 procured it for surveillance or targeting, or that its product was used against Palestinians in Gaza or the West Bank; the documented links are Israeli founding, Israeli R&D/commercial sales, and tax matters—not military intelligence deployment.
 
 ## [[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
