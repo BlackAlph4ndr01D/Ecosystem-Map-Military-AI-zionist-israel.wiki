@@ -68,7 +68,7 @@ Sama seperti Cybereason: kaitan ke Palestina **bukan wajib** lewat fitur targeti
 **Satu kalimat:**  
 Armis is an Israeli asset-visibility cybersecurity firm founded by Unit 81 and Unit 8200 veterans (Defense Prize collaborators), sold to ServiceNow for ~$7.75B; the military-intelligence talent link is **documented**, and there is **no open evidence** the product was used to surveil or target Palestinians in Gaza or the West Bank.
 
-**Hubungan Armis Security dengan Unit 81**
+# Hubungan Armis Security dengan Unit 81 
 
 ---
 
