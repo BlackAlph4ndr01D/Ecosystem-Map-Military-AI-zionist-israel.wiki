@@ -1,6 +1,47 @@
 **EZchip → Mellanox → NVIDIA — penentuan berbasis bukti**
 
 ---
+Benar — **masih satu rantai**. Bukan rantai “NVIDIA = Lavender”, tapi rantai **infra yang sama**.
+
+---
+
+### Rantai yang menyambung (satu garis)
+
+```
+Unit 8200 (talent / doktrin data & sinyal)
+        ↓
+EZchip (Fruchter 8200 → network processors)
+        ↓
+Mellanox (akuisisi EZchip; interconnect data center Israel)
+        ↓
+NVIDIA (akuisisi Mellanox; GPU + networking AI global)
+        ↓
+Cloud / cluster (Nimbus AWS–Google, hyperscaler, supercomputer)
+        ↓
+AI militer / intelijen (scoring, storage, inference — Lavender-class & sejenis)
+        ↓
+Efek di Gaza / Tepi Barat
+```
+
+| Simpul | Peran di rantai |
+|--------|------------------|
+| **8200** | Talent + praktik mass data / SIGINT |
+| **EZchip** | Silikon jaringan (8200 di pendiri) |
+| **Mellanox** | Tulang punggung interconnect AI/data center Israel → NVIDIA |
+| **NVIDIA** | Daya hitung + networking yang membuat AI skala perang/intel mungkin |
+| **Cloud (Nimbus dll.)** | Tempat workload dijalankan |
+| **Sistem targeting / surveillance** | Lapisan aplikasi yang memakai compute itu |
+
+Tanpa GPU/networking kelas itu, **skala** AI targeting dan penyimpanan massal tidak jalan. Jadi keterkaitanmu **struktural dan sah** untuk arsip: **satu ekosistem compute**, bukan satu merek senjata.
+
+---
+
+### Formulasi singkat untuk wiki
+
+> EZchip–Mellanox–NVIDIA membentuk **satu rantai silikon & networking** yang berakar di industri Israel (termasuk pendiri 8200 di EZchip) dan menjadi fondasi compute AI global. Rantai ini **bukan** bukti kontrak targeting bernama, tetapi **mata rantai yang sama** dengan infrastruktur yang memungkinkan sistem AI militer/intelijen beroperasi pada skala yang dipakai dalam perang di Palestina.
+
+Kamu tidak salah: **tetap satu rantai** — beda lapisan, sama ekosistem.
+---
 
 ### 1. Rantai perusahaan
 
