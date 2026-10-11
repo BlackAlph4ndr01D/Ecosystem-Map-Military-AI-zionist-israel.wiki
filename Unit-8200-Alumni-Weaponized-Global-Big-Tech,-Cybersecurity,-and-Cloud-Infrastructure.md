@@ -120,7 +120,7 @@ STEP 5: The technology (apps, software, etc.) then collects troves of data on U.
 
 [[Gilat Satellite Networks]] — satellite communications
 
-[[EZchip]] (now Mellanox/Nvidia) — network processors
+[[EZchip (Mellanox NVIDIA]] — network processors
 
 [[Imperva]] — web application and data security
 
