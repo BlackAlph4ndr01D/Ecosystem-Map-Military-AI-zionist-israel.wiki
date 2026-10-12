@@ -1,6 +1,7 @@
+### Check Point menandai titik awal di mana logika itu menjadi industri — dan setiap sistem yang menentukan izin lewat di jaringan menjadi potensi chokepoint bagi digital resistance, tanpa harus menjadi senjata targeting kinetik.
 
-> **Kontrol akses** adalah benang merah dari SIGINT militer ke cyber komersial: keterampilan memutuskan “siapa boleh lewat” dipindah dari operasi intelijen ke produk firewall/identity yang dijual global. Check Point menandai titik awal di mana logika itu menjadi industri — dan setiap sistem yang menentukan izin lewat di jaringan menjadi potensi chokepoint bagi digital resistance, tanpa harus menjadi senjata targeting kinetik.
 
+  **Kontrol akses** adalah benang merah dari SIGINT militer ke cyber komersial: keterampilan memutuskan “siapa boleh lewat” dipindah dari operasi intelijen ke produk firewall/identity yang dijual global. 
 > Itu fokusnya: **bukan merek sebagai pembunuh**, melainkan **doktrin pintu** yang lahir di militer dan dijual ke seluruh dunia.
 
  
@@ -38,7 +39,7 @@ Sumber publik: profil Shwed/Check Point, pemberitaan leadership transition, lite
 | **A. Genealogi 8200** | **Terbukti** | Pendiri + CEO kini dari pipeline intelijen/siber IDF. 8200 = unit yang sama yang di laporan investigatif dikaitkan dengan SIGINT, surveillance massal, dan (di era Gaza) sistem AI targeting seperti Lavender/Gospel — *unit*, bukan produk Check Point. |
 | **B. Kontrak IDF bernama untuk senjata/AI targeting** | **Tidak teridentifikasi di audit publik yang ketat** | Open-source complicity audits (mis. OpenIntel): tidak menemukan kontrak bernama Check Point ↔ IMOD/IDF/Shin Bet/Mossad untuk sistem lethal; tidak masuk database OHCHR settlement business / Who Profits sebagai operator di wilayah pendudukan. |
 | **C. Ekosistem & pertahanan siber nasional** | **Ada jejak struktural** | Keanggotaan/kolaborasi di konsorsium cyber pertahanan (mis. dengan pemain defense seperti IAI dalam kerangka national cyber offerings); leadership padat veteran 8200; sebagian karyawan kena panggilan cadangan pasca 7 Okt 2023 (pernyataan earnings). Itu **integrasi ekosistem keamanan negara** . |
-| **D. “Check Point = alat genosida AI di Gaza”** | **masih perlu di invetagiasi lebih lanjut** | Masih perlu didalami  pembuktian publik setara bahwa firewall/cloud security Check Point = mesin scoring target sipil di Gaza. Yang sah: perusahaan adalah **simpul besar pipeline 8200 → industri cyber global**, sementara 8200 sendiri berperan di rantai intel/AI militer. |
+| **D. “Check Point = alat genosida AI di Gaza”** | **masih perlu di invetagiasi lebih lanjut** | Masih perlu didalami  pembuktian publik setara bahwa firewall/cloud security Check Point = mesin scoring target sipil di Gaza. Yang sah: perusahaan adalah **simpul besar pipeline 8200 → industri cyber global**, sementara 8200 sendiri berperan di rantai intel/AI militer (SIGINT). |
 
 ---
 
