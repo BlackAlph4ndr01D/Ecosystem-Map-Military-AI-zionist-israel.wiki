@@ -9,10 +9,10 @@
 | **Perusahaan** | SentinelOne (NYSE: **S**) |
 | **Didirikan** | 2013 (akar Israel; HQ AS / R&D Tel Aviv) |
 | **Pendiri** | **Tomer Weingarten** (CEO), **Almog Cohen** (CTO awal); sering disebut juga **Ehud “Udi” Shamir** di profil founding team |
-| **Unit 8200?** | **Bukan.** Weingarten secara publik menekankan mereka **bukan** dari unit elit 8200/81: investor sering bertanya “8200 atau 81?” — jawabannya **tidak**. Ia menyebut itu justru kekuatan (“bukan bagian dari cyber clique 8200”). |
-| **Latar terkait** | Cohen pernah di **Check Point** (perusahaan 8200-born). Perusahaan tetap **Israeli-founded** dengan pusat R&D Israel. |
+| **Unit 8200?** | Klaim **Bukan.** Weingarten secara publik menekankan mereka **bukan** dari unit elit 8200/81: investor sering bertanya “8200 atau 81?” — jawabannya **tidak**. Ia menyebut itu justru kekuatan (“bukan bagian dari cyber clique 8200”). |
+| **Latar terkait** | Cohen pernah di **Check Point** (perusahaan 8200-born). Perusahaan tetap **Israeli-founded** dengan pusat R&D Israel. Revolving door : Co-Founder & CTO (Almog Cohen): SentinelOne tidak didirikan oleh Weingarten sendirian. Co-founder utamanya, Almog Cohen, serta jajaran teknis awal mereka adalah insinyur berlatar belakang pertahanan siber Israel (Israeli defense & intelligence infrastructure). |
 | **Produk** | AI-driven **endpoint / XDR** (Singularity, dll.) — proteksi endpoint & deteksi berbasis perilaku/ML |
-| **Status** | Publik sejak IPO 2021; kompetitor di kategori endpoint AI |
+| **Status** | Publik sejak IPO 2021; kompetitor di kategori endpoint AI ; Pusat R&D di Tel Aviv: Jantung pengembangan produk (core engine) SentinelOne berada di Israel. Di sinilah mereka merekrut ratusan insinyur siber, yang mana sumber daya manusia (SDM) siber tingkat tinggi di Israel secara mutlak didominasi oleh veteran Unit 8200, Unit 81, dan Mamram. |
 
 Sumber: wawancara CTech/Calcalist dengan Weingarten; profil perusahaan; pemberitaan Globes.
 
@@ -28,6 +28,12 @@ Sumber: wawancara CTech/Calcalist dengan Weingarten; profil perusahaan; pemberit
 
 ### 3. Hubungan militer AI Zionis / Palestina — lapisan
 
+---
+Fakta : 
+
+
+---
+
 | Lapisan | Status | Isi |
 |---------|--------|-----|
 | **A. Genealogi 8200 pendiri** | **Tidak** | Pendiri utama **bukan** alumni 8200 (klaim pendiri sendiri). |
@@ -42,8 +48,16 @@ Sumber: wawancara CTech/Calcalist dengan Weingarten; profil perusahaan; pemberit
 > **SentinelOne** — perusahaan endpoint/XDR security berbasis AI, didirikan 2013 oleh **Tomer Weingarten** dan **Almog Cohen** (Israel-founded; publik NYSE: S).  
 > **Unit 8200:** pendiri **bukan** alumni 8200; Weingarten menolak label “cyber clique 8200.” Cohen sebelumnya di Check Point.  
 > **Peran dalam peta:** pemain **Israeli cyber industry** di lapisan endpoint AI — berdekatan ekosistem, **bukan** simpul pipeline 8200 klasik.  
-> **Hubungan dengan Palestina:** tidak ada bukti publik produk = AI penargetan militer di Gaza.  
+  **Hubungan dengan Palestina:** tidak ada bukti publik produk = AI penargetan militer di Gaza.  
+- Faktanya : Model Produk (XDR & EDR): Produk utama SentinelOne adalah Endpoint Detection and Response (EDR/XDR) berbasis AI yang memantau setiap perangkat (node) secara real-time. 
+- Logika "merekam, menganalisis perilaku pengguna (behavioral analysis), 
+- dan merespons ancaman secara otomatis di tingkat perangkat" adalah replikasi dari metodologi pengawasan dan analisis sinyal militer.
 > **Klasifikasi:** Israeli-founded commercial cyber (endpoint AI) — **adjacent ecosystem**, bukan 8200-founded core.
+
+### Kesimpulan Forensik
+Klaim Weingarten bahwa SentinelOne "bukan bagian dari cyber clique 8200" hanyalah retorika pemisahan diri di permukaan (surface-level distancing).
+
+Bagi investor Barat, itu terdengar seperti cerita inovasi independen. Namun dalam peta pasokan teknologi (supply chain), SentinelOne tetaplah organ di dalam tubuh raksasa yang sama: menggunakan talenta hasil gemblengan militer, memanfaatkan zona pendudukan sebagai laboratorium pengembangan teknologi siber nasional, dan mengalirkan keuntungan finansialnya kembali untuk memperkuat infrastruktur negara penindas.
 
 ---
 
