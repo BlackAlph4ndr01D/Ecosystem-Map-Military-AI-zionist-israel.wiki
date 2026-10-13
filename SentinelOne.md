@@ -30,6 +30,14 @@ Sumber: wawancara CTech/Calcalist dengan Weingarten; profil perusahaan; pemberit
 
 ---
 Fakta : 
+Berikut adalah fakta-fakta kunci yang mereka tutupi melalui klaim "bukan klaster 8200/81":
+
+* **Pembelian Talenta Militarisir:** Meskipun pendirinya bukan alumni 8200, pusat R&D SentinelOne di Tel Aviv mempekerjakan dan bergantung pada veteran Unit 8200, 81, dan Mamram sebagai insinyur inti—karena tidak ada pasokan talenta siber kelas atas di Israel yang lepas dari rahim militer.
+* **Akuisisi Ekosistem Intelijen:** SentinelOne secara aktif mencaplok *startup* yang didirikan alumni 8200 (seperti akuisisi *PingSafe* dan *Attivo Networks*) untuk membangun arsitektur produknya.
+* **Mesin Devisa Negara Perang:** Statusnya sebagai raksasa publik bernilai miliaran dolar tetap menjadikan SentinelOne penyumbang pajak masif dan penopang ekonomi utama bagi mesin militer Israel.
+* **Arsitektur Pengawasan Total:** Logika produk *Extended Detection & Response* (XDR) mereka—analisis perilaku pengguna dan pemantauan perangkat tanpa henti—menggunakan doktrin pengawasan massal yang sama.
+
+> **Kesimpulan:** Mengaku bukan alumni Unit 8200 hanyalah taktik humas (*PR spin*) untuk memoles citra di pasar Barat, sementara jantung operasional, pasokan talenta, dan dampak ekonominya tetap menyatu 100% dalam rantai pasok siber-militer Israel.
 
 
 ---
