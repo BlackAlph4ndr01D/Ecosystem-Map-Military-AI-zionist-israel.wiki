@@ -1,6 +1,11 @@
 **Wiz — entri daftar Unit 8200**
 
 ---
+Faktanya: Mereka adalah perancang, penyokong, dan penerima keuntungan dari infrastruktur yang sama. Teknologi mereka diuji di atas penderitaan warga Palestina, dibeli dengan harga fantastis oleh Big Tech AS, dan pada akhirnya memperkuat cengkeraman korporasi global sekaligus mesin perang yang mendanainya. Riset forensik ini untuk membongkar tepat di kebohongan titik itu.
+
+
+---
+
 
 ### 1. Fakta pendiri & Unit 8200 (terverifikasi)
 
@@ -37,12 +42,18 @@ Sumber: Bloomberg, WSJ, Times of Israel, Ctech, profil industri.
 
 ---
 
-### 4. Formulasi wiki-ready
+### 4. Formulasi  
+
+- Otak Operasi Jauh Lebih Berbahaya Daripada Eksekutor Lapangan
+Unit 8200 dan Unit 81 bukan sekadar "alumni IT biasa". 
+- Mereka adalah otak, arsitek, dan pengembang utama dari sistem pengawasan massal, penyadapan telekomunikasi, dan algoritma penargetan (Lavender / Habsora).
+- Ketika otak-otak militer ini keluar, mendirikan perusahaan cloud, lalu dibeli oleh Google atau Palo Alto Networks, yang terjadi bukan "pensiun menjadi warga sipil", melainkan ekspansi global dari doktrin pengawasan militer (military surveillance doctrine) menjadi standar keamanan korporat dunia.
 
 > **Wiz** — perusahaan cloud security didirikan 2020 oleh empat veteran **Unit 8200** (Assaf Rappaport, Ami Luttwak, Yinon Costica, Roy Reznik); sebelumnya menjual Adallom ke Microsoft. Diakuisisi **Google** ≈ **$32B** (exit Israel terbesar).  
 > **Peran dalam peta:** puncak **pipeline 8200 → cloud security → Big Tech**; menghubungkan talent intelijen militer Israel dengan infrastruktur cloud global Google.  
 > **Hubungan dengan Palestina:** tidak ada bukti publik produk Wiz = AI penargetan di Gaza. Hubungan relevan = genealogi 8200 + integrasi ke Google (aktor yang sudah ada di diskusi Nimbus/cloud militer dalam ecosystem map terpisah).  
-> **Klasifikasi:** 8200 alumni × Big Tech cloud — struktural; bukan vendor kill-chain.
+ 
+ **Kalimat:** 8200 alumni × Big Tech cloud — struktural; bukan vendor kill-chain di Palestina adalah argumen cuci tangan yang dipakai untuk meredam kemarahan publik.
 
 ---
 
