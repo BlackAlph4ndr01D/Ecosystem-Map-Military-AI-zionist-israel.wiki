@@ -1,7 +1,7 @@
 **Viber — entri daftar**
 
 ---
-
+## "Viber didirikan oleh alumni militer IDF (mantan CIO Komando Pusat/Pikud Merkaz). Penegasan bahwa Viber 'bukan dikembangkan oleh Unit 8200' adalah diferensiasi cabang militer semata, sebab Komando Pusat IDF adalah organ utama yang mengelola pengawasan dan komunikasi militer di wilayah pendudukan Tepi Barat."
 ### 1. Fakta pendiri & latar militer
 
 
