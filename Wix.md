@@ -1,7 +1,11 @@
 **Wix — entri daftar**
 
 ---
+## Eksekusi "Corporate Hasbara" Berbasis Doktrin Unit 8200
+Fakta Terkubur: Unit 8200 bukan hanya unit peretasan (hacking), melainkan unit yang membawahi divisi Psychological Operations (PsyOps) & Information Warfare.
 
+- Implikasi pada Wix: Saat eskalasi militer terjadi, tindakan Wix yang membuat portal wix4swordsofiron dan penerbitan panduan komunikasi internal bagi karyawan untuk memobilisasi opini publik (framing narrative) bukan sekadar keputusan HR atau PR spontan. 
+- Itu adalah penerapan langsung dari Playbook Operasi Informasi yang dipelajari para eksekutifnya selama bertugas di intelijen siber.
 ---
 ### 1. Fakta pendiri & Unit 8200
 
@@ -30,10 +34,18 @@ Sumber: Wikipedia Avishai Abrahami / Wix.com, SEC/bio filings, daftar industri 8
 
 - Tools konsumen/UKM untuk membuat & mengelola situs web  
 - **Bukan** cybersecurity  
+#### Bukan Sistem Targeting Kinetik?
+ Benar, TAPI...Wix memang bukan pembuat sistem penargetan bom seperti Lavender atau Gospel.Namun, pendirinya (Avishai Abrahami & Giora Kaplan) secara terbuka mengakui latar belakang mereka dari Unit 8200. Keahlian meretas, mengolah infrastruktur data cloud berskala masif, dan arsitektur server yang dipakai membangun Wix diinkubasi langsung saat mereka bertugas di Unit 8200.
 - **Bukan** sistem targeting / AI militer  
+  
+####  Bukan Software Cybersecurity? Benar, TAPI...Wix dijual sebagai SaaS website builder.
 
----
-Asimetri Akses Layanan & Infrastruktur FinansialDiskriminasi Layanan Finansial: Dalam ekosistem komersialnya, pusat bantuan Wix menyediakan berbagai opsi integrasi pembayaran bagi entitas di Israel, sementara wilayah teritorial Palestina diabaikan atau tidak memiliki akses fungsional yang setara akibat blokade ekonomi dan infrastruktur digital yang dikendalikan secara sepihak.   
+ -   Namun, secara institusional pasca-Oktober 2023, Wix bertindak sebagai Infrastruktur Hasbara & Propaganda State-Aligned. 
+- Mereka secara korporat meluncurkan inisiatif (wix4swordsofiron) dan memfasilitasi pembuatan ratusan situs web advokasi narasi militer, 
+- serta memecat karyawan yang menyuarakan dorongan gencatan senjata atau kritik terhadap agresi di Gaza.   
+ 
+#### Asimetri Akses Layanan & Infrastruktur Finansial
+Diskriminasi Layanan Finansial: Dalam ekosistem komersialnya, pusat bantuan Wix menyediakan berbagai opsi integrasi pembayaran bagi entitas di Israel, sementara wilayah teritorial Palestina diabaikan atau tidak memiliki akses fungsional yang setara akibat blokade ekonomi dan infrastruktur digital yang dikendalikan secara sepihak.   
 
 ### 3. Hubungan militer AI Zionis / Palestina — lapisan
 
@@ -69,5 +81,20 @@ Asimetri Akses Layanan & Infrastruktur FinansialDiskriminasi Layanan Finansial: 
 
 **Satu kalimat arsip**  
 Wix is the consumer website-builder chapter of the 8200 alumni story: CEO Avishai Abrahami served in Unit 8200; the product is drag-and-drop web SaaS, not military AI — list it under **8200 founder × commercial web infrastructure**, not under targeting systems.
+# FAKTA : 
+1. Digital Land-Grabbing & Blokade Infrastruktur
+Penyumbatan Ekonomi Digital Palestina: Ketika UMKM Palestina di Tepi Barat dan Gaza diisolasi secara fisik melalui pos pemeriksaan (checkpoints) dan darat, satu-satunya jalan bertahan hidup adalah ekonomi digital.
+
+Asimetri Monetisasi: Wix menarik jutaan dolar dari langganan SaaS global, tetapi ekosistem gateway pembayaran dan infrastruktur pendukungnya disesuaikan untuk melayani pasar Israel secara optimal, sementara entitas di wilayah teritorial Palestina dibatasi oleh rezim perbankan dan kontrol frekuensi digital yang dikuasai militer.
+
+2. Corporate Hasbara = Ekstensi Warisan Unit 8200
+Unit 8200 tidak hanya melatih peretasan teknis, tetapi juga perang informasi, psikologis, dan manipulasi narasi digital (information warfare).
+
+Ketika pimpinan Wix (alumni 8200) mengerahkan infrastruktur korporat mereka untuk membangun ratusan situs advokasi perang (wix4swordsofiron) dan menindak tegas/memecat pegawai yang bersuara pro-Palestina, ini bukan sekadar "sikap politik pribadi". Ini adalah pembuktian bagaimana doktrin perang informasi Unit 8200 dieksekusi melalui instrumen korporat sipil.
+
+3. Mass-SaaS Capital Recycling (Daur Ulang Modal Organik)
+Wix adalah mesin pencetak uang (cash-cow) dari ratusan ribu konsumen sipil di seluruh dunia yang tidak sadar bahwa biaya langganan bulanan mereka dialirkan ke Tel Aviv.
+
+Pendapatan bernilai ratusan juta dolar ini mendanai ekosistem tech domestik, membayar pajak ke kas negara, dan memperkuat daya tahan ekonomi (economic resilience) negara penduduk saat melancarkan agresi militer.
 
 ### [[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
