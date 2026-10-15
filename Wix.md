@@ -2,6 +2,7 @@
 
 ---
 
+---
 ### 1. Fakta pendiri & Unit 8200
 
 | Item | Detail |
@@ -9,11 +10,19 @@
 | **Perusahaan** | Wix.com Ltd. (Nasdaq: **WIX**) |
 | **Didirikan** | 2006, Tel Aviv |
 | **Pendiri** | **Avishai Abrahami** (CEO), **Nadav Abrahami**, **Giora Kaplan** |
-| **Unit 8200** | **Avishai Abrahami** — dinas di **Unit 8200** (sumber: Wikipedia & profil industri; ~1990–1992) |
+| **Unit 8200** | **Avishai Abrahami** —  secara langsung merupakan alumni Unit 8200 (divisi siber dan intelijen sinyal IDF) (sumber: Wikipedia & profil industri; ~1990–1992) |
 | **Produk** | Platform **SaaS pembuat website** (drag-and-drop, hosting, tools bisnis online) |
 | **Status** | Publik; salah satu website builder terbesar global; HQ Israel |
 
+Keterlibatan Langsung dalam Propaganda & Narasi Militer (Hasbara Infrastructure)Wix bukan sekadar platform pembuat situs web sipil yang netral secara politik. Pasca eskalasi konflik, perusahaan ini menunjukkan integrasi struktural dengan narasi resmi negara:  
+-  Inisiatif "Stand with Israel" & Advocacy Websites: Wix secara korporat meluncurkan aplikasi khusus dan inisiatif wix4swordsofiron.com yang memfasilitasi dan membangun lebih dari 180 situs web advokasi perang untuk mendukung narasi militer Israel.  
+-  Sensor Internal & Pemecatan Karyawan: Wix secara aktif melakukan penertiban pandangan pekerjanya. 
+- Kasus pemecatan kontroversial terhadap karyawan di kantor cabang Dublin (Courtney Carey) karena mengkritik agresi militer di Gaza membuktikan bagaimana ruang kerja korporat ini dikoordinasikan untuk menegakkan compliance terhadap narasi negara.   
+- Kanal Internal Hasbara: Laporan internal (kebocoran kanal Slack perusahaan) menunjukkan adanya arahan korporat bagi karyawan untuk mengarahkan opini publik dan menekankan narasi perbedaan nilai kemanusiaan ("unlike the Gazans, we look and live like Europeans or Americans").   
+
 Sumber: Wikipedia Avishai Abrahami / Wix.com, SEC/bio filings, daftar industri 8200.
+
+
 
 ---
 
@@ -24,6 +33,7 @@ Sumber: Wikipedia Avishai Abrahami / Wix.com, SEC/bio filings, daftar industri 8
 - **Bukan** sistem targeting / AI militer  
 
 ---
+Asimetri Akses Layanan & Infrastruktur FinansialDiskriminasi Layanan Finansial: Dalam ekosistem komersialnya, pusat bantuan Wix menyediakan berbagai opsi integrasi pembayaran bagi entitas di Israel, sementara wilayah teritorial Palestina diabaikan atau tidak memiliki akses fungsional yang setara akibat blokade ekonomi dan infrastruktur digital yang dikendalikan secara sepihak.   
 
 ### 3. Hubungan militer AI Zionis / Palestina — lapisan
 
