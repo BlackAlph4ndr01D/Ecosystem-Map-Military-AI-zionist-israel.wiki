@@ -144,4 +144,5 @@ Dengan tuntasnya akuisisi raksasa **Palo Alto Networks terhadap CyberArk senilai
 
 Inilah seluruh mata rantai tertutupnya: **Teknologi diuji di zona pendudukan ➡️ dikomersialkan oleh para veteran intelijen ➡️ dibeli dan dikonsolidasikan oleh raksasa siber global ➡️ menghasilkan laba raksasa dan legitimasi internasional ➡️ dan dananya kembali memperkuat infrastruktur negara yang menjalankan pendudukan.**
 
-[[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
+ 
+# [Wiz](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Wiz)
