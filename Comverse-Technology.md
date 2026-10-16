@@ -136,4 +136,4 @@ Tanpa sistem seperti AudioDisk, intercept hanya “didengar sekali”; dengan re
 AudioDisk’s role in tracking is **communications tracking through retained intercepts**—record the tap, store it, search it, replay it—so intelligence and police can follow what was said and by which lines over time, not a modern endpoint locator or AI kill-chain selector.
  
 
-## [[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
+##   [AudioCodes](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/AudioCodes)  
