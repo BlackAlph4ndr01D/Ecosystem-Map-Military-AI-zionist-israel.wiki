@@ -122,4 +122,4 @@ Jadi “hubungan ke Palestina” di sini =
 
 > Membawa “cara berpikir” siber militer ke produk komersial berarti mengimpor asumsi, metrik, dan arsitektur kontrol dari operasi intelijen/konflik (termasuk konteks Palestina sebagai medan praktik) ke perangkat lunak sipil — sehingga kaitan ke Palestina bisa lewat **pembentukan kemampuan dan normalisasi logika pengawasan**, bukan hanya lewat fitur penargetan langsung.
 
-## [[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
+##  [Armis Security](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Armis-Security) 
