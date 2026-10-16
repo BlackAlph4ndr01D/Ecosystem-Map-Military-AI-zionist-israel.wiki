@@ -1,7 +1,8 @@
-**Verint Systems — bedah struktural & taktis**
+**Verint Systems — Verint dikenal sebagai salah satu perusahaan yang menyediakan solusi signals intelligence (SIGINT)**
 
+ 
+Verint bukan "mesin penembak", melainkan "mesin penyadap & pemeta jaringan". Walaupun tidak menarik picu bom di Gaza secara langsung, teknologi interception mereka merupakan bagian dari arsitektur intelijen siber yang memfasilitasi pengawasan populasi secara masif.
 ---
-
 ### 1. Akar: cabang “communications interception” dari pohon Comverse
 
 Verint **bukan** startup netral yang kebetulan jual analytics. Ia lahir dari **Comverse Technology** (Israel-rooted telecom/messaging) sebagai lini yang menggabungkan:
@@ -12,7 +13,7 @@ Verint **bukan** startup netral yang kebetulan jual analytics. Ia lahir dari **C
 
 Nama awal: **Comverse Infosys** → **Verint Systems** (2002). CEO panjang **Dan Bodner**: Technion, dinas **IDF (engineering)**, lalu Comverse termasuk **Comverse Government Systems** (solusi intelijen pemerintah).
 
-Jejak lebih dalam di sejarah Comverse/Efrat: teknologi rekaman digital suara yang sejak 1980-an sudah dijual ke **Unit 8200** (AudioDisk / sistem rekaman intelijen) sebelum dikomersialkan luas ke pemerintah & polisi. Itu **satu kontinuum**: SIGINT recording → produk intercept → branding “actionable intelligence” / CX.
+### Jejak lebih dalam di sejarah Comverse/Efrat: teknologi rekaman digital suara yang sejak 1980-an sudah dijual ke **Unit 8200** (AudioDisk / sistem rekaman intelijen) sebelum dikomersialkan luas ke pemerintah & polisi. Itu **satu kontinuum**: SIGINT recording → produk intercept → branding “actionable intelligence” / CX.
 
 | Fase | Fungsi |
 |------|--------|
@@ -72,10 +73,11 @@ Jangan samakan Verint dengan **NSO (implant endpoint)** atau **Lavender (scoring
 
 ### 5. Formulasi wiki-ready
 
-> **Verint Systems** — lahir dari **Comverse** (Israel telecom/intel stack) sebagai lini rekaman & **communications interception**; dipimpin lama oleh Dan Bodner (IDF engineering → Comverse Government Systems).  
-> **Fungsi taktis:** capture & analisis komunikasi massal (suara/data) untuk pemerintah, polisi, dan enterprise — dual-use klasik.  
-> **Hubungan Palestina:** tidak terbukti sebagai vendor AI targeting kinetik di Gaza; **terbukti** sebagai bagian industri intercept Israel yang mengekspor kemampuan sejenis ke negara lain, dan struktural sejalan dengan doktrin pengawasan komunikasi yang dipakai atas populasi Palestina.  
-> **Klasifikasi:** Comverse/8200-adjacent **comms intercept & analytics** — sejajar NICE; di bawah lapisan surveillance industri, di atas lapisan consumer CX branding.
+-  **Verint Systems** — lahir dari **Comverse** (Israel telecom/intel stack) sebagai lini rekaman & **communications interception**; dipimpin lama oleh Dan Bodner (IDF engineering → Comverse Government Systems).  
+-  **Fungsi taktis:** capture & analisis komunikasi massal (suara/data) untuk pemerintah, polisi, dan enterprise — dual-use klasik.  
+- **Hubungan Palestina:** tidak terbukti sebagai vendor AI targeting kinetik di Gaza;
+-  **terbukti** sebagai bagian industri intercept Israel yang mengekspor kemampuan sejenis ke negara lain, dan struktural sejalan dengan doktrin pengawasan komunikasi yang dipakai atas populasi Palestina.  
+- **Klasifikasi:** Comverse/8200-adjacent **comms intercept & analytics** — sejajar NICE; di bawah lapisan surveillance industri, di atas lapisan consumer CX branding.
 
 ---
 
