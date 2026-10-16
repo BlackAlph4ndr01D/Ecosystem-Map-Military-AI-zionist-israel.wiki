@@ -149,4 +149,4 @@ Metode Operasional: Kapasitas mengelola trafik komunikasi massa di wilayah pendu
 
 ## Dual-Use Technology: Pengalaman membangun arsitektur komunikasi militer di bawah Pikud Merkaz langsung ditransfer menjadi produk komersial mass messaging (Viber).
 
-### [[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
+##  [[Wix]]
