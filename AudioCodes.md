@@ -61,4 +61,4 @@ Tidak muncul dalam investigasi Lavender, Gospel, Wolf Pack, mass call intercept,
 AudioCodes is an Israeli VoIP/unified-communications vendor (Technion/DSP lineage, not documented Unit 8200 founders); there is **no open evidence** of IDF/8200 procurement for surveillance or targeting, nor of use against Palestinians in Gaza or the West Bank—only commercial voice infrastructure and generic government/regulated-sector product positioning.
 
 
-## [[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
+##  [Gilat Satellite Networks](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Gilat-Satellite-Networks)
