@@ -128,4 +128,4 @@ Jadi kritiknya bukan “Check Point = Lavender”, melainkan:
 ✅ Hubungan struktural dengan mesin intel/siber negara — **ya**  
  
 
-[[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
+# [[Palo Alto Networks]] 
