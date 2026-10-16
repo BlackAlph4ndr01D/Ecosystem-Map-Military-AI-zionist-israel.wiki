@@ -139,4 +139,6 @@ Palo Alto Networks is the scale end of the same conveyor that produced Check Poi
 |------------|----------------|-------|------------------|
 | **Palo Alto Networks** | Nir Zuk (8200; ex-Check Point) | Next-gen firewall; cyber publik terbesar | Pipeline 8200 + ekosistem cyber Israel–AS; bukan vendor AI targeting terdokumentasi |
 
-[[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
+ 
+
+# [CyberArk](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/CyberArk)
