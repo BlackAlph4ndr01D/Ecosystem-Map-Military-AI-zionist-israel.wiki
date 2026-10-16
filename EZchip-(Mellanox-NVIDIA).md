@@ -100,4 +100,4 @@ EZchip ≠ NICE/Verint/AudioDisk (rekam komunikasi). EZchip ≠ Lavender (scorin
 **Satu kalimat:**  
 EZchip was an Israeli network-processor company co-founded by Unit 8200 veteran Eli Fruchter, absorbed into Mellanox then NVIDIA; there is **documented 8200 founder lineage** and **no open evidence** that its chips were procured or used as surveillance/targeting tools against Palestinians in Gaza or the West Bank.
 
-## [[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
+##  [Imperva](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Imperva)  
