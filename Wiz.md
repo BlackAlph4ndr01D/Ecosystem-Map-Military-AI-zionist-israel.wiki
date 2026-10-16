@@ -72,4 +72,4 @@ Unit 8200 dan Unit 81 bukan sekadar "alumni IT biasa".
 Wiz is the cloud-era crown of the Unit 8200 conveyor: four intelligence-unit veterans, one prior Microsoft exit, then the largest Israeli tech sale ever — into Google — commercial cloud security built on the same talent pipeline, not a published Gaza targeting system.
 
 
-## [[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
+## [[SentinelOne]]
