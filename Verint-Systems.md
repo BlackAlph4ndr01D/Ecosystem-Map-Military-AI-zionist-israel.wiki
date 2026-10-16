@@ -84,4 +84,4 @@ Jangan samakan Verint dengan **NSO (implant endpoint)** atau **Lavender (scoring
 **Satu kalimat arsip**  
 Verint is the intercept-and-analytics sibling of the same Israeli communications-intelligence industrial line as NICE: record and dissect mass communications for states and police, born next to Unit 8200’s recording doctrine, exported globally — structural cousin of occupation-era voice surveillance, not the named Gaza kill-chain algorithm.
 
-## [[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
+##  [Comverse Technology](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Comverse-Technology)  
