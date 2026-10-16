@@ -112,4 +112,4 @@ Produk Armis tetap **defensif** (cyber exposure management untuk enterprise/OT/I
 
 Kalau perlu, langkah berikutnya bisa bedah **Unit 81 vs 8200** dalam tabel singkat untuk wiki.
 
-## [[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
+## [Guardicore](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Guardicore) 
