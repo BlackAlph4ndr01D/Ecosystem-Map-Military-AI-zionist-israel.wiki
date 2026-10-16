@@ -86,7 +86,11 @@ Di Palestina, lapisan bawah (mass intercept + database komunikasi) sudah didokum
 
 ### 5. Satu paragraf taktis (siap arsip)
 
-NICE is not a neutral call-center vendor that happened to be Israeli. It is an early commercialisation of **IDF/8200-grade communication logging and analysis**: record everything, index it, search it, pattern it. That stack is the same functional class used in mass voice surveillance of Palestinians by military and security services. Documented defence ties (including C4I capture for Rafael) and placement in the Israeli surveillance-export ecosystem confirm the dual-use spine. What remains unproven in open sources is a named role for NICE software inside Gaza’s AI kill-chain (Lavender et al.). The correct structural claim is: **NICE is part of the industrial layer that turns signals-intelligence recording doctrine into global product — the same doctrine that underpins communications surveillance in the occupied territories — not that NICE is the algorithm that selects airstrike targets.**
+- NICE is not a neutral call-center vendor that happened to be Israeli. 
+- It is an early commercialisation of **IDF/8200-grade communication logging and analysis**: record everything, index it, search it, pattern it. 
+- That stack is the same functional class used in mass voice surveillance of Palestinians by military and security services. 
+- Documented defence ties (including C4I capture for Rafael) and placement in the Israeli surveillance-export ecosystem confirm the dual-use spine. What remains unproven in open sources is a named role for NICE software inside Gaza’s AI kill-chain (Lavender et al.). 
+- The correct structural claim is: **NICE is part of the industrial layer that turns signals-intelligence recording doctrine into global product — the same doctrine that underpins communications surveillance in the occupied territories — not that NICE is the algorithm that selects airstrike targets.**
 
 Next bisa dipetakan **NICE vs Verint vs Cognyte** dalam satu tabel fungsi (siapa rekam, siapa analisis, siapa jual ke polisi asing).?
 
