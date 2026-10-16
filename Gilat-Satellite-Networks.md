@@ -58,4 +58,4 @@ Tidak ditemukan investigasi yang menamai Gilat sebagai alat surveillance massal 
 **Satu kalimat:**  
 Gilat is an Israeli SATCOM/VSAT company founded by IDF veterans of a military satellite-communications project (not documented as Unit 8200); there **are** documented Israeli Ministry of Defense contracts for military SATCOM systems, and **no** open evidence that its products are used as population-surveillance or AI-targeting tools against Palestinians in Gaza or the West Bank.
 
-## [[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
+##  [EZchip (Mellanox NVIDIA)](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/EZchip-%28Mellanox-NVIDIA%29)  
