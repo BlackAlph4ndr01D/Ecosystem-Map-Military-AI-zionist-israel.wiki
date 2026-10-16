@@ -63,4 +63,4 @@ Ini **langsung** ke rantai pengawasan digital di zona pendudukan dan penahanan �
 Cellebrite is the leading Israeli phone-extraction forensics vendor (UFED): not founded as an 8200 startup but staffed from that talent pipeline and regulated as dual-use; there is **strong documented use by foreign security services against pro-Palestine activists** (Jordan/Citizen Lab) and **credible activist reporting of use on detained Palestinians’ phones**, placing it firmly on the occupation-era digital-control chain even without a public “Lavender-style” product name. 
 
 
-## [[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
+## [[NSO Group]]
