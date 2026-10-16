@@ -64,4 +64,4 @@ Thoma Bravo → Thales (defense conglomerate)
 **Satu kalimat:**  
 Imperva sits on the Unit 8200–Check Point founder line (Kramer) as an application/data security company now inside Thales; there is **documented 8200 founder linkage** and **no open evidence** it was used for surveillance or targeting of Palestinians in Gaza or the West Bank.
 
-## [[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
+## [[Cellebrite]]
