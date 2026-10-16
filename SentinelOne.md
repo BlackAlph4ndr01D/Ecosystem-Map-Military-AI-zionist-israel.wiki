@@ -237,4 +237,4 @@ Mereka secara tidak langsung mengakui bahwa teknologi-teknologi ini memang berfu
 
 Semua entitas ini—dari alumni Unit 8200/81/9900 hingga raksasa Big Tech yang mencaploknya—terikat dalam **satu ekosistem tertutup (*closed-loop system*)**.
 
-## [[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
+## [[Waze]]
