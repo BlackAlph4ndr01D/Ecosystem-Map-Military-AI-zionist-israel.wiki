@@ -98,4 +98,4 @@ Klaim :
 
 >> Klasifikasi: Academic CV → ADAS giant × Intel — ditempatkan di bawah kategori infrastruktur otonom dual-use, di luar kolom core military targeting AI.  
  
-### [[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
+##  [[NICE Systems]]
