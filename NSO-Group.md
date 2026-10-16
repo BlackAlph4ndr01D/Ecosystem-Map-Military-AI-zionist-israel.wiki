@@ -65,4 +65,4 @@ Di konteks Palestina: **spyware remote** atas civil society — pelengkap Celleb
 **Satu kalimat:**  
 NSO Group is the Israeli maker of Pegasus spyware, staffed heavily from the military-intelligence (including 8200) pipeline and licensed by Israel’s Defense Ministry; forensic investigations **confirmed Pegasus on phones of Palestinian human rights defenders**, placing NSO on the documented chain of digital repression targeting Palestinian civil society—not merely adjacent infrastructure.
 
-## [[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
+## [Cybereason](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Cybereason) 
