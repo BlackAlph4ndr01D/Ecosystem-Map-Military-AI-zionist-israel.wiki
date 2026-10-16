@@ -94,4 +94,4 @@ Di Palestina, lapisan bawah (mass intercept + database komunikasi) sudah didokum
 
 Next bisa dipetakan **NICE vs Verint vs Cognyte** dalam satu tabel fungsi (siapa rekam, siapa analisis, siapa jual ke polisi asing).?
 
-## [[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
+## [[Verint Systems]]
