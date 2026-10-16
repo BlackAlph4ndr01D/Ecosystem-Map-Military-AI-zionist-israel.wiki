@@ -97,4 +97,4 @@ Wix adalah mesin pencetak uang (cash-cow) dari ratusan ribu konsumen sipil di se
 
 Pendapatan bernilai ratusan juta dolar ini mendanai ekosistem tech domestik, membayar pajak ke kas negara, dan memperkuat daya tahan ekonomi (economic resilience) negara penduduk saat melancarkan agresi militer.
 
-### [[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
+#  [[ICQ]]
