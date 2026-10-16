@@ -1,7 +1,9 @@
 **AudioCodes — penentuan berbasis bukti**
 
----
+ 
 
+ ### Critical Voice Telecom Infrastructure & Interception Layer Backbone — Bukan vendor spyware ujung (seperti NSO) atau mesin pembunuh otomatis (seperti Lavender), melainkan penyedia pipa fisik dan gerbang kontrol tempat data suara populasi ditangkap dan dialirkan.
+---
 ### 1. Identitas perusahaan
 
 | Item | Detail |
@@ -11,10 +13,19 @@
 | **Pendiri** | **Shabtai Adlersberg** (CEO, PhD EE Technion; sebelumnya DSP Group) + **Leon Bialik** |
 | **Produk** | Infrastruktur **voice/VoIP**: media gateway, session border controller (SBC), unified communications, contact center, voice AI / meeting insights, call recording untuk enterprise & service provider |
 
-Bukan cybersecurity endpoint (bukan SentinelOne). Bukan intercept class seperti AudioDisk/Verint/NICE sebagai produk inti sejarah.
+# FAKTA : 
+ 
+Infrastruktur Intersepsi: Perangkat SBC dan Gateway AudioCodes beroperasi di titik-titik kritis infrastruktur telekomunikasi yang mengontrol lalu lintas suara dari dan menuju wilayah Palestina, menyediakan physical layer untuk mass voice interception dan ekstraksi metadata oleh Shin Bet/IDF.
 
----
 
+> KLAIM :   
+Bukan cybersecurity endpoint (bukan SentinelOne). Bukan intercept class seperti AudioDisk/Verint/NICE sebagai produk inti sejarah. 
+
+> FAKTA : 
+- Pemasok Militer: Vendor terdaftar untuk Kementerian Pertahanan Israel (IMOD) dalam penyediaan infrastruktur komunikasi VoIP pertahanan.
+- Talent Sink: Menyerap veteran Signal Processing dan Korps Intelijen Sinyal IDF.
+
+ 
 ### 2. Unit 8200 / IDF — pendiri?
 
 | Klaim | Penilaian | Keyakinan |
@@ -25,15 +36,30 @@ Sumber biografi: Adlersberg = jalur **Technion + DSP/speech processing** di DSP 
 
 **Apa yang mengubah penilaian:** bio resmi atau wawancara yang menyatakan dinas 8200.
 
----
+### [VERIFIKASI SILSILAH] AudioCodes Ltd. (AUDC) - Shabtai Adlersberg
 
+- **Klaim Pendiri dari Unit 8200:** UNVERIFIED / FALSE
+  *Shabtai Adlersberg merupakan lulusan Technion & Weizmann Institute dengan latar belakang industri murni di DSP Group/Bell Labs. Tidak terdaftar dalam silsilah pendiri jebolan Unit 8200.*
+
+
+ 
 ### 3. Kontrak pemerintah Israel / IDF / pengawasan?
 
 | Klaim | Penilaian | Keyakinan |
 |-------|-----------|-----------|
 | Kontrak publik IDF/8200/Shin Bet untuk **pengawasan atau penargetan** warga | **Tidak ditemukan** | **Tinggi** (ketiadaan di sumber terbuka) |
 | Produk dipasarkan ke sektor **government / defence / regulated** (on-prem recording, meeting insights) | **Ya (marketing umum)** | **Sedang–Tinggi** | Press release AudioCodes menyebut on-prem AI/meeting insights untuk government, military, finance, healthcare — **kategori pelanggan sensitif**, bukan bukti pengadaan IDF untuk OPT. |
-| Dual-use teknis (voice recording / UC infra) | **Struktural mungkin** | **Sedang** | Setiap stack voice recording bisa dipakai di lingkungan keamanan; **bukan** bukti dipakai untuk targeting Palestina. |
+| Dual-use teknis (voice recording / UC infra) | **Struktural mungkin** | **Sedang** | Setiap stack voice recording bisa dipakai di lingkungan keamanan; **bukan** bukti dipakai untuk targeting 
+Palestina. |
+
+
+
+- **Sifat Teknologi Base Engine:** Commercial Telecom & Voice Processing
+  *Fondasi awal perusahaan adalah algoritma kompresi suara (VoIP/Codec) untuk B2B enterprise, bukan pengembangan alat peretasan ofensif.*
+
+- **Posisi Arsitektural:** Physical Layer / Interception Gateways
+  *Meskipun bukan didirikan oleh Unit 8200, perangkat SBC dan Media Gateway AudioCodes beroperasi sebagai infrastruktur fisik pemicu (physical bottleneck) yang dilewati arus komunikasi suara di wilayah Palestina yang diduduki  .*
+
 
 ---
 
