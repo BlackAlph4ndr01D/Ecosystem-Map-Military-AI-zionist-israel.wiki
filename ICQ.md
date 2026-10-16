@@ -152,4 +152,4 @@ FAKTA
 * **Final Classification:**  
   **Consumer Messaging Pioneer × SIGINT Metadata Blueprint × Primary Capital Recycling Engine**
 
-### [[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
+#   [[Mobileye]]
