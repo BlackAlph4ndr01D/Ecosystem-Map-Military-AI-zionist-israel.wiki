@@ -62,4 +62,4 @@ Sumber: Wikipedia Waze, Times of Israel, Reuters, Globes, OpenIntel profile.
 **Satu kalimat arsip**  
 Waze is the consumer-maps chapter of the same Israeli tech story: founders widely listed as Unit 8200 veterans, product is crowdsourced navigation, exit was Google — put it under **geo/location + Big Tech**, not under military AI targeting, unless a defence contract for that function is produced.
 
-### [[Unit 8200 Alumni Weaponized Global Big Tech, Cybersecurity, and Cloud Infrastructure]]
+##  [[Viber]]
