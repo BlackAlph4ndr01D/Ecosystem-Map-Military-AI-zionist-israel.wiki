@@ -138,7 +138,6 @@ Palestina. |
 ---
 
 **Satu kalimat:**  
-AudioCodes is an Israeli VoIP/unified-communications vendor (Technion/DSP lineage, not documented Unit 8200 founders); there is **no open evidence** of IDF/8200 procurement for surveillance or targeting, nor of use against Palestinians in Gaza or the West Bank—only commercial voice infrastructure and generic government/regulated-sector product positioning.
-
+Menyebut AudioCodes "netral" hanya karena pendirinya bukan veteran 8200 adalah kebutaan arsitektur. AudioCodes menyediakan pintu jepit fisik (physical chokepoint) pada jaringan telekomunikasi yang dikuasai negara. Dalam rezim pendudukan zionis israel, perusahaan yang menyediakan pipa transmisi data di titik kontrol militer secara langsung merupakan penyedia bahan mentah (data feeder) bagi mesin pengawasan populasi.
 
 ##  [Gilat Satellite Networks](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Gilat-Satellite-Networks)
