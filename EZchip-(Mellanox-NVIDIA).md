@@ -1,9 +1,8 @@
-**EZchip → Mellanox → NVIDIA — penentuan berbasis bukti**
-
+ Fakta 26 tahun LANOptics (1990) >> EZchip >> Mellanox >>  NVIDIA di bawah Eli Fruchter (Unit 8200).
 ---
-Benar — **masih satu rantai**. Bukan rantai “NVIDIA = Lavender”, tapi rantai **infra yang sama**.
+>>  **masih satu rantai**. Bukan rantai “NVIDIA = Lavender”, tapi rantai **infra yang sama**.
 
----
+ 
 
 ### Rantai yang menyambung (satu garis)
 
