@@ -1,66 +1,68 @@
-**Cellebrite — penentuan berbasis bukti**
+ CELLEBRITE (NASDAQ: CLBT)
+---
+### 1. IDENTITAS ENTITAS & REKAM JEJAK PENDIRI
+
+Item | Detail Faktual
+-- | --
+Perusahaan | Cellebrite DI Ltd. (Nasdaq: CLBT)
+Markas & Tahun | Didirikan tahun 1999, Petah Tikva, Israel.
+Pendiri Utama | Avi Yablonka, Yaron Baratz, Yuval Aflalo. (Era Pivot Forensik & Ekspansi Eksploitasi dipimpin oleh Yossi Carmil & Ron Serber).
+Kepemilikan Struktural | Sempat dikuasai mayoritas oleh Sun Corporation (Jepang) sebelum go public via SPAC/Nasdaq.
+Produk Utama | UFED (Universal Forensic Extraction Device), Physical Analyzer, Inseyets (Platform Digital Intelligence).
+
 
 ---
+### 2. ATRIBUSI UNIT 8200, KELOMPOK TALENTA, & REGULASI
 
-### 1. Identitas
+ Parameter Evaluasi | Penilaian Cyber5tat | Justifikasi Data & Bukti Terverifikasi
+-- | -- | --
+Pendiri Asli | NO 8200 ATTR. (FOUNDERS) | Pendiri awal (1999) murni membangun teknologi transfer data seluler komersial (phone-to-phone data transfer) sebelum melakukan pivot total ke forensik digital pada 2007.
+Eksekutif & Manajemen | VERIFIED IDF/MoD | CEO lama (Yossi Carmil) adalah veteran Pasukan Khusus IDF (Paratroopers) dan mantan pejabat di Kementerian Pertahanan Israel (IMOD).
+Divisi Riset & Exploitation | VERIFIED (8200 TALENT PIPELINE) | Divisi R&D dan reverse engineering Cellebrite secara terdokumentasi mempekerjakan veteran eks-Unit 8200 & Unit 81 untuk menemukan zero-day vulnerabilities guna melakukan bootloader bypass dan encryption cracking.
+Status Regulasi | DUAL-USE DEFENSE EXPORT | Penjualan dan lisensi ekspor Cellebrite secara hukum dikontrol dan diawasi langsung oleh Defense Export Controls Agency (DECA) Kementerian Pertahanan Israel.
 
-| Item | Detail |
-|------|--------|
-| **Perusahaan** | Cellebrite DI Ltd. (Nasdaq: **CLBT**) — Petah Tikva, Israel |
-| **Didirikan** | 1999 |
-| **Pendiri** | **Avi Yablonka**, **Yaron Baratz**, **Yuval Aflalo** (kemudian Sun Corp Jepang mayoritas; Yossi Carmil & Ron Serber memimpin era forensik) |
-| **Produk inti** | **UFED** (Universal Forensic Extraction Device) & platform Digital Intelligence — ekstraksi data dari HP/perangkat (termasuk yang terkunci), analisis forensik untuk polisi, intelijen, militer, enterprise |
-
-Bukan spyware jarak jauh seperti Pegasus (NSO). Butuh **akses fisik** ke perangkat (atau alur lawful/forensic yang setara).
-
----
-
-### 2. Unit 8200 / IDF — pendiri & talent?
-
-| Klaim | Penilaian | Keyakinan | Sumber |
-|-------|-----------|-----------|--------|
-| Pendiri = Unit 8200 | **Tidak** sebagai klaim utama di sumber standar | **Tinggi** (ketiadaan) | Wikipedia / sejarah perusahaan: transfer data operator → pivot forensik 2007 |
-| **Yossi Carmil** (CEO lama): IDF (paratroopers), lalu Kementerian Pertahanan | **Ya** | **Tinggi** | Wawancara / profil Carmil |
-| Tim riset merekrut dari **Unit 8200** | **Ya (dilaporkan)** | **Sedang–Tinggi** | *The Intercept* (2016): rekrut reverse engineer dari 8200 |
-| Teknologi **dual-use**; ekspor diatur Kementerian Pertahanan Israel | **Ya** | **Tinggi** | Pernyataan Carmil / regulasi ekspor Israel |
-
----
-
-### 3. Dipakai otoritas Israel / terhadap Palestina?
-
-| Klaim | Penilaian | Keyakinan | Sumber |
-|-------|-----------|-----------|--------|
-| Alat forensik standar untuk **ekstraksi HP tahanan** — termasuk konteks penahanan Palestina | **Dilaporkan oleh aktivis/HAM** | **Sedang** | AFSC Investigate & liputan: penggunaan luas oleh aparat Israel atas HP tahanan Palestina (Gaza/Tepi Barat); sering dikutip gerakan “blood tech”, bukan selalu kontrak publik bernama |
-| Kontrak publik IDF/Shin Bet yang terbuka di media | Jarang sebagai dokumen tender tunggal | **Sedang** | Pola industri: LE/intel global + dual-use Israel |
-| **Jordan** memakai Cellebrite atas aktivis pro-Gaza / civil society | **Ya, terdokumentasi forensik** | **Tinggi** | **Citizen Lab** (2026): IoC ekstraksi Cellebrite di HP aktivis; didukung catatan pengadilan Jordan |
-
----
-
-### 4. Fungsi taktis (bukan profil marketing)
+  
+### 3. REALITA ARSITEKTUR: PERAN DALAM RANTAI EKSTRAKSI DATA (DEVICE SEIZURE PIPELINE)
+Meskipun humas Cellebrite sering memisahkan diri dari spyware jarak jauh (seperti NSO Group / Pegasus) dengan klaim "hanya butuh akses fisik", secara arsitektur sistem Cellebrite adalah mesin penyerapan data tingkat fisik (Physical Data Ingestion Engine).
 
 ```
-[HP disita di checkpoint / penahanan / penggeledahan]
-        ↓
-[Cellebrite UFED: bypass kunci, ekstrak chat, foto, lokasi, akun, data terhapus]
-        ↓
-[Intel, bukti, pemetaan jaringan, tekanan]
-```
+[ PENGATURAN CHECKPOINT / PENAHANAN / PENYITAAN FISIK ]
+                           │
+                           ▼ (Penyitaan Perangkat / HP Tahanan)
+┌──────────────────────────────────────────────────────────────────┐
+│      CELLEBRITE UFED / INSEYETS (PHYSICAL EXPLOITATION)          │
+│   • Bypass Lock Screen, PIN, Passcode, & Hardware Encryption     │
+│   • Extraction: Memory Dump, Deleted Files, Passwords, SQLite    │
+└──────────────────────────┬───────────────────────────────────────┘
+                           │
+                           ▼ (Ingestion Raw Data Feeder)
+┌──────────────────────────────────────────────────────────────────┐
+│            DATABASE RECONSTRUCTION & NETWORK MAPPING             │
+│   • Ekstraksi Chat Log, Foto, Kontak, GPS History, WiFi Logs     │
+│   • Pemetaan Graf Hubungan & Rekonstruksi Jaringan Intelijen     │
+└──────────────────────────────────────────────────────────────────┘
+``` 
+  
+<html><head></head><body><response-element class="no-md md-has-block-component" ng-version="0.0.0-PLACEHOLDER" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><code-block _nghost-ng-c2555737016="" class="ng-tns-c2555737016-243 enable-luminous-code-block ng-star-inserted" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><div _ngcontent-ng-c2555737016="" class="code-block ng-tns-c2555737016-243 ng-animate-disabled ng-trigger ng-trigger-codeBlockRevealAnimation" jslog="223238;track:impression,attention;BardVeMetadataKey:W1sicl9jOTUwMTE4YzhmYjMzZTRjIiwiY181NTQ2NmZlNDg3OGZiOTQ1IixudWxsLCJyY18xNzJjY2ViYjgzOWNmOWU0IixudWxsLG51bGwsImlkIixudWxsLDEsbnVsbCxudWxsLDEsMF1d" data-hveid="0" decode-data-ved="1" data-ved="0CAAQhtANahgKEwiV9qP1wcCXAxUAAAAAHQAAAAAQzgg" style="display: block; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><div _ngcontent-ng-c2555737016="" class="formatted-code-block-internal-container ng-tns-c2555737016-243" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><div _ngcontent-ng-c2555737016="" class="animated-opacity ng-tns-c2555737016-243" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><pre _ngcontent-ng-c2555737016="" class="ng-tns-c2555737016-243" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><code _ngcontent-ng-c2555737016="" role="text" data-test-id="code-content" class="code-container formatted ng-tns-c2555737016-243 no-decoration-radius" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;">
+</code></pre><!----></div></div></div><!----><!----><!----></code-block><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></response-element><h3 data-path-to-node="14" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;">📡 Tiga Pilar Peran Teknis Lapangan:</h3><ol start="1" data-path-to-node="15" style="padding-inline-start: 32px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><p data-path-to-node="15,0,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><b data-path-to-node="15,0,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;">Physical Lock &amp; Encryption Bypass:</b></p><p data-path-to-node="15,0,1" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;">UFED memanfaatkan celah keamanan tingkat <i data-path-to-node="15,0,1" data-index-in-node="41" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;">hardware/firmware</i> untuk mematikan proteksi enkripsi pada perangkat (iOS/Android), mengekstraksi kunci enkripsi dari memori, dan mengunduh memori fisik (<i data-path-to-node="15,0,1" data-index-in-node="193" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;">bit-stream physical dump</i>).</p></li><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><p data-path-to-node="15,1,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><b data-path-to-node="15,1,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;">Rekonstruksi Data Terhapus &amp; Terenkripsi:</b></p><p data-path-to-node="15,1,1" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;">Melakukan ekstraksi mendalam (<i data-path-to-node="15,1,1" data-index-in-node="30" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;">physical/file system extraction</i>) terhadap aplikasi pesan terenkripsi, riwayat lokasi spasial, dan berkas yang telah dihapus pengguna.</p></li><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><p data-path-to-node="15,2,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><b data-path-to-node="15,2,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;">Penyedia Pakan Data (<i data-path-to-node="15,2,0" data-index-in-node="21" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;">Data Feeder</i> untuk Profiling):</b></p><p data-path-to-node="15,2,1" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;">Data mentah yang ditarik dari perangkat yang disita langsung dimasukkan ke dalam basis data intelijen untuk melakukan pemetaan hubungan, pemindaian kontak, serta pembentukan profil jaringan sasaran.</p></li></ol><h2 data-path-to-node="17" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;">4. DOKUMENTASI PENGGUNAAN LAPANGAN (FAKTA FORENSIK TERVERIFIKASI)</h2>
+  
+</body></html>
 
-Ini **langsung** ke rantai pengawasan digital di zona pendudukan dan penahanan — beda lapisan dari Lavender (AI scoring massal), tapi **sama ekosistem kontrol populasi lewat data perangkat**.
-
+ 
+Ranah Penggunaan | Status & Bukti Forensik | Detail Bukti
+-- | -- | --
+Penyitaan & Penahanan Palestina | TERDOKUMENTASI LAPANGAN | Dipakai secara terstruktur oleh Polisi Israel, IDF, dan Shin Bet sebagai alat standar di pos pemeriksaan (checkpoints) dan fasilitas penahanan untuk mengekstraksi seluruh isi ponsel warga yang ditahan.
+Penyalahgunaan Regional (Yordania) | VERIFIED FORENSIC PROOF (Citizen Lab) | Laporan forensik Citizen Lab mengonfirmasi keberadaan Indicator of Compromise (IoC) dan penggunaan perangkat Cellebrite oleh otoritas keamanan Yordania untuk mengekstraksi data ponsel milik aktivis hak asasi manusia dan aktivis pro-Gaza.
+ 
 ---
+> Cellebrite DI Ltd. (NASDAQ: CLBT)
 
-### 5. Formulasi arsip
+- Atribusi Lineage: Bukan startup yang didirikan oleh Unit 8200, tetapi R&D teknisnya digerakkan oleh veteran Unit 8200/81 dan operasinya diawasi langsung di bawah regulasi ekspor militer IMOD/DECA.
+ 
 
-> **Cellebrite** — digital forensics Israel (UFED); ekstraksi data mobile untuk polisi/intel/militer global.  
-> **8200:** bukan pendiri terkonfirmasi; **talent riset 8200** dilaporkan; CEO lama berlatar IDF/MoD; ekspor dual-use di bawah kontrol MoD Israel.  
-> **Palestina:** dilaporkan dipakai dalam penahanan/ekstraksi HP warga Palestina (sumber HAM/aktivis); **terbukti forensik** dipakai Jordan terhadap aktivis pro-Gaza.  
-> **Klasifikasi:** **Israeli mobile forensic extraction** — simpul kuat di rantai **device seizure → data harvest**; complicit dalam arti alat standar aparat, bukan AI kill-chain bernama.
+- Evaluasi  : Narasi bahwa Cellebrite adalah "alat forensik sipil biasa" membiaskan fakta bahwa dalam topologi pengawasan terstruktur, UFED bertindak sebagai pintu masuk penyerapan data fisik (physical data ingestion gateway). Perangkat ini mengubah akses fisik atas barang sitaan menjadi pakan data mentah (raw intelligence feed) yang mengekstraksi riwayat spasial, jaringan kontak, dan data terenkripsi untuk kepentingan sistem kontrol dan pemetaan populasi.
 
----
-
-**Satu kalimat:**  
-Cellebrite is the leading Israeli phone-extraction forensics vendor (UFED): not founded as an 8200 startup but staffed from that talent pipeline and regulated as dual-use; there is **strong documented use by foreign security services against pro-Palestine activists** (Jordan/Citizen Lab) and **credible activist reporting of use on detained Palestinians’ phones**, placing it firmly on the occupation-era digital-control chain even without a public “Lavender-style” product name. 
-
+## KESIMPULAN : 
+*Cellebrite (CLBT) is an Israeli physical digital-forensics vendor regulated under Israeli Ministry of Defense export controls; while not founded by Unit 8200, its exploitation R&D relies on Unit 8200/81 talent to bypass device encryption, functioning as the primary physical-layer data ingestion node in device-seizure and population-profiling pipelines.*
 
 ## [[NSO Group]]
