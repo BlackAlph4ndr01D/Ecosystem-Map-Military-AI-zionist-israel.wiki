@@ -179,9 +179,9 @@ Secara arsitektur, **NPU EZchip adalah "mesin pembuat amunisi data"**. Memisahka
 **Jika pemrosesan DPI Layer 7 ini dilakukan oleh *software* biasa di CPU standar, server intelijen akan langsung *crash* atau *lag* karena memproses triliunan paket per detik. **EZchip menyelesaikan masalah bottleneck fisik tersebut di tingkat silikon.**
 
  
-### 🛡️ Kesimpulan Forensik untuk Repositori `BlackAlph4ndr01D`
+### 🛡️ Kesimpulan   
 
-Ketidakcocokan ini adalah alasan utama mengapa metodologi **Cyber5tat** diciptakan: **Menolak narasi penyempitan definisi oleh PR korporat dan mengembalikan keutuhan rantai arsitektur (*Single Integrated Pipeline*)**.
+ Dengan  **Menolak narasi penyempitan definisi oleh PR korporat dan mengembalikan keutuhan rantai arsitektur (*Single Integrated Pipeline*)**.
 
 > **Vonis Arsitektur:**
   Menyebut EZchip *"bukan senjata penargetan"* adalah **manipulasi taksonomi**. Secara arsitektur sistem, NPU EZchip yang dibekali akselerasi *Deep Packet Inspection (DPI)* Layer 7 bertindak sebagai **Infrastruktur Akselerasi Fisik (*Physical Hardware Enabler*)** paling bawah. Perangkat ini menyediakan pakan data mentah secara *real-time* bagi mesin AI penargetan (*Lavender/Habsora*). Tanpa silikon EZchip, *pipeline* penargetan berbasis AI milik militer tidak akan dapat berfungsi.
