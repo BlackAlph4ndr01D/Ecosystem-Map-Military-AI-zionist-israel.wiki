@@ -1,4 +1,4 @@
-**Mobileye — untuk Repo Ekosistem AI Militer**
+**Mobileye — pada Ekosistem AI Militer**
 
 **Kesimpulan :**
 - Mobileye mewakili kategori **"The Civilian Mask"** (Topeng Sipil). 
@@ -41,7 +41,7 @@ Berikut adalah beberapa titik krusial hubungan Mobileye dengan militer Israel da
 Sumber: profil perusahaan, TechCrunch/Times of Israel deal 2017, biografi Shashua.
 
  
-Kategori | Klaim Korporat / PR (Grok Narrative) | Fakta Forensik & Arsitektur Struktural
+Kategori | Klaim Korporat / PR (Grok Narrative) | ***Fakta*** Forensik & Arsitektur Struktural
 -- | -- | --
 Silsilah Pendiri | "Bukan Unit 8200 / Murni Jalur Akademik Hebrew University." | Murni riset HUJI, tetapi lahir dari hub teknologi-akademik yang terafiliasi erat dengan pilar R&D militer (Talpiot). Amnon Shashua merupakan tokoh sentral dalam perkembangan arsitektur AI nasional Israel.
 Karakter Produk | "Hanya chip dan kamera keamanan mobil sipil (ADAS/SaaS)." | Dual-Use Core Technology: algoritma Computer Vision, Real-Time Spatial Mapping, dan Object Detection yang dikembangkan Mobileye secara arsitektural memiliki kesamaan dengan sistem navigasi otonom militer seperti UGV (Unmanned Ground Vehicle) dan UAV (Unmanned Aerial Vehicle).
@@ -52,13 +52,13 @@ Dampak Ekonomi | "Transaksi korporasi sipil biasa (Intel acquisition)." | Akuisi
 ---
 
 ### 2. Apa yang dilakukan
-Klaim : 
+>  Klaim : 
 - Keselamatan & otonomi kendaraan sipil (deteksi jalur, pejalan kaki, kendaraan, dll.)  
-> Fakta : Dual-Use Optical Core: Algoritma Computer Vision dan pemetaan spasialnya secara teknis dan matematis identik (isomorphic) dengan arsitektur navigasi otonom militer dan sensor pengawasan optik.
-- **Bukan** cybersecurity  
-> Fakta : Talpiot Academic Hub: Diinkubasi dari Hebrew University yang merupakan pusat riset dan inkubator utama untuk program teknologi pertahanan elit IDF (Talpiot).
-- **Bukan** sistem targeting kinetik tipe Lavender  
-> Fakta : Infrastruktur Dual-Use / Non-Kill Chain: Tidak memasok software penargetan bom langsung, melainkan menyediakan fondasi arsitektur Computer Vision dan menyokong ketahanan ekonomi makro negara pendudukan.
+### Fakta : Dual-Use Optical Core: Algoritma Computer Vision dan pemetaan spasialnya secara teknis dan matematis identik (isomorphic) dengan arsitektur navigasi otonom militer dan sensor pengawasan optik.
+>  Klaim : **Bukan** cybersecurity  
+### Fakta : Talpiot Academic Hub: Diinkubasi dari Hebrew University yang merupakan pusat riset dan inkubator utama untuk program teknologi pertahanan elit IDF (Talpiot).
+>  Klaim : **Bukan** sistem targeting kinetik tipe Lavender  
+### Fakta : Infrastruktur Dual-Use / Non-Kill Chain: Tidak memasok software penargetan bom langsung, melainkan menyediakan fondasi arsitektur Computer Vision dan menyokong ketahanan ekonomi makro negara pendudukan.
 
 ---
 
@@ -69,7 +69,7 @@ Klaim :
 | **A. Unit 8200** | **Tidak** | Jangan masuk kolom 8200-founded. |
 | **B. Computer vision / dual-use** | **Struktural** | CV & sensor fusion punya potensi dual-use (sipil ↔ militer). **Tidak ada bukti publik** bahwa produk Mobileye = sistem penargetan di Gaza atau kontrak IDF untuk kill-chain. **FAKTA** Teknologi EyeQ Chip, Sensor Fusion, dan Spatial Mapping (REM) milik Mobileye adalah teknologi guna ganda (Dual-Use Technology). |
 | **C. Intel** | **Afiliasi Big Tech/semiconductor** | Induk Intel punya jejak lebih luas di defense/electronics global — itu **lapisan Intel**, bukan klaim “Mobileye = AI genosida.”  **FAKTA** Matematika dasar (mathematical frameworks) untuk real-time object classification dan pemetaan spasial milidetik yang dipakai Mobileye adalah kembaran identik (isomorphic) dari sistem pemandu optik pada drone, kendaraan tempur tanpa awak (UGV), serta jaringan kamera pengawasan otomatis (seperti sistem Red Wolf di pos pemeriksaan Tepi Barat)|
-| **D. Overclaim** | Hindari | “Mobileye = senjata AI Zionis di Palestina” tanpa kontrak bernama = salah kategori. FAKTA : **Overclaim** menggunakan trik penyempitan definisi (framing trap) untuk mengaburkan keterlibatan Mobileye dalam ekosistem Military-Industrial-Complex Israel |
+| **D. Overclaim** | Hindari | “Mobileye = senjata AI Zionis di Palestina” tanpa kontrak bernama = salah kategori.    **FAKTA** menggunakan trik penyempitan definisi (framing trap) untuk mengaburkan keterlibatan Mobileye dalam ekosistem Military-Industrial-Complex Israel |
 
 ---
 
@@ -83,16 +83,7 @@ Klaim :
 
 ---
 
-### 5. Posisi di tabel paket
-
-| Perusahaan | Sektor | 8200? | Exit / status | Layer peta |
-|------------|--------|-------|---------------|------------|
-| Check Point … Wiz | Cyber | Ya | Publik / Google / PANW | 8200 cyber core |
-| Wix | Web SaaS | Ya (CEO) | Publik | 8200 → web |
-| Waze / Viber / ICQ | Consumer apps | Mixed / tidak | Google / Rakuten / AOL | Consumer × history |
-| **Mobileye** | **Auto CV / ADAS** | **Tidak** | **Intel ~$15,3B** | **Vision AI × automotive × Intel** |
-
----
+###  
 
 ## **Meskipun tidak ada bukti publik produknya dipakai sebagai alat targeting di Gaza, fondasi sensor dan kapabilitas otonomisinya terhubung dengan uji coba matra udara (IAF), logistik otonom militer, serta dukungan korporat terbuka terhadap IDF.**
 
