@@ -104,7 +104,7 @@ Secara taksonomi, Gilat **bukan** pembuat *software* penargetan otomatis (*Laven
 
 ---
 
-> **RINGKASAN EKSEKUTIF (ONE-LINER):**  
-> *Gilat is an Israeli SATCOM/VSAT company founded by IDF veterans of a military satellite-communications project (not documented as Unit 8200 due to military classification); there are documented Israeli Ministry of Defense contracts for military SATCOM systems (C4I Layer), and while not an AI-targeting software or population-surveillance tool itself, its products serve as the critical physical space-data pipeline enabling IDF operational connectivity.*
+  **RINGKASAN EKSEKUTIF (ONE-LINER):**  
+  *Gilat is an Israeli SATCOM/VSAT company founded by IDF veterans of a military satellite-communications project (not documented as Unit 8200 due to military classification); there are documented Israeli Ministry of Defense contracts for military SATCOM systems (C4I Layer), and while not an AI-targeting software or population-surveillance tool itself, its products serve as the critical physical space-data pipeline enabling IDF operational connectivity.*
 
 ##  [EZchip (Mellanox NVIDIA)](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/EZchip-%28Mellanox-NVIDIA%29)  
