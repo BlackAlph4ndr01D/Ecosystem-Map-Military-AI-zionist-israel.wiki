@@ -1,7 +1,8 @@
-**NICE Systems — bedah struktural & taktis (bukan profil korporat)**
+## NICE is not a neutral call-center vendor that happened to be Israeli. 
+- It is an early commercialisation of **IDF/8200-grade communication logging and analysis**: record everything, index it, search it, pattern it. 
+- That stack is the same functional class used in mass voice surveillance of Palestinians by military and security services. 
 
----
-
+  
 ### 1. Akar: bukan “call center software” yang kebetulan Israel
 
 NICE (Neptune Intelligence Computer Engineering) didirikan **1986** oleh tim engineer yang keluar dari lingkungan **intelijen komunikasi / Unit 8200** (dan unit terkait). Sumber industri dan sejarah perusahaan secara konsisten menempatkan mereka sebagai orang yang membawa **kompetensi logging, rekaman, dan analisis komunikasi** dari dunia militer-intelijen ke pasar sipil.
@@ -84,11 +85,8 @@ Di Palestina, lapisan bawah (mass intercept + database komunikasi) sudah didokum
 
 ---
 
-### 5. Satu paragraf taktis (siap arsip)
+### 5. Kesimpulan 
 
-- NICE is not a neutral call-center vendor that happened to be Israeli. 
-- It is an early commercialisation of **IDF/8200-grade communication logging and analysis**: record everything, index it, search it, pattern it. 
-- That stack is the same functional class used in mass voice surveillance of Palestinians by military and security services. 
 - Documented defence ties (including C4I capture for Rafael) and placement in the Israeli surveillance-export ecosystem confirm the dual-use spine. What remains unproven in open sources is a named role for NICE software inside Gaza’s AI kill-chain (Lavender et al.). 
 - The correct structural claim is: **NICE is part of the industrial layer that turns signals-intelligence recording doctrine into global product — the same doctrine that underpins communications surveillance in the occupied territories — not that NICE is the algorithm that selects airstrike targets.**
 
