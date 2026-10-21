@@ -53,19 +53,17 @@ Itu **bukan** fitur sampingan: itu mesin bisnis paralel yang menempatkan Comvers
 
 ### 4. Formulasi arsip (satu blok)
 
-> **Comverse Technology** — infrastruktur telecom Israel–AS (Efrat → Comverse): produk inti telco (**Trilogue** messaging) **dan** produk inti pengawasan (**AudioDisk** — digital recording/storage of intercepted communications untuk intelijen & penegak hukum).  
-> Lini intercept menjadi tulang pendapatan dan mendasari spin-off **Verint**.  
-> **Hubungan 8200:** pembeli/konteks awal di ranah intelijen komunikasi Israel; produk sejalan langsung dengan kebutuhan SIGINT (rekam massal sadapan).  
-> **Hubungan Palestina:** struktural — kelas teknologi yang sama dengan doktrin pengawasan komunikasi massal atas Palestina; **bukan** vendor targeting AI bernama di Gaza.  
-> **Klasifikasi:** telecom + **lawful/intelligence intercept recording** — akar pohon NICE/Verint; simpul industri, bukan kill-chain algoritmik.
-
+- **Comverse Technology** — infrastruktur telecom Israel–AS (Efrat → Comverse): produk inti telco (**Trilogue** messaging) **dan** produk inti pengawasan (**AudioDisk** — digital recording/storage of intercepted communications untuk intelijen & penegak hukum).  
+- Lini intercept menjadi tulang pendapatan dan mendasari spin-off **Verint**.  
+- **Hubungan 8200:** pembeli/konteks awal di ranah intelijen komunikasi Israel; produk sejalan langsung dengan kebutuhan SIGINT (rekam massal sadapan).  
+- **Hubungan Palestina:** struktural — kelas teknologi yang sama dengan doktrin pengawasan komunikasi massal atas Palestina; **bukan** vendor targeting AI bernama di Gaza.  
+ 
 ---
 
-### 5. Koreksi ketat untuk klaimmu
+### 5. Ringkasan
 
-- **Benar arahnya:** core *surveillance-relevant* product (AudioDisk / monitoring) **berakar pada dan dijual ke** kebutuhan intelijen tipe 8200, bukan “hanya call center.”  
-- **Perlu presisi:** “core product” Comverse secara historis **ganda** (messaging **dan** intercept). Mengatakan *hanya* “berdasarkan teknologi pengawasan 8200” menghapus Trilogue; mengabaikan AudioDisk menghapus sisi intelijen.  
-- **Formulasi terbaik:** *Comverse’s intercept-recording stack (AudioDisk and successors) was built for and sold into intelligence/lawful-intercept markets, including early Israeli signals-intelligence demand; that stack—not the voicemail brochure—is what ties Comverse to the 8200-era surveillance industrial base and to Verint.*
+-   core *surveillance-relevant* product (AudioDisk / monitoring) **berakar pada dan dijual ke** kebutuhan intelijen tipe 8200, bukan “hanya call center.”  
+ - **Formulasi terbaik:** *Comverse’s intercept-recording stack (AudioDisk and successors) was built for and sold into intelligence/lawful-intercept markets, including early Israeli signals-intelligence demand; that stack—not the voicemail brochure—is what ties Comverse to the 8200-era surveillance industrial base and to Verint.*
 
  
 | Entitas | Fungsi | 8200 / intel link | Turunan |
@@ -122,16 +120,9 @@ Tanpa sistem seperti AudioDisk, intercept hanya “didengar sekali”; dengan re
 - Sejalan dengan kebutuhan unit SIGINT (termasuk tipe **8200**): banyak saluran, banyak operator, arsip yang bisa digali.  
 - Lini ini yang kemudian mengalir ke **Comverse Infosys → Verint** (intercept / security intelligence), sementara wajah “telecom messaging” (Trilogue) tetap terpisah secara fungsi.
 
----
-
-### 4. Batas klaim (penting untuk arsipmu)
-
-| Boleh diklaim | Jangan diklaim tanpa bukti baru |
-|---------------|----------------------------------|
-| AudioDisk = alat **rekam & arsip sadapan** untuk intel/LE | AudioDisk = “melacak lokasi orang di peta” |
-| Memungkinkan **pelacakan retrospektif percakapan** | AudioDisk = algoritma targeting Gaza (Lavender dll.) |
-| Bagian industri yang sama dengan doktrin pengawasan komunikasi massal | Setiap panggilan Palestina 2023–26 disimpan di AudioDisk |
-
+ 
+ 
+ 
 **Satu kalimat:**  
 AudioDisk’s role in tracking is **communications tracking through retained intercepts**—record the tap, store it, search it, replay it—so intelligence and police can follow what was said and by which lines over time, not a modern endpoint locator or AI kill-chain selector.
  
