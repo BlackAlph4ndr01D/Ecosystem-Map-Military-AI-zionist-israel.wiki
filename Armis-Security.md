@@ -1,4 +1,10 @@
-**Armis Security — penentuan berbasis bukti**
+ 
+
+#### Bukan Sekadar "Visibilitas", Tapi Passive SIGINT/Network Sniffing: Algoritma agentless milik Armis bekerja dengan memantau seluruh lalu lintas paket data (traffic inspection) di tingkat protokol jaringan. Kemampuan memetakan setiap unmanaged device tanpa agen itu adalah teknik pengintaian jaringan (network reconnaissance) tingkat militer yang dibungkus dengan nama produk "kebersihan IT".
+
+- Korelasi Terbuka dengan Komando Siber Militer: Teknologi yang dipakai Armis untuk memetakan jutaan perangkat IoT/OT lahir langsung dari laboratorium Unit 8200 & Unit 81. Unit-unit ini yang bertugas memetakan infrastruktur jaringan sipil dan militer di wilayah pendudukan dan Timur Tengah.
+
+- Dual-Use Engine: Mesin yang dipakai Armis untuk memetakan "mana kamera CCTV dan router yang rentan di jaringan rumah sakit" adalah mesin yang persis sama yang dibutuhkan oleh unit ofensif militer untuk mencari titik masuk (entry point) sebelum melakukan peretasan infrastruktur fisik musuh.
 
 ---
 
@@ -14,6 +20,25 @@
 
 Bukan spyware remote (NSO). Bukan ekstraksi HP (Cellebrite). **Asset discovery / exposure management**.
 
+# FAKTA : 
+```
+[ METODOLOGI RECONNAISSANCE UNIT 8200/81 ]
+                   │
+                   ▼
+[ ARMIS SECURITY: CENTRIX ENGINE (TEL AVIV R&D) ]
+                   │
+         ┌─────────┴─────────┐
+         ▼                   ▼
+[ PASAR ENTERPRISE AS/GLOBAL ]   [ DUKUNGAN DOMESTIK / ISRAEL INC ]
+- Menarik Modal ($B)             - Perlindungan Kompleks Industri Pertahanan
+- Mengamankan Supply Chain       - Pajak & Devisa Langsung ke Kas Perang
+- Integrasi ke CapitalG/Insight  - Cadangan SDM VVIP (Miluim) saat Eskalasi
+```
+
+- Cyber Reconnaissance Commercialization: Armis mengambil keahlian network mapping dan traffic sniffing militer Israel, mendaur ulangnya menjadi software B2B, lalu menjualnya ke pasar Barat untuk menguras miliaran dolar modal asing masuk ke ekosistem Tel Aviv.
+
+- Defensive Enabler untuk Industri Senjata: Tanpa visilitas jaringan kelas atas seperti Armis, pabrik, jaringan listrik, dan pusat komando yang memproduksi atau mengoperasikan senjata kinetik sangat rentan dilumpuhkan oleh serangan siber balasan (counter-cyber strike). Armis adalah pelindung pasif agar lini produksi senjata tidak terganggu.
+
 ---
 
 ### 2. Unit 8200 / 81 / IDF
@@ -27,6 +52,13 @@ Bukan spyware remote (NSO). Bukan ekstraksi HP (Cellebrite). **Asset discovery /
 | **Yevgeny Dibrov** — **Unit 81** (unit tech/senjata siber elit; sering dipasangkan dengan 8200) | **Ya** | **Tinggi** | Dibrov/wawancara: Unit 81; ~50% kohort awal karyawan dari unit yang sama |
 | “Cara berpikir” militer → produk: inventarisasi aset, deteksi anomali, permukaan serangan | **Ya (struktural)** | **Tinggi** | Sama logika: *lihat semua → klasifikasi risiko → prioritaskan* |
 
+# FAKTA : 
+ 
+Entitas | Narasi PR Corporate (Whitewash) | Realita Mekanis / Pipeline (No-Filter) | Status Operasional Langsung di OPT
+-- | -- | -- | --
+Armis Security | "Sistem keamanan IoT/OT & manajemen aset IT sipil" | Dual-use Network Reconnaissance Engine. Mengonversi ilmu sniffing jaringan Unit 8200/81 menjadi komoditas modal bernilai miliaran dolar untuk membentengi infrastruktur industri & pertahanan. | Tidak ada jejak forensik di HP korban, tapi bertindak sebagai reconnaissance capability provider & pelindung infrastruktur backend.
+
+ 
 ---
 
 ### 3. Kontrak militer / Palestina?
@@ -39,7 +71,7 @@ Bukan spyware remote (NSO). Bukan ekstraksi HP (Cellebrite). **Asset discovery /
 
 ---
 
-### 4. Posisi di rantai (termasuk arti “cara berpikir” yang kamu tanya)
+### 4. Posisi di rantai  
 
 ```
 Unit 81 + Unit 8200
