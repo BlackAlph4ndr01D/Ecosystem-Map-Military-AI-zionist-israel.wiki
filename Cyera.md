@@ -36,7 +36,7 @@ Konteks: Pendiri Cyera (Yotam Segev & Tamar Bar-Ilan) adalah veteran Talpiot dan
 -  Keahlian mendasar untuk "menemu-kenali data sensitif tersembunyi dalam samudera data masif (big data/unstructured data)" adalah doktrin SIGINT (Signals Intelligence) militer yang persis sama yang digunakan Unit 8200 untuk menyedot, mengatalogkan, dan mengidentifikasi data populasi warga Palestina dari penyedia telekomunikasi, email, dan infrastruktur cloud lokal.
 
 - Konversi Komersial: Ilmu mengklasifikasikan data intelijen militer (data discovery & classification) didaur ulang menjadi produk SaaS komersial untuk korporasi global.
-- The Miluim (Reserve Duty) Closed Loop. Tidak ada garis pemisah antara "karyawan swasta" dan "tentara aktif".
+- [The Miluim](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/MILUIM) (Reserve Duty) Closed Loop. Tidak ada garis pemisah antara "karyawan swasta" dan "tentara aktif".
 
 - Insinyur yang siang hari mengoding algoritma pertahanan di Cyera, Armis, atau Wiz adalah perwira cadangan aktif (miluim) untuk Unit 8200 atau C4I.
 
