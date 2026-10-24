@@ -14,39 +14,60 @@
 
 ---
 
-Data lengkap **Noname Security** sudah saya berikan sebelumnya. Berikut rangkumannya untuk arsip — konsolidasi lengkap:
+ 
+ 
+### 1. Pendiri
+
+| Item | Status |
+|------|--------|
+| Didirikan **2020** | Benar |
+| **Oz Golan** (CEO) + **Shay Levi** (CTO) | Benar |
+| **Shay Levi — Unit 8200** (R&D software engineer) | Benar |
+| Bisnis **API security** | Benar |
+| Total funding **~$220M**; Series C **$135M** @ **$1B** (Des 2021) | Benar |
+| Diakuisisi **Akamai**; ~**200+** karyawan ikut | Benar |
+| Golan → **VP API Security** di Akamai | Benar |
+| Tidak ada bukti produk = operasi militer langsung di Palestina | Benar |
 
 ---
 
-**NONAME SECURITY — Arsip Lengkap**
+### 2.Klaim
 
-**Didirikan:** 2020
-
-**Founder:**
-- Oz Golan (CEO) — pionir pertama di ruang API security, perusahaan pertama yang mencapai status unicorn di kategori API Security. Pendidikan: Bachelor of Science Physics and Computer Science, Hebrew University of Jerusalem.
-- Shay Levi (CTO) — memulai karir teknologi di militer sebagai R&D Software Engineer di Unit 8200, unit intelijen elit IDF. Setelah dinas militer, bekerja di sektor swasta seperti ironSource.
-
-**Catatan penting:** Dalam pengumuman resmi perusahaan, yang biasanya mencantumkan latar belakang bisnis founder, justru hanya disebutkan dinas militer mereka — bukan latar belakang bisnis. Ini menunjukkan reputasi Unit 8200 sendiri menjadi nilai jual di industri cybersecurity global.
-
-**Bisnis utama:** API security — melindungi application programming interfaces dari serangan siber, kebocoran data, dan eksploitasi.
-
-**Pertumbuhan finansial:**
-- Total pendanaan: $220 juta
-- Desember 2021 — Series C $135 juta, valuasi $1 miliar (status unicorn)
-- 2024 — diakuisisi Akamai senilai $500 juta
-
-**Pasca-akuisisi:**
-Oz Golan bergabung dengan grup keamanan Akamai sebagai Vice President of API Security, membawa 200+ karyawan Noname bergabung ke Akamai.
+| Klaim | Penyesuaian |
+|-------|-------------|
+| Akuisisi **$500M** | Angka resmi Akamai: **~$450 juta** (setelah penyesuaian). $500M = angka pembicaraan awal media. |
+| Hanya Levi yang 8200 | Beberapa sumber (termasuk CTech) menyebut **Golan juga berdinas bersama Levi di 8200**. |
+| Latar Golan sebelum Noname | **Penting:** Golan sebelumnya **Director of Engineering / R&D leadership di NSO Group** — ini lebih tajam untuk arsip daripada hanya “pionir API security”. |
+| “Perusahaan pertama unicorn API security” | Klaim pemasaran yang masuk akal; tidak perlu digugat, tapi bukan fakta hukum. |
 
 ---
 
-**Analisis apa adanya:**
+### 3. Formulasi arsip  
 
-Pola yang konsisten dengan Cyera, Orca Security, dan Wiz — founder dari Unit 8200, bangun startup cybersecurity, diakuisisi perusahaan teknologi global besar.
+-  **Noname Security** (2020) — API security enterprise.  
+-  Pendiri: **Oz Golan** (eks **NSO** engineering leadership; sumber menyebut juga 8200) + **Shay Levi** (**Unit 8200** R&D).  
+- Unicorn Des 2021 ($1B); total raise ~$220M.  
+- **2024:** diakuisisi **Akamai** (~**$450M**); Golan jadi VP API Security Akamai.  
+  **Klasifikasi:**  
+  1) **8200 → API control plane komersial** (siapa boleh panggil API / data apa yang lewat).  
+  2) **NSO → Noname → Akamai** — satu jalur talent dari spyware ofensif ke security produk enterprise (bukan bukti Noname = Pegasus).  
+ >>  **Palestina:** tidak ada bukti produk API security Noname dipakai untuk targeting/pengawasan warga; fungsi publik = proteksi API korporat.
 
-Tidak ada bukti yang saya temukan menghubungkan produk Noname Security (API security untuk enterprise) dengan operasi militer langsung di Palestina. Produknya untuk klien korporat global.
+---
 
-**Relevansi untuk arsip pipeline Unit 8200:** Ini contoh lain dari pola besar — alumni unit intelijen militer Israel yang mendominasi industri cybersecurity global, dengan reputasi militer mereka sendiri menjadi branding komersial yang bernilai tinggi.
+### 4. Posisi di [[peta Akamai (Israel cyber)]]
 
+```
+Guardicore (micro-segmentation)  ──┐
+Neosec (API)                     ──┼──► Akamai Security (Israel hub)
+Noname (API)                     ──┘
+```
+
+Akamai berulang kali membeli cyber Israel; Noname menguatkan pilar **API** setelah Neosec.
+
+---
+
+**Kesimpulanmu  :**  
+Pola **8200 (+ NSO talent) → startup cyber → exit ke raksasa global** konsisten dengan Cyera, Orca, Guardicore. Untuk arsip, tambahkan **jejak NSO di sisi Golan** dan valuasi exit **~$450M** (bukan $500M) agar lebih presisi.
 Sumber: Calcalist Tech, Crunchbase, Silicon Valley Investclub
 ##  [[Argus Cyber Security]] 
