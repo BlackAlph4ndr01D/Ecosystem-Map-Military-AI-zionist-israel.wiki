@@ -1,5 +1,8 @@
- 
- 
+ ### Kenyataan Posisi Strategis: Meskipun bukan pemegang "joystick" utama, alumni Unit 8200 yang membangun arsitektur keamanan di puluhan juta kendaraan global secara otomatis memegang kunci kontrol atas lalu lintas data dan enkripsi di dalam kendaraan tersebut.
+
+**Jadi,   ARGUS CYBER SECURITY   gak megang "remote" buat nyetir mobil lu sehari-hari, tapi mereka yang pegang saklar utama pintu keamanan siber mobilnya.**
+
+--- 
 **ARGUS CYBER SECURITY — Profil Perusahaan**
 
 **Didirikan:** 2013, Tel Aviv
