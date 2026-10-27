@@ -1,5 +1,25 @@
  
 
+### **1. Identitas & Background Pendiri**
+
+* **Pendiri:** Barak Perelman, Mille Gandelsman, dan Ido Trivizki.
+* **Akademi / Inkubator:** Alumni **Program Talpiot** (program elite sains dan militer Israel yang berfokus pada riset sistem kompleks, fisika, dan arsitektur teknologi strategis).
+
+---
+
+### **2. Apa itu Indegy?**
+
+* **Core Business:** Perusahaan keamanan siber yang berfokus pada perlindungan **ICS/OT** (*Industrial Control Systems / Operational Technology*), seperti sistem kontrol pada pabrik, grid listrik, fasilitas pengolahan air, dan infrastruktur kritikal.
+* **Exit Strategis:** Diakuisisi oleh raksasa siber asal AS, **Tenable**, pada Desember 2019 seharga ~$78 juta tunai (dengan total estimasi nilai mendekati ~$120 juta) untuk diintegrasikan ke dalam platform manajemen risiko IT dan OT global.
+
+---
+
+### **3. Hubungan dengan Palestina (Hulu s.d. Hilir)**
+
+* **Laboratorium dan Beta-Testing (*Hulu*):** Wilayah pendudukan berfungsi sebagai *sandbox* atau arena penempaan operasional di mana infrastruktur vital (listrik, air, dan telekomunikasi) dikuasai, dipetakan, dan diawasi secara langsung oleh militer dan instansi intelijen. Pengalaman mendalam dalam membedah jaringan pengendali mesin (*PLC* dan protokol industri) ditempa dari realitas kontrol teritorial tersebut.
+* **Komersialisasi / "White-Labeling" (*Transisi*):** Ilmu, pola pikir (*mindset*), dan metodologi peretasan/pengawasan infrastruktur yang diasah di ekosistem militer tersebut dikemas ulang menjadi produk peranti lunak "defensif" komersial di bawah bendera Indegy.
+* **Penyedotan Telemetri Global (*Hilir*):** Melalui penjualan lisensi global ke fasilitas industri dan infrastruktur kritikal di seluruh dunia, produk ini bertindak sebagai pintu masuk (*Trojan Horse* komersial). Alih-alih sekadar mengamankan pabrik, sistem ini menarik data *packet* dan peta topografi jaringan industri global, menghubungkan kendali visibilitas infrastruktur strategis dunia langsung ke dalam ekosistem asal para pendirinya.
+
 ### 1. Identitas & pendiri
 
 | Item | Status |
@@ -53,3 +73,5 @@ Formulasimu **sah secara struktural**, asal tidak digeser jadi tuduhan operasion
 
 **Kesimpulanmu tepat:**  
 Pola sama (program elit militer → startup niche → akuisisi global), dengan penanda **Talpiot** dan domain **OT/ICS** yang lebih sensitif untuk catatan dual-use daripada Noname/Orca/Argus — tanpa memaksa klaim ofensif yang tidak terbukti.
+
+## [[Aqua Security]]
