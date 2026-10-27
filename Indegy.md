@@ -3,7 +3,7 @@
 ### **1. Identitas & Background Pendiri**
 
 * **Pendiri:** Barak Perelman, Mille Gandelsman, dan Ido Trivizki.
-* **Akademi / Inkubator:** Alumni **Program Talpiot** (program elite sains dan militer Israel yang berfokus pada riset sistem kompleks, fisika, dan arsitektur teknologi strategis).
+* **Akademi / Inkubator:** Alumni **[Program Talpiot](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Talpiot-Program)** (program elite sains dan militer Israel yang berfokus pada riset sistem kompleks, fisika, dan arsitektur teknologi strategis).
 
 ---
 
