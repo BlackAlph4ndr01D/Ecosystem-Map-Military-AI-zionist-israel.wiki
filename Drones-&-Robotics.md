@@ -67,4 +67,4 @@ Ini bukan lagi perang manusia melawan manusia.
 Ini adalah **perang mesin terhadap populasi sipil**, di mana mesin dilatih menggunakan penderitaan Palestina sebagai laboratorium hidup.
 
 ---
- ## [[HOME]]
+ ## [[Wonder Robotics]]
