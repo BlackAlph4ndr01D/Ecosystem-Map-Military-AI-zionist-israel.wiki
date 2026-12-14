@@ -145,4 +145,4 @@ Teknologi mereka (kayak Project Nimbus) itu integrasinya gampang banget ke siste
  
   
  
- 
+##  [Pembeli Spyware Intelijen](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Negara-Pembeli-Software-Intelijen-&-Spyware)
