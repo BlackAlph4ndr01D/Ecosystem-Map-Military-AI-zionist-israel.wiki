@@ -59,7 +59,7 @@ Bukti jejak defense yang terdokumentasi (bukan spekulasi Gaza):
 ```
 [Intercept SIGINT 8200 / akses telco Shin Bet]
         ↓
-[Rekaman & penyimpanan massal — kelas produk yang NICE kuasai & jual]
+[Rekaman & penyimpanan massal [[NICE (CXone)]] — kelas produk yang NICE kuasai & jual]
         ↓
 [Indexing, voice analytics, korelasi metadata]
         ↓
