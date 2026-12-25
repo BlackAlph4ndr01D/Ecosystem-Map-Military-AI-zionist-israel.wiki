@@ -129,6 +129,16 @@ Dulu NICE memang punya divisi Cyber & Intelligence (penyadapan komunikasi untuk 
 
 >  Jadi, kenapa rasanya "ngegantung" selama 2 bulan?Karena NICE yang sekarang adalah "cangkang korporasi sipil" yang sudah melepas divisi siber ofensifnya ke Elbit (Cyberbit) pada 2015. Kalau kamu mencari rantai langsung antara NICE dengan Paragon, Cellebrite, atau operasi lapangan di Palestina hari ini, kamu memang tidak akan menemukannya di NICE—karena cabang intelijen/pengawasannya sudah bercabang ke entitas lain (seperti Elbit/Cyberbit), sementara induk NICE fokus memonopoli infrastruktur contact center AI dan manajemen rekaman global.
 
+---
+ ### **secara umum platform SaaS global seperti NICE CXone tidak "nebeng" ke Pusat Data Nasional (PDN) masing-masing negara**, melainkan numpang di **infrastruktur *hyperscaler* publik** (seperti AWS atau Azure) di berbagai *region* dunia, plus skema **hybrid/on-premise** kalau kliennya super ketat.
+ 
+Ini gambaran peta besarnya secara arsitektur:
+
+* **Numpang di *Hyperscaler* (bukan PDN):** Untuk layanan *cloud* (CXone dan kawan-kawan), vendor *enterprise* global biasanya menyewa *region* di penyedia *cloud* besar (seperti AWS). Jadi *nodes* atau titik pemrosesannya tersebar di klaster *region* utama dunia—bukan membangun gedung data center fisik sendiri di tiap negara, dan bukan menumpang di PDN lokal (kecuali ada proyek khusus/integrasi pemerintah yang memang mewajibkan *air-gapped* atau *local hosting* tertentu).
+* **Tunduk ke *Data Residency* (Region):** Karena regulasi perbankan atau pemerintahan (seperti GDPR di Eropa, FedRAMP di AS, atau aturan lokalisasi data di negara lain), klien biasanya memilih *region* terdekat yang diizinkan secara hukum. Jadi data klien Eropa ditaruh di klaster Eropa, klien Australia di klaster Australia, dan seterusnya.
+* **Opsi *On-Premise* / *Private Cloud*:** Untuk bank besar, instansi sensitif, atau negara yang melarang data panggilan keluar batas negara (termasuk di Asia Tenggara/Indonesia kalau kena aturan sektor keuangan tertentu), NICE juga punya lini atau arsitektur di mana mesin dan *storage* ditaruh di **data center lokal milik klien sendiri** atau *cloud* privat yang disewa klien—bukan di awan publik vendor.
+
+---
 # [[Cyberbit]]
 ## [[Verint Systems]]
 
