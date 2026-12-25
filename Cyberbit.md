@@ -119,4 +119,6 @@ Struktur di atas sudah mencakup sumber primer yang diminta (Reuters/PR Newswire 
 
 >> Biar nggak gampang kemakan istilah teknis soal kedaulatan digital & cybersecurity, ini   pertanyaan sederhana buat ngecek apakah sebuah institusi beneran pegang kendali atas sistem keamanannya sendiri—atau cuma "numpang aman" di vendor luar.  
 
-## [[Perbandingan spyware NSO Group]]
+## [[NICE Systems]] > [[Perbandingan spyware NSO Group]] 
+
+>> [Batas Atribusi OSINT tentang NICE systems](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/issues/22#issuecomment-8067679359)
