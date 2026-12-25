@@ -92,4 +92,11 @@ Di Palestina, lapisan bawah (mass intercept + database komunikasi) sudah didokum
 
 Next bisa dipetakan **NICE vs Verint vs Cognyte** dalam satu tabel fungsi (siapa rekam, siapa analisis, siapa jual ke polisi asing).?
 
+ 
+>> Jejak lama yang sudah dilepas: 
+
+Dulu NICE memang punya divisi Cyber & Intelligence (penyadapan komunikasi untuk pemerintah/intelijen), tapi divisi itu sudah dijual ke Elbit Systems pada 2015 dan berubah menjadi [[Cyberbit]] (yang produk spyware-nya pernah disorot Citizen Lab). 
+
+#### Jadi banyak jejak "intelijen ofensif" yang sering dikaitkan dengan nama NICE sebenarnya sudah berpindah rumah ke Elbit/Cyberbit sejak satu dekade lalu.
+
 ## [[Verint Systems]]
