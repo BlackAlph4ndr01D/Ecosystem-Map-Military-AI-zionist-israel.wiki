@@ -102,6 +102,30 @@ Dulu NICE memang punya divisi Cyber & Intelligence (penyadapan komunikasi untuk 
 #### Keterlibatannya sebatas kanal layanan pelanggan (omnichannel CX): 
 - Lewat platform CXone (dan akuisisi seperti Brand Embassy serta Cognigy), NICE menghubungkan interaksi media sosial (X/Twitter, Facebook, Instagram, WhatsApp bisnis) ke contact center perusahaan atau lembaga layanan publik. 
 - Fungsinya adalah menganalisis sentimen pelanggan, mengarahkan keluhan ke agen manusia/AI, dan mengarsipkan percakapan untuk kepatuhan (compliance).  
+ 
+### **NICE** memang paling dikenal di ranah *contact center* / *call center* dan *customer experience* (CX) enterprise (plus kepatuhan/risiko), sementara **Cyberbit** lebih ke *cyber range* dan simulasi latihan SOC/insiden. Keduanya **global**, tapi jejak publiknya tidak identik dan tidak bisa dibaca sebagai satu daftar instalasi yang sama.
+
+### 1. NICE (NiCE) — Global di CX & Enterprise
+
+* **Skala:** Mengklaim melayani 25.000+ organisasi di 150+ negara (termasuk banyak perusahaan besar/Fortune 100), dengan *platform* seperti CXone, Actimize, dan Cognigy.
+* **Contoh negara/entitas yang muncul di materi publik:** **Amerika Serikat** (termasuk administrasi tunjangan/layanan federal seperti FedPoint), **Inggris** (misalnya studi kasus sektor perjalanan/amal serta kesepakatan besar dengan Department for Work & Pensions), dan **Australia** (proyek transformasi layanan publik seperti Services Australia).
+* **Catatan OSINT:** Di sebagian besar kasus, yang dibeli adalah *stack* layanan pelanggan, analitik interaksi, atau manajemen risiko—bukan perangkat latihan siber militer.
+
+### 2. Cyberbit — Global di Latihan / Cyber Range
+
+* **Skala:** Dipasarkan lintas benua (5 benua) untuk *enterprise*, bank besar, operator telekomunikasi, MSSP, akademi, serta instansi keamanan/pertahanan.
+* **Contoh negara/wilayah yang muncul di materi distribusi & studi kasus:** **Inggris, Amerika Serikat, Afrika Selatan, dan Ceko** (disebutkan dalam latihan lintas tim kasus perbankan seperti Barclays), **Jerman** (misalnya penyedia TI sektor publik seperti Dataport), serta cakupan distribusi regional di Eropa Tengah/Timur (seperti **Polandia, Rumania, Hungaria, Ukraina, Bulgaria, Austria, Slovakia**, dan beberapa negara Kaukasus/sekitarnya lewat mitra distributor).
+* **Catatan OSINT:** Banyak negara/lembaga *tidak* mempublikasikan daftar kontrak pertahanan atau latihan *cyber range* secara terbuka, jadi "ada di negara X" sering hanya terlihat dari *press release* vendor, distributor, atau tender publik.
+
+ ---
+| Sektor | NICE (Enterprise / CX & Kepatuhan) | Cyberbit (Latihan / Simulasi & Kesiapan Siber) | Catatan Batas Atribusi |
+| --- | --- | --- | --- |
+| **Bank & Jasa Keuangan** | Interaksi nasabah, *call center*, rekaman/arsip kepatuhan, deteksi pola transaksi. | Simulasi insiden siber, uji ketahanan SOC, latihan skenario serangan. | Bukan satu ruang kendali otomatis; cek kontrak per modul. |
+| **Rumah Sakit & Kesehatan** | Antrean panggilan, layanan pasien jarak jauh, kepatuhan komunikasi. | Latihan krisis *ransomware*, gangguan jaringan TI, koordinasi respons. | Tidak otomatis menyentuh sistem klinis langsung. |
+| **Infrastruktur Kritis** | Terbatas pada lapisan pengaduan/layanan pelanggan (bukan kendali fisik). | *Cyber range* & simulasi IT/OT untuk melatih operator menghadapi gangguan. | Pisahkan fungsi layanan publik dari simulasi teknis. |
+| **Pemerintahan & Publik** | Layanan warga berbasis *contact center*, pengelolaan rekaman administratif. | Pelatihan kadet/instansi, latihan lintas lembaga, simulasi SOC. | Status pengadaan & yurisdiksi wajib diverifikasi per kasus. |
+| **Korporasi Besar** | *Stack* operasional pelanggan, analitik interaksi, kepatuhan. | Latihan tim keamanan & *managed simulation* (sering lewat integrator). | Ada *pipeline* vendor terpisah; hindari *guilt by association*. |
+---
 
 >  Jadi, kenapa rasanya "ngegantung" selama 2 bulan?Karena NICE yang sekarang adalah "cangkang korporasi sipil" yang sudah melepas divisi siber ofensifnya ke Elbit (Cyberbit) pada 2015. Kalau kamu mencari rantai langsung antara NICE dengan Paragon, Cellebrite, atau operasi lapangan di Palestina hari ini, kamu memang tidak akan menemukannya di NICE—karena cabang intelijen/pengawasannya sudah bercabang ke entitas lain (seperti Elbit/Cyberbit), sementara induk NICE fokus memonopoli infrastruktur contact center AI dan manajemen rekaman global.
 
