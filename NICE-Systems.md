@@ -59,7 +59,7 @@ Bukti jejak defense yang terdokumentasi (bukan spekulasi Gaza):
 ```
 [Intercept SIGINT 8200 / akses telco Shin Bet]
         ↓
-[Rekaman & penyimpanan massal [[NICE (CXone)]] — kelas produk yang NICE kuasai & jual]
+[Rekaman & penyimpanan massal  — kelas produk yang NICE kuasai & jual]
         ↓
 [Indexing, voice analytics, korelasi metadata]
         ↓
@@ -68,7 +68,11 @@ Bukti jejak defense yang terdokumentasi (bukan spekulasi Gaza):
 [Input ke keputusan penahanan, tekanan, atau (di teater lain) targeting]
 ```
 
+
+
 Di Palestina, lapisan bawah (mass intercept + database komunikasi) sudah didokumentasikan sebagai praktik negara. NICE mewakili **industri yang menjual lapisan “rekam & bedah interaksi”** yang lahir dari keterampilan yang sama — dan yang sama-sama dijual ke aparat keamanan global.
+
+### [[NICE (CXone)]]
 
 ---
 
