@@ -97,6 +97,6 @@ Next bisa dipetakan **NICE vs Verint vs Cognyte** dalam satu tabel fungsi (siapa
 
 Dulu NICE memang punya divisi Cyber & Intelligence (penyadapan komunikasi untuk pemerintah/intelijen), tapi divisi itu sudah dijual ke Elbit Systems pada 2015 dan berubah menjadi [[Cyberbit]] (yang produk spyware-nya pernah disorot Citizen Lab). 
 
-#### Jadi banyak jejak "intelijen ofensif" yang sering dikaitkan dengan nama NICE sebenarnya sudah berpindah rumah ke Elbit/Cyberbit sejak satu dekade lalu.
+#### Jadi banyak jejak "intelijen ofensif" yang sering dikaitkan dengan nama NICE sebenarnya sudah berpindah rumah ke Elbit/Cyberbit sejak satu dekade lalu.[NICE](https://www.criticalcommunicationsreview.com/dmr/company/92303/nice-systems#:~:text=Modern%20emergency%20centers%20and%20public%20safety%20organizations,lawful%20communication%20interception%2C%20collection%2C%20processing%20and%20analysis.)
 
 ## [[Verint Systems]]
