@@ -107,3 +107,5 @@ Dulu NICE memang punya divisi Cyber & Intelligence (penyadapan komunikasi untuk 
 
 # [[Cyberbit]]
 ## [[Verint Systems]]
+
+>> [Batas Atribusi OSINT tentang NICE systems](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/issues/22#issuecomment-8067679359)
