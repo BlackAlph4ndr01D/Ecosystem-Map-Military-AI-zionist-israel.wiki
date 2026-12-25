@@ -1,4 +1,4 @@
-**Struktur Anda sudah sangat solid dan akurat** berdasarkan dokumentasi publik yang terverifikasi. Berikut adalah konfirmasi + beberapa pembaruan status mutakhir (hingga pertengahan–akhir 2026) agar peta OSINT lebih presisi:
+ 
 
 ### 1. Profil Entitas & Transisi Kepemilikan — **Benar**
 - Juli 2015: Elbit Systems menyelesaikan akuisisi Cyber & Intelligence Division milik NICE Systems seharga hingga **USD 157,9 juta** (USD 117,9 juta tunai + earn-out hingga USD 40 juta).  
@@ -112,4 +112,11 @@ Berikut versi yang diperbarui dan dilengkapi dengan **detail tambahan** + **taut
 **Catatan untuk repo**:  
 Struktur di atas sudah mencakup sumber primer yang diminta (Reuters/PR Newswire 2015, Citizen Lab 2017, Calcalist/Ynet 2026) plus beberapa detail tambahan yang relevan (asal C4 Security, demo klien, kontrak WiT, akuisisi RangeForce, penutupan Israel 2026).
  
+ 
+ 
+- **Pemisahan Entitas Historis:** Warisan intelijen/siber lama yang dilepas (seperti divisi *Cyber & Intelligence* eks-NICE ke Elbit/Cyberbit pada 2015) tidak diwariskan secara otomatis ke lini *enterprise* pasca-pemisahan.
+- **Batas Atribusi:** Kedekatan *talent* atau *dual-use* dicatat sebagai pola struktural/risiko, bukan bukti penyalahgunaan taktis di lapangan tanpa sumber primer atau forensik independen.
+
+>> Biar nggak gampang kemakan istilah teknis soal kedaulatan digital & cybersecurity, ini   pertanyaan sederhana buat ngecek apakah sebuah institusi beneran pegang kendali atas sistem keamanannya sendiri—atau cuma "numpang aman" di vendor luar.  
+
 ## [[Perbandingan spyware NSO Group]]
