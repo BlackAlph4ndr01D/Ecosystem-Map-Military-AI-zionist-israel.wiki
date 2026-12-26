@@ -231,4 +231,28 @@ STEP 5: The technology (apps, software, etc.) then collects troves of data on U.
 
 ### Meanwhile, companies not founded or owned by Unit 8200 alum but staffed with dozens of Unit 8200 alumni in key positions of cyber security include Microsoft, Google, Meta, Amazon, Nvidia, Intel, and Apple.
 
+# ADDENDUM
+
+ ### Terdapat <strong>13 perusahaan yang belum masuk</strong> dalam daftar baru .</p>
+  
+  
+Company | Founder(s) / Associated Figure(s) | Sector | Brief Description
+-- | -- | -- | --
+[[Adallom]] | Assaf Rappaport | Cloud Security | Acquired by Microsoft
+[[Cato Networks]] | Shlomo Kramer | Network Security | Cloud networking and SASE
+[[Snyk]] | Guy Podjarny, Assaf Hefetz, Danny Grander | Developer Security | Application vulnerability management
+[[Zenity]] | Michael Bargury, Ben Kliger | AI Security | Security for AI agents and low-code/no-code applications
+[[Gem Security]] | Arie Zilberstein, Ofir Brukner, Ron Konigsberg | Cloud Security | Cloud detection and response
+[[Aim Security]] | Matan Getz, Adir Gruss | AI Security | Enterprise generative AI security
+[[Prompt Security]] | Itamar Golan, Lior Drihem | AI Security | Generative AI application security
+[[Entitle]] | Ron Nissim, Avi Zetser | Identity Security | Cloud permissions and identity access management
+[[Astrix Security]] | Not specified | Application Security | Application integration and non-human identity security
+[[Axis Security]] | Not specified | Network Security | Secure application access
+[[CyCognito]] | Not specified | Attack Surface Management | External attack surface management
+[[CloudEndure]] | Ofer Vilenski | Cloud Infrastructure | Cloud migration and disaster recovery
+[[Cloudinary]] | Itai Lahan, Tal Lev-Ami | Cloud Platform | Cloud-based image and video management
+
+
+ ---
+
 ## for guideline prompt  [Daftar Periksa Audit Perusahaan Alumni Unit 8200](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Daftar-Periksa-Audit-Perusahaan-Alumni-Unit--8200)
